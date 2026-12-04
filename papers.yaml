@@ -51901,3 +51901,129 @@ papers:
     made for it. We hope that in the years ahead, this will serve as an important signpost for those interested in immersive
     media.'
   venue: Frontiers in Virtual Reality
+- title: An Eye-Gaze Based Human–Machine Interaction Framework for Assistive Wheelchair Navigation
+  date: 2026-03
+  url: https://doi.org/10.23919/mlhmicps00004.2026.00019
+  category: applications
+  subcategory: eye-trackers
+  authors:
+  - Aivin Thankachan K
+  - Hanock Issac
+  - Parthiv Keloth
+  abstract: Individuals with severe motor impairments often lose the ability to interact with conventional assistive mobility
+    devices such as joystick, head, or voice-controlled wheelchairs. For users whose only reliable voluntary movement is through
+    eye motion, existing solutions remain limited, costly, or impractical for everyday use. This paper presents a low cost,
+    real-time eye-gaze based human–computer interaction system for assistive wheelchair navigation, designed to restore autonomy
+    through an accessible and user-centered interface. The proposed system employs a compact embedded vision setup in which
+    a standard webcam continuously captures ocular movements, while a lightweight perception-driven computer vision pipeline
+    processes the video stream on embedded hardware. Using image preprocessing, facial landmark detection, and gaze-ratio
+    analysis, the system interprets user intent and maps eye movements to differential motor commands in real time. A blink-based
+    safety mechanism provides robust and intentional control, enabling immediate stopping and safe operation in dynamic indoor
+    environments. Built entirely on affordable, off-the-shelf components, the system emphasizes low computational overhead,
+    fast responsiveness, and ease of deployment in home and clinical settings. Beyond functional mobility, this work demonstrates
+    how human-centered interaction design and interactive machine-learning principles can enhance accessibility, promote dignity,
+    and support more inclusive eHealth and rehabilitation technologies.
+  venue: International Conference on Machine Learning and Human-Computer Interaction (MLHMI)
+- title: 'AI Gaze Control: Intelligent Eye-Tracking for Hands-Free Human-Computer Interaction'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24713275
+  category: applications
+  subcategory: calibration
+  authors:
+  - Aher Dhanashri Bhausaheb
+  - Divya Ashok Rahane
+  abstract: Eye gaze is a natural and increasingly useful input method for interacting with digital systems. AI Gaze Control
+    uses a camera and intelligent vision algorithms to estimate where a person is looking and translate that information into
+    computer actions. This paper presents a literature-based study of gaze estimation and gaze-driven interaction, with particular
+    attention to hands-free cursor control and assistive technology. It reviews image-based eye detection, facial landmark
+    analysis, pupil and iris localization, machine-learning classification, blink recognition and dwell-time selection. A
+    reference architecture is proposed in which webcam frames are processed, eye features are extracted, gaze coordinates
+    are estimated, intentional commands are recognized and the resulting actions are sent to a computer interface. The study
+    discusses calibration, accuracy, latency, cursor stability, lighting variation, head movement, user fatigue, privacy and
+    accessibility. Five IEEE research papers are reviewed to compare approaches and identify research gaps. The analysis indicates
+    that low-cost camera-based systems can improve access to computers for people with motor limitations, but reliable operation
+    requires robust gaze mapping, false-command reduction, user-specific calibration and continuous evaluation. The paper
+    concludes with directions for adaptive AI models, multimodal interaction and privacy-aware gaze processing.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Retraction Notice: Real-Time Interaction in AR/VR Environments: A Deep Learning Approach to Human-Computer Interaction'
+  date: 2025-02
+  url: https://doi.org/10.1109/ce2ct64011.2025.11751964
+  category: hci
+  subcategory: eye-trackers
+  authors:
+  - U. Chindiyababy
+  - Vishal Mehta
+  - Preetish Kakkar
+  abstract: AR and VR technologies represent Innovative technologies of HCI providing rich and dynamic user experiences. This
+    work proposes a framework based on deep learning for interacting in real-time with AR/VR environments and employing innovative
+    multimodal input handling and flexible response strategies. The implementation consists of convolutional neural networks
+    (CNNs) for gesture recognition, recurrent neural models for natural language understanding, and transformer-based models
+    for gaze tracking. These models are latency-reduced and are deployed with minimal overhead architectures to fit into constrained
+    AR/VR devices. Several assessments are done based on actual data, and mock AR/VR is used to help prototypes. Experimental
+    evaluation confirms that the proposed framework has better interaction latency, accuracy, and adaptability over conventional
+    approaches. For instance, gesture recognition has a success rate of 96.3% the response is facilitated in less than 50
+    and the natural language commands have a processing delay of 30 ms. The user surveys support the case that the system
+    effectively presents context-based and individualized communication making the system more engaging and easier to use.
+    It focuses on the issues that arise while implementing such methods, including computational load and integration difficulties,
+    and provides a more detailed version of this work that describes solutions to them. The findings map the feasibility of
+    deep learning in augmenting HCI within the AR/VR systems, which will help propel advancements across education, healthcare,
+    and more notably, game-designing and telepresence.
+  venue: International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies
+    (CE2CT)
+- title: Smart Multimodal Human Computer Interface (HCI) Framework for Dynamic Mode Switching in Users with Complex Motor
+    Impairments
+  date: 2025-11
+  url: https://doi.org/10.1109/icft66708.2025.11336531
+  category: hci
+  subcategory: calibration
+  authors:
+  - Nikhil Kumar
+  - Yash Jain
+  - Padmavathy T.
+  abstract: In this paper, a novel multimodal accessibility system for intuitive human-computer interaction based on hand
+    gestures, eye gaze, head movements and voice commands is proposed. The system consists of three main modes namely accessibility,
+    typing and gaming modes that are intended for different users of varying motor capabilities. This system allows for easy
+    dynamic switching between modes through voice commands, which enhances the usability of the system. Unlike prior multimodal
+    HCI systems that often focus on a single modality or lack real-time responsiveness, the novelty of this work lies in its
+    integration of three distinct modes within a single framework, enabled by seamless voice-driven switching and tested extensively
+    with a large user group. The Accessibility Mode provides control of applications and system-level actions through hand
+    gestures and voice commands with a combination of eye-head coordination and hand gestures. This aids in controlling a
+    cursor, as well as clicking through blinking or hand gestures. The Typing Mode allows voice dictation to be captured,
+    gaze-based virtual keyboards, and hand-based selection through dwell time. The Gaming Mode provides the user with the
+    ability to control and play games using voice commands, head gestures, or without a controller via hand tracking and a
+    floating on-screen controller providing direct interaction with the game. Using computer vision, speech recognition, and
+    real-time hand gesture classification, this system provides significantly improved digital accessibility for people with
+    motor impairments, and a wide range of reconfigured inclusive user experiences. Calibration thresholds (blink EAR, dwell
+    time, head tilt sensitivity) were tuned with pilot users to ensure personalization and adaptability across diverse impairment
+    levels. The efficacy of the system was tested for the response times and the accuracy with 50 users across all three modes
+    of the system. The accessibility mode was tested with the input modes as hand gestures, hand cursor, eye and head movement,
+    blink detection and voice commands and provided an accuracy of 95%, 94%, 92%, 93% and 96% respectively. The system also
+    provided promising results of 91 %, 88% and 94% for voice typing, eye+ tilt and blink, and Hand dwell selection under
+    typing mode. Under gaming mode, the various controls of hand, head and voice significantly showed a success rate of 94%,
+    91 % and 93% respectively. The system was tested for ease of mode switching and an average time of 1.2 s and the success
+    rate turned out to be 100%.
+  venue: International Conference on Future Technologies (ICFT)
+- title: Sign Language Translation and Extended Reality for Accessible Communication
+  date: 2026-12
+  url: https://doi.org/10.20944/preprints202612.0140.v1
+  category: survey
+  subcategory: calibration
+  authors:
+  - Nikolaos D. Tantaroudas
+  abstract: More than 430 million people need rehabilitation for disabling hearing loss, and for many deaf people a signed
+    language, not the written form of a spoken language, is the first and most accessible language. Technology that recognises,
+    translates and produces signed languages, and immersive environments that carry them, have been studied for four decades.
+    That work is traced in this literature review from 1980 to 2026, beginning with the linguistic description of signed languages
+    and their notation, followed by recognition with data gloves and sensors, vision-based recognition with hidden Markov
+    models, the first signing avatars and speech-to-sign systems, deep continuous recognition and neural sign language translation,
+    and the Transformer, pose-estimation and large-language-model pipelines of the 2020s. In parallel, extended reality is
+    followed from head-mounted displays and projection rooms to consumer headsets with built-in eye tracking. The state of
+    the art is surveyed for recognition, translation, sign production and avatars, real-time speech-to-sign pipelines and
+    datasets, and extended reality is reviewed as a medium for accessible meetings, language learning, career guidance and
+    eye-tracking research on everyday choices. The literature was located through OpenAlex, Crossref, DataCite and arXiv,
+    and every reference was checked against its registry record. Furthermore, comparison tables summarise systems, datasets
+    and open-source tools. Recent measurements have shown that the throughput of a dictionary-based avatar, not the accuracy
+    of speech recognition, limits live speech-to-sign systems, and that rewording text into the avatar’s vocabulary trades
+    fingerspelling for meaning. Finally, open challenges are discussed in Deaf community involvement, data and privacy, evaluation,
+    real-time delivery, avatar acceptance and the comfort and accessibility of immersive systems.
+  venue: Preprints.org
