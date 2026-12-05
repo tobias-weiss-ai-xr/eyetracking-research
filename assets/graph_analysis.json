@@ -3,7 +3,7 @@
   {
    "id": "algorithms",
    "name": "Gaze Analysis Algorithms",
-   "count": 180,
+   "count": 186,
    "trajectory": {
     "2006": 1,
     "2009": 1,
@@ -12,63 +12,44 @@
     "2023": 11,
     "2024": 57,
     "2025": 52,
-    "2026": 56
+    "2026": 62
    },
    "momentum": {
     "id": "algorithms",
     "name": "Algorithms",
-    "total": 180,
-    "recent": 62,
-    "prior": 56,
-    "growth_pct": 10.7,
-    "recent_share": 0.344,
-    "papers_per_month": 5.2,
-    "score": 45.1
-   }
-  },
-  {
-   "id": "application",
-   "name": "application",
-   "count": 14,
-   "trajectory": {
-    "2026": 13
-   },
-   "momentum": {
-    "id": "application",
-    "name": "Application",
-    "total": 14,
-    "recent": 13,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.929,
-    "papers_per_month": 1.1,
-    "score": 92.9
+    "total": 186,
+    "recent": 65,
+    "prior": 54,
+    "growth_pct": 20.4,
+    "recent_share": 0.349,
+    "papers_per_month": 5.4,
+    "score": 55.3
    }
   },
   {
    "id": "applications",
    "name": "Applications & Use Cases",
-   "count": 222,
+   "count": 284,
    "trajectory": {
     "2014": 1,
     "2015": 1,
     "2016": 1,
     "2018": 1,
     "2023": 8,
-    "2024": 52,
-    "2025": 89,
-    "2026": 69
+    "2024": 57,
+    "2025": 116,
+    "2026": 99
    },
    "momentum": {
     "id": "applications",
     "name": "Applications",
-    "total": 222,
-    "recent": 75,
-    "prior": 89,
-    "growth_pct": -15.7,
-    "recent_share": 0.338,
-    "papers_per_month": 6.2,
-    "score": 18.1
+    "total": 284,
+    "recent": 104,
+    "prior": 114,
+    "growth_pct": -8.8,
+    "recent_share": 0.366,
+    "papers_per_month": 8.7,
+    "score": 27.8
    }
   },
   {
@@ -94,55 +75,55 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 154,
+   "count": 242,
    "trajectory": {
     "2022": 1,
-    "2023": 13,
-    "2024": 36,
-    "2025": 47,
-    "2026": 57
+    "2023": 14,
+    "2024": 56,
+    "2025": 79,
+    "2026": 92
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 154,
-    "recent": 68,
-    "prior": 40,
-    "growth_pct": 70.0,
-    "recent_share": 0.442,
-    "papers_per_month": 5.7,
-    "score": 114.2
+    "total": 242,
+    "recent": 108,
+    "prior": 64,
+    "growth_pct": 68.8,
+    "recent_share": 0.446,
+    "papers_per_month": 9.0,
+    "score": 113.4
    }
   },
   {
    "id": "hci",
    "name": "Human-Computer Interaction",
-   "count": 64,
+   "count": 168,
    "trajectory": {
     "2005": 1,
     "2012": 1,
     "2014": 1,
     "2023": 2,
-    "2024": 17,
-    "2025": 27,
-    "2026": 15
+    "2024": 41,
+    "2025": 64,
+    "2026": 58
    },
    "momentum": {
     "id": "hci",
     "name": "Hci",
-    "total": 64,
-    "recent": 22,
-    "prior": 23,
-    "growth_pct": -4.3,
-    "recent_share": 0.344,
-    "papers_per_month": 1.8,
-    "score": 30.1
+    "total": 168,
+    "recent": 62,
+    "prior": 62,
+    "growth_pct": 0.0,
+    "recent_share": 0.369,
+    "papers_per_month": 5.2,
+    "score": 36.9
    }
   },
   {
    "id": "ml-ai",
    "name": "Machine Learning & AI",
-   "count": 628,
+   "count": 690,
    "trajectory": {
     "2015": 1,
     "2017": 2,
@@ -150,44 +131,44 @@
     "2023": 28,
     "2024": 131,
     "2025": 136,
-    "2026": 329
+    "2026": 391
    },
    "momentum": {
     "id": "ml-ai",
     "name": "Ml Ai",
-    "total": 628,
-    "recent": 360,
-    "prior": 124,
-    "growth_pct": 190.3,
-    "recent_share": 0.573,
-    "papers_per_month": 30.0,
-    "score": 247.6
+    "total": 690,
+    "recent": 406,
+    "prior": 132,
+    "growth_pct": 207.6,
+    "recent_share": 0.588,
+    "papers_per_month": 33.8,
+    "score": 266.4
    }
   },
   {
    "id": "psychology",
    "name": "Cognitive & Psychological Studies",
-   "count": 355,
+   "count": 412,
    "trajectory": {
     "2002": 1,
     "2004": 1,
     "2012": 1,
     "2019": 1,
     "2023": 16,
-    "2024": 64,
-    "2025": 99,
-    "2026": 172
+    "2024": 67,
+    "2025": 102,
+    "2026": 223
    },
    "momentum": {
     "id": "psychology",
     "name": "Psychology",
-    "total": 355,
-    "recent": 201,
-    "prior": 84,
-    "growth_pct": 139.3,
-    "recent_share": 0.566,
-    "papers_per_month": 16.8,
-    "score": 195.9
+    "total": 412,
+    "recent": 242,
+    "prior": 89,
+    "growth_pct": 171.9,
+    "recent_share": 0.587,
+    "papers_per_month": 20.2,
+    "score": 230.6
    }
   },
   {
@@ -195,31 +176,30 @@
    "name": "Surveys & Reviews",
    "count": 15,
    "trajectory": {
-    "2012": 4,
-    "2014": 1,
+    "2012": 1,
     "2017": 1,
-    "2018": 1,
-    "2019": 2,
-    "2020": 1,
-    "2024": 1,
-    "2025": 3
+    "2019": 1,
+    "2023": 1,
+    "2024": 4,
+    "2025": 5,
+    "2026": 2
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
     "total": 15,
-    "recent": 0,
-    "prior": 3,
-    "growth_pct": -100.0,
-    "recent_share": 0.0,
-    "papers_per_month": 0.0,
-    "score": -100.0
+    "recent": 2,
+    "prior": 5,
+    "growth_pct": -60.0,
+    "recent_share": 0.133,
+    "papers_per_month": 0.2,
+    "score": -46.7
    }
   },
   {
    "id": "vr-ar",
    "name": "VR, AR & XR",
-   "count": 77,
+   "count": 83,
    "trajectory": {
     "2018": 1,
     "2019": 1,
@@ -228,19 +208,19 @@
     "2022": 1,
     "2023": 8,
     "2024": 19,
-    "2025": 27,
-    "2026": 18
+    "2025": 29,
+    "2026": 22
    },
    "momentum": {
     "id": "vr-ar",
     "name": "Vr Ar",
-    "total": 77,
-    "recent": 24,
-    "prior": 24,
-    "growth_pct": 0.0,
-    "recent_share": 0.312,
-    "papers_per_month": 2.0,
-    "score": 31.2
+    "total": 83,
+    "recent": 25,
+    "prior": 27,
+    "growth_pct": -7.4,
+    "recent_share": 0.301,
+    "papers_per_month": 2.1,
+    "score": 22.7
    }
   }
  ],
@@ -248,17 +228,17 @@
   {
    "id": "assistive-tech",
    "name": "Assistive Technology",
-   "count": 112
+   "count": 113
   },
   {
    "id": "attention",
    "name": "Attention Mechanisms",
-   "count": 69
+   "count": 71
   },
   {
    "id": "attention-models",
    "name": "Attention Models",
-   "count": 110
+   "count": 112
   },
   {
    "id": "benchmarks",
@@ -268,32 +248,37 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 134
+   "count": 203
   },
   {
    "id": "clinical",
    "name": "Clinical Psychology",
-   "count": 238
+   "count": 256
+  },
+  {
+   "id": "education",
+   "name": "Education & Training",
+   "count": 2
   },
   {
    "id": "et-in-ar",
    "name": "Eyetracking in AR",
-   "count": 12
+   "count": 14
   },
   {
    "id": "et-in-vr",
    "name": "Eyetracking in VR",
-   "count": 44
+   "count": 46
   },
   {
    "id": "eye-trackers",
    "name": "Eye Tracking Devices",
-   "count": 20
+   "count": 136
   },
   {
    "id": "fixation-detection",
    "name": "Fixation Detection",
-   "count": 2
+   "count": 3
   },
   {
    "id": "foveated-rendering",
@@ -306,9 +291,14 @@
    "count": 62
   },
   {
+   "id": "gaming",
+   "name": "Gaming & VR",
+   "count": 4
+  },
+  {
    "id": "gaze-estimation",
    "name": "Gaze Estimation",
-   "count": 114
+   "count": 124
   },
   {
    "id": "gaze-interfaces",
@@ -318,12 +308,12 @@
   {
    "id": "heatmap-generation",
    "name": "Heatmap Generation",
-   "count": 54
+   "count": 55
   },
   {
-   "id": "hybrid",
-   "name": "hybrid",
-   "count": 9
+   "id": "infrared",
+   "name": "Infrared-Based Tracking",
+   "count": 74
   },
   {
    "id": "input-methods",
@@ -343,22 +333,17 @@
   {
    "id": "medical",
    "name": "Medical & Diagnostic",
-   "count": 109
-  },
-  {
-   "id": "non-agentic",
-   "name": "non-agentic",
-   "count": 14
+   "count": 115
   },
   {
    "id": "reading",
    "name": "Reading Research",
-   "count": 47
+   "count": 68
   },
   {
    "id": "saliency-prediction",
    "name": "Saliency Prediction",
-   "count": 201
+   "count": 208
   },
   {
    "id": "scanpath-analysis",
@@ -371,14 +356,19 @@
    "count": 1
   },
   {
+   "id": "taxonomy-paper",
+   "name": "Taxonomy Papers",
+   "count": 1
+  },
+  {
    "id": "transformers",
    "name": "Transformer-Based Models",
-   "count": 254
+   "count": 307
   },
   {
    "id": "usability",
    "name": "Usability Testing",
-   "count": 46
+   "count": 47
   },
   {
    "id": "visual-perception",
@@ -388,7 +378,7 @@
   {
    "id": "vr-hardware",
    "name": "VR Eye Tracking Hardware",
-   "count": 9
+   "count": 10
   },
   {
    "id": "vr-interaction",
@@ -425,16 +415,6 @@
   [
    "2012-01",
    "survey",
-   "hybrid"
-  ],
-  [
-   "2012-01",
-   "survey",
-   "hybrid"
-  ],
-  [
-   "2012-01",
-   "survey",
    "literature-review"
   ],
   [
@@ -446,16 +426,6 @@
    "2012-05",
    "hci",
    "gaze-interfaces"
-  ],
-  [
-   "2012-10",
-   "survey",
-   "hybrid"
-  ],
-  [
-   "2014-01",
-   "survey",
-   "hybrid"
   ],
   [
    "2014-08",
@@ -503,11 +473,6 @@
    "state-of-the-art"
   ],
   [
-   "2018-01",
-   "survey",
-   "hybrid"
-  ],
-  [
    "2018-04",
    "ml-ai",
    "gaze-estimation"
@@ -528,11 +493,6 @@
    "benchmarks"
   ],
   [
-   "2019-02",
-   "survey",
-   "hybrid"
-  ],
-  [
    "2019-03",
    "psychology",
    "clinical"
@@ -546,11 +506,6 @@
    "2019-08",
    "survey",
    "literature-review"
-  ],
-  [
-   "2020-01",
-   "survey",
-   "hybrid"
   ],
   [
    "2020-10",
@@ -581,6 +536,11 @@
    "2022-08",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2023-03",
+   "survey",
+   "infrared"
   ],
   [
    "2023-05",
@@ -929,6 +889,11 @@
   ],
   [
    "2023-12",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2023-12",
    "hci",
    "usability"
   ],
@@ -1045,6 +1010,16 @@
   [
    "2024-01",
    "applications",
+   "calibration"
+  ],
+  [
+   "2024-01",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2024-01",
+   "applications",
    "medical"
   ],
   [
@@ -1065,12 +1040,42 @@
   [
    "2024-01",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2024-01",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-01",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2024-01",
+   "hci",
    "calibration"
   ],
   [
    "2024-01",
    "hci",
+   "gaze-estimation"
+  ],
+  [
+   "2024-01",
+   "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2024-01",
+   "hci",
+   "infrared"
   ],
   [
    "2024-01",
@@ -1116,6 +1121,11 @@
    "2024-01",
    "psychology",
    "clinical"
+  ],
+  [
+   "2024-01",
+   "psychology",
+   "infrared"
   ],
   [
    "2024-01",
@@ -1179,6 +1189,16 @@
   ],
   [
    "2024-02",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2024-02",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2024-02",
    "hci",
    "usability"
   ],
@@ -1248,6 +1268,11 @@
    "reading"
   ],
   [
+   "2024-02",
+   "survey",
+   "eye-trackers"
+  ],
+  [
    "2024-03",
    "algorithms",
    "gaze-estimation"
@@ -1290,6 +1315,11 @@
   [
    "2024-03",
    "applications",
+   "infrared"
+  ],
+  [
+   "2024-03",
+   "applications",
    "medical"
   ],
   [
@@ -1316,6 +1346,26 @@
    "2024-03",
    "hardware",
    "calibration"
+  ],
+  [
+   "2024-03",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-03",
+   "hci",
+   "eye-trackers"
   ],
   [
    "2024-03",
@@ -1414,6 +1464,11 @@
   ],
   [
    "2024-03",
+   "survey",
+   "infrared"
+  ],
+  [
+   "2024-03",
    "vr-ar",
    "et-in-vr"
   ],
@@ -1450,7 +1505,7 @@
   [
    "2024-04",
    "applications",
-   "medical"
+   "eye-trackers"
   ],
   [
    "2024-04",
@@ -1464,6 +1519,16 @@
   ],
   [
    "2024-04",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-04",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-04",
    "hardware",
    "calibration"
   ],
@@ -1475,12 +1540,22 @@
   [
    "2024-04",
    "hardware",
-   "calibration"
+   "eye-trackers"
+  ],
+  [
+   "2024-04",
+   "hci",
+   "eye-trackers"
   ],
   [
    "2024-04",
    "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2024-04",
+   "hci",
+   "infrared"
   ],
   [
    "2024-04",
@@ -1664,6 +1739,36 @@
   ],
   [
    "2024-05",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-05",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-05",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-05",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-05",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2024-05",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2024-05",
    "hci",
    "usability"
   ],
@@ -1825,10 +1930,40 @@
   [
    "2024-06",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2024-06",
+   "hardware",
    "eye-trackers"
   ],
   [
    "2024-06",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-06",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-06",
+   "hci",
+   "gaming"
+  ],
+  [
+   "2024-06",
    "ml-ai",
    "attention-models"
   ],
@@ -1916,6 +2051,11 @@
    "2024-06",
    "psychology",
    "clinical"
+  ],
+  [
+   "2024-06",
+   "psychology",
+   "infrared"
   ],
   [
    "2024-06",
@@ -1984,6 +2124,31 @@
   ],
   [
    "2024-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-07",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2024-07",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-07",
+   "hci",
+   "taxonomy-paper"
+  ],
+  [
+   "2024-07",
    "hci",
    "usability"
   ],
@@ -2165,6 +2330,16 @@
   [
    "2024-08",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2024-08",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2024-08",
+   "hci",
    "calibration"
   ],
   [
@@ -2329,698 +2504,833 @@
   ],
   [
    "2024-09",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-09",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-09",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2024-09",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2024-09",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2024-09",
-   "vr-ar",
-   "vr-interaction"
-  ],
-  [
-   "2024-09",
-   "vr-ar",
-   "vr-interaction"
-  ],
-  [
-   "2024-10",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-10",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-10",
-   "hci",
-   "usability"
-  ],
-  [
-   "2024-10",
-   "hci",
-   "usability"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-10",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-10",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-10",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2024-11",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-11",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-11",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-11",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-11",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-11",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-11",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-11",
-   "applications",
-   "medical"
-  ],
-  [
-   "2024-11",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-11",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-11",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-11",
-   "hci",
-   "usability"
-  ],
-  [
-   "2024-11",
-   "hci",
-   "usability"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-11",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-11",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-11",
-   "vr-ar",
-   "et-in-ar"
-  ],
-  [
-   "2024-11",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2024-12",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-12",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-12",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2024-12",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2024-12",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2024-12",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-12",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-12",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2024-12",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2024-12",
-   "hci",
-   "usability"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-12",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2024-12",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-01",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-01",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-01",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-01",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-01",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-01",
    "hardware",
    "eye-trackers"
   ],
   [
-   "2025-01",
+   "2024-09",
    "hci",
-   "gaze-interfaces"
+   "calibration"
   ],
   [
-   "2025-01",
+   "2024-09",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-09",
    "ml-ai",
    "attention-models"
   ],
   [
-   "2025-01",
+   "2024-09",
    "ml-ai",
-   "attention-models"
+   "saliency-prediction"
   ],
   [
-   "2025-01",
+   "2024-09",
    "ml-ai",
-   "attention-models"
+   "saliency-prediction"
   ],
   [
-   "2025-01",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-01",
+   "2024-09",
    "ml-ai",
    "transformers"
   ],
   [
-   "2025-01",
+   "2024-09",
    "ml-ai",
    "transformers"
   ],
   [
-   "2025-01",
+   "2024-09",
    "ml-ai",
    "transformers"
   ],
   [
-   "2025-01",
+   "2024-09",
    "ml-ai",
    "transformers"
   ],
   [
-   "2025-01",
+   "2024-09",
    "psychology",
    "attention"
   ],
   [
-   "2025-01",
+   "2024-09",
    "psychology",
    "attention"
   ],
   [
-   "2025-01",
+   "2024-09",
    "psychology",
    "clinical"
   ],
   [
-   "2025-01",
+   "2024-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-09",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-09",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2024-09",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2024-09",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2024-09",
+   "vr-ar",
+   "vr-interaction"
+  ],
+  [
+   "2024-09",
+   "vr-ar",
+   "vr-interaction"
+  ],
+  [
+   "2024-10",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-10",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-10",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2024-10",
+   "hci",
+   "medical"
+  ],
+  [
+   "2024-10",
+   "hci",
+   "usability"
+  ],
+  [
+   "2024-10",
+   "hci",
+   "usability"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "eye-trackers"
+  ],
+  [
+   "2024-10",
    "survey",
-   "hybrid"
+   "infrared"
+  ],
+  [
+   "2024-10",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2024-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-11",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-11",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-11",
+   "applications",
+   "medical"
+  ],
+  [
+   "2024-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-11",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2024-11",
+   "hci",
+   "medical"
+  ],
+  [
+   "2024-11",
+   "hci",
+   "usability"
+  ],
+  [
+   "2024-11",
+   "hci",
+   "usability"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-11",
+   "vr-ar",
+   "et-in-ar"
+  ],
+  [
+   "2024-11",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2024-12",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-12",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-12",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2024-12",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2024-12",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2024-12",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-12",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-12",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2024-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2024-12",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2024-12",
+   "hci",
+   "usability"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-12",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2024-12",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-01",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-01",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-01",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "gaze-interfaces"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-01",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-01",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-01",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-01",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-01",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-01",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-01",
+   "psychology",
+   "infrared"
   ],
   [
    "2025-01",
@@ -3100,6 +3410,16 @@
   [
    "2025-02",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-02",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-02",
+   "applications",
    "medical"
   ],
   [
@@ -3130,6 +3450,21 @@
   [
    "2025-02",
    "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-02",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-02",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-02",
+   "hci",
    "eye-trackers"
   ],
   [
@@ -3280,6 +3615,16 @@
   [
    "2025-03",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-03",
+   "applications",
    "medical"
   ],
   [
@@ -3289,8 +3634,43 @@
   ],
   [
    "2025-03",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-03",
    "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2025-03",
+   "hci",
+   "infrared"
   ],
   [
    "2025-03",
@@ -3445,6 +3825,11 @@
   [
    "2025-03",
    "vr-ar",
+   "calibration"
+  ],
+  [
+   "2025-03",
+   "vr-ar",
    "et-in-vr"
   ],
   [
@@ -3526,6 +3911,11 @@
    "2025-04",
    "applications",
    "assistive-tech"
+  ],
+  [
+   "2025-04",
+   "applications",
+   "infrared"
   ],
   [
    "2025-04",
@@ -3566,6 +3956,11 @@
    "2025-04",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2025-04",
+   "hci",
+   "gaze-estimation"
   ],
   [
    "2025-04",
@@ -3575,6 +3970,11 @@
   [
    "2025-04",
    "hci",
+   "infrared"
+  ],
+  [
+   "2025-04",
+   "hci",
    "usability"
   ],
   [
@@ -3659,980 +4059,1160 @@
   ],
   [
    "2025-04",
-   "survey",
-   "literature-review"
-  ],
-  [
-   "2025-04",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-04",
-   "vr-ar",
-   "vr-interaction"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-05",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-05",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-05",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-05",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2025-05",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2025-05",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-05",
-   "vr-ar",
-   "vr-hardware"
-  ],
-  [
-   "2025-05",
-   "vr-ar",
-   "vr-hardware"
-  ],
-  [
-   "2025-05",
-   "vr-ar",
-   "vr-interaction"
-  ],
-  [
-   "2025-06",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-06",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-06",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-06",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-06",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-06",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-06",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-06",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-06",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-06",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-06",
-   "hci",
-   "usability"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-06",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-06",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-06",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-06",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-06",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-06",
-   "vr-ar",
-   "et-in-ar"
-  ],
-  [
-   "2025-07",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-07",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-07",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-07",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-07",
-   "algorithms",
-   "scanpath-analysis"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-07",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-07",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-07",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-07",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-07",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-07",
-   "hardware",
-   "eye-trackers"
-  ],
-  [
-   "2025-07",
-   "hci",
-   "usability"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-07",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-07",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-07",
-   "vr-ar",
-   "et-in-ar"
-  ],
-  [
-   "2025-07",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-08",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-08",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-08",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-08",
-   "algorithms",
-   "heatmap-generation"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-08",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-08",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-08",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-08",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-08",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-08",
-   "hardware",
-   "eye-trackers"
-  ],
-  [
-   "2025-08",
-   "hci",
-   "usability"
-  ],
-  [
-   "2025-08",
-   "hci",
-   "usability"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-08",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2025-08",
-   "psychology",
-   "reading"
-  ],
-  [
-   "2025-08",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-08",
-   "vr-ar",
-   "et-in-vr"
-  ],
-  [
-   "2025-08",
-   "vr-ar",
-   "vr-hardware"
-  ],
-  [
-   "2025-08",
-   "vr-ar",
-   "vr-interaction"
-  ],
-  [
-   "2025-09",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-09",
-   "algorithms",
-   "gaze-estimation"
-  ],
-  [
-   "2025-09",
-   "algorithms",
-   "scanpath-analysis"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "assistive-tech"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-09",
-   "applications",
-   "medical"
-  ],
-  [
-   "2025-09",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-09",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-09",
-   "hardware",
-   "calibration"
-  ],
-  [
-   "2025-09",
-   "hardware",
-   "eye-trackers"
-  ],
-  [
-   "2025-09",
-   "hci",
-   "usability"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "attention-models"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "foveated-vision"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "saliency-prediction"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-09",
-   "ml-ai",
-   "transformers"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "attention"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-09",
-   "psychology",
-   "clinical"
-  ],
-  [
-   "2025-09",
    "survey",
    "literature-review"
   ],
   [
+   "2025-04",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-04",
+   "vr-ar",
+   "vr-interaction"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-05",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-05",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-05",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-05",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-05",
+   "hardware",
+   "et-in-ar"
+  ],
+  [
+   "2025-05",
+   "hardware",
+   "gaming"
+  ],
+  [
+   "2025-05",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-05",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2025-05",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2025-05",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-05",
+   "vr-ar",
+   "vr-hardware"
+  ],
+  [
+   "2025-05",
+   "vr-ar",
+   "vr-hardware"
+  ],
+  [
+   "2025-05",
+   "vr-ar",
+   "vr-interaction"
+  ],
+  [
+   "2025-06",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-06",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-06",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-06",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-06",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-06",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-06",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-06",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-06",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-06",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-06",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-06",
+   "hci",
+   "usability"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-06",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-06",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-06",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-06",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-06",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-06",
+   "survey",
+   "infrared"
+  ],
+  [
+   "2025-06",
+   "survey",
+   "infrared"
+  ],
+  [
+   "2025-06",
+   "vr-ar",
+   "et-in-ar"
+  ],
+  [
+   "2025-07",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-07",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-07",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-07",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-07",
+   "algorithms",
+   "scanpath-analysis"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-07",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-07",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-07",
+   "hci",
+   "usability"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-07",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-07",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-07",
+   "vr-ar",
+   "et-in-ar"
+  ],
+  [
+   "2025-07",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-08",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-08",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-08",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-08",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-08",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "hardware",
+   "gaze-estimation"
+  ],
+  [
+   "2025-08",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-08",
+   "hci",
+   "usability"
+  ],
+  [
+   "2025-08",
+   "hci",
+   "usability"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-08",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2025-08",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2025-08",
+   "survey",
+   "infrared"
+  ],
+  [
+   "2025-08",
+   "vr-ar",
+   "calibration"
+  ],
+  [
+   "2025-08",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-08",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2025-08",
+   "vr-ar",
+   "vr-hardware"
+  ],
+  [
+   "2025-08",
+   "vr-ar",
+   "vr-interaction"
+  ],
+  [
+   "2025-09",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-09",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2025-09",
+   "algorithms",
+   "scanpath-analysis"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-09",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-09",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-09",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-09",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2025-09",
+   "hci",
+   "usability"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "foveated-vision"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-09",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "attention"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-09",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2025-09",
+   "survey",
+   "literature-review"
+  ],
+  [
    "2025-09",
    "vr-ar",
    "et-in-vr"
@@ -4670,7 +5250,22 @@
   [
    "2025-10",
    "applications",
-   "medical"
+   "calibration"
+  ],
+  [
+   "2025-10",
+   "applications",
+   "calibration"
+  ],
+  [
+   "2025-10",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "applications",
+   "eye-trackers"
   ],
   [
    "2025-10",
@@ -4696,11 +5291,66 @@
    "2025-10",
    "applications",
    "medical"
+  ],
+  [
+   "2025-10",
+   "applications",
+   "medical"
+  ],
+  [
+   "2025-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-10",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-10",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-10",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2025-10",
+   "hci",
+   "gaming"
   ],
   [
    "2025-10",
    "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2025-10",
+   "hci",
+   "infrared"
   ],
   [
    "2025-10",
@@ -4800,6 +5450,11 @@
   [
    "2025-10",
    "psychology",
+   "infrared"
+  ],
+  [
+   "2025-10",
+   "psychology",
    "reading"
   ],
   [
@@ -4840,7 +5495,27 @@
   [
    "2025-11",
    "applications",
-   "medical"
+   "calibration"
+  ],
+  [
+   "2025-11",
+   "applications",
+   "calibration"
+  ],
+  [
+   "2025-11",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-11",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2025-11",
+   "applications",
+   "infrared"
   ],
   [
    "2025-11",
@@ -4854,8 +5529,8 @@
   ],
   [
    "2025-11",
-   "hardware",
-   "calibration"
+   "applications",
+   "medical"
   ],
   [
    "2025-11",
@@ -4870,6 +5545,26 @@
   [
    "2025-11",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2025-11",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-11",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2025-11",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2025-11",
+   "hci",
    "eye-trackers"
   ],
   [
@@ -5050,6 +5745,21 @@
   [
    "2025-12",
    "applications",
+   "calibration"
+  ],
+  [
+   "2025-12",
+   "applications",
+   "calibration"
+  ],
+  [
+   "2025-12",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2025-12",
+   "applications",
    "medical"
   ],
   [
@@ -5091,6 +5801,51 @@
    "2025-12",
    "hardware",
    "calibration"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "fixation-detection"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2025-12",
+   "hardware",
+   "infrared"
   ],
   [
    "2025-12",
@@ -5314,68 +6069,8 @@
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
+   "applications",
+   "assistive-tech"
   ],
   [
    "2026-01",
@@ -5400,7 +6095,12 @@
   [
    "2026-01",
    "applications",
-   "assistive-tech"
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "applications",
+   "eye-trackers"
   ],
   [
    "2026-01",
@@ -5430,6 +6130,56 @@
   [
    "2026-01",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-01",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-01",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-01",
+   "hci",
    "eye-trackers"
   ],
   [
@@ -5440,6 +6190,16 @@
   [
    "2026-01",
    "hci",
+   "infrared"
+  ],
+  [
+   "2026-01",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-01",
+   "hci",
    "usability"
   ],
   [
@@ -5575,7 +6335,12 @@
   [
    "2026-01",
    "psychology",
-   "clinical"
+   "calibration"
+  ],
+  [
+   "2026-01",
+   "psychology",
+   "calibration"
   ],
   [
    "2026-01",
@@ -5606,6 +6371,21 @@
    "2026-01",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-01",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-01",
+   "psychology",
+   "infrared"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "calibration"
   ],
   [
    "2026-01",
@@ -5645,6 +6425,16 @@
   [
    "2026-02",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-02",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2026-02",
+   "applications",
    "medical"
   ],
   [
@@ -5676,6 +6466,26 @@
    "2026-02",
    "hardware",
    "calibration"
+  ],
+  [
+   "2026-02",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-02",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-02",
+   "hci",
+   "education"
+  ],
+  [
+   "2026-02",
+   "hci",
+   "eye-trackers"
   ],
   [
    "2026-02",
@@ -5930,6 +6740,21 @@
   [
    "2026-03",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-03",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-03",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-03",
+   "applications",
    "medical"
   ],
   [
@@ -5986,6 +6811,26 @@
    "2026-03",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2026-03",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-03",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-03",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-03",
+   "hci",
+   "infrared"
   ],
   [
    "2026-03",
@@ -6290,7 +7135,12 @@
   [
    "2026-04",
    "applications",
-   "medical"
+   "calibration"
+  ],
+  [
+   "2026-04",
+   "applications",
+   "eye-trackers"
   ],
   [
    "2026-04",
@@ -6311,6 +7161,21 @@
    "2026-04",
    "applications",
    "medical"
+  ],
+  [
+   "2026-04",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-04",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-04",
+   "hardware",
+   "calibration"
   ],
   [
    "2026-04",
@@ -6331,6 +7196,66 @@
    "2026-04",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "gaze-estimation"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-04",
+   "hci",
+   "infrared"
   ],
   [
    "2026-04",
@@ -6551,6 +7476,11 @@
    "2026-04",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-04",
+   "psychology",
+   "infrared"
   ],
   [
    "2026-04",
@@ -6610,7 +7540,32 @@
   [
    "2026-05",
    "applications",
-   "medical"
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "gaze-estimation"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "infrared"
   ],
   [
    "2026-05",
@@ -6626,6 +7581,21 @@
    "2026-05",
    "applications",
    "medical"
+  ],
+  [
+   "2026-05",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-05",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-05",
+   "hardware",
+   "calibration"
   ],
   [
    "2026-05",
@@ -6665,7 +7635,37 @@
   [
    "2026-05",
    "hci",
+   "education"
+  ],
+  [
+   "2026-05",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-05",
+   "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2026-05",
+   "hci",
+   "infrared"
   ],
   [
    "2026-05",
@@ -7036,6 +8036,11 @@
    "2026-05",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-05",
+   "psychology",
+   "eye-trackers"
   ],
   [
    "2026-05",
@@ -7120,6 +8125,11 @@
   [
    "2026-06",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "applications",
    "medical"
   ],
   [
@@ -7166,6 +8176,36 @@
    "2026-06",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-06",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-06",
+   "hci",
+   "infrared"
   ],
   [
    "2026-06",
@@ -7555,6 +8595,21 @@
   [
    "2026-07",
    "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "applications",
    "medical"
   ],
   [
@@ -7589,6 +8644,36 @@
   ],
   [
    "2026-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-07",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-07",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-07",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-07",
    "ml-ai",
    "attention-models"
   ],
@@ -7806,6 +8891,16 @@
    "2026-07",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-07",
+   "psychology",
+   "eye-trackers"
+  ],
+  [
+   "2026-07",
+   "psychology",
+   "eye-trackers"
   ],
   [
    "2026-07",
@@ -7855,6 +8950,21 @@
   [
    "2026-08",
    "applications",
+   "calibration"
+  ],
+  [
+   "2026-08",
+   "applications",
+   "infrared"
+  ],
+  [
+   "2026-08",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-08",
+   "applications",
    "medical"
   ],
   [
@@ -7900,6 +9010,31 @@
   [
    "2026-08",
    "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-08",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-08",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-08",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-08",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-08",
+   "hci",
    "eye-trackers"
   ],
   [
@@ -8061,6 +9196,11 @@
    "2026-08",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-08",
+   "psychology",
+   "infrared"
   ],
   [
    "2026-08",
@@ -8100,7 +9240,12 @@
   [
    "2026-09",
    "applications",
-   "medical"
+   "infrared"
+  ],
+  [
+   "2026-09",
+   "applications",
+   "infrared"
   ],
   [
    "2026-09",
@@ -8126,6 +9271,21 @@
    "2026-09",
    "applications",
    "medical"
+  ],
+  [
+   "2026-09",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-09",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-09",
+   "hardware",
+   "calibration"
   ],
   [
    "2026-09",
@@ -8159,8 +9319,28 @@
   ],
   [
    "2026-09",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-09",
+   "hci",
+   "eye-trackers"
+  ],
+  [
+   "2026-09",
    "hci",
    "gaze-interfaces"
+  ],
+  [
+   "2026-09",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-09",
+   "hci",
+   "infrared"
   ],
   [
    "2026-09",
@@ -8430,6 +9610,16 @@
   [
    "2026-09",
    "psychology",
+   "eye-trackers"
+  ],
+  [
+   "2026-09",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-09",
+   "psychology",
    "reading"
   ],
   [
@@ -8494,8 +9684,8 @@
   ],
   [
    "2026-10",
-   "hardware",
-   "calibration"
+   "applications",
+   "medical"
   ],
   [
    "2026-10",
@@ -8526,6 +9716,26 @@
    "2026-10",
    "hardware",
    "calibration"
+  ],
+  [
+   "2026-10",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-10",
+   "hardware",
+   "eye-trackers"
+  ],
+  [
+   "2026-10",
+   "hci",
+   "calibration"
+  ],
+  [
+   "2026-10",
+   "hci",
+   "usability"
   ],
   [
    "2026-10",
@@ -8759,8 +9969,163 @@
   ],
   [
    "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-10",
    "psychology",
-   "clinical"
+   "attention"
   ],
   [
    "2026-10",
@@ -8876,6 +10241,71 @@
    "2026-10",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "gaming"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-10",
+   "psychology",
+   "reading"
   ],
   [
    "2026-10",
@@ -8894,8 +10324,88 @@
   ],
   [
    "2026-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2026-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2026-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2026-11",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2026-11",
+   "algorithms",
+   "heatmap-generation"
+  ],
+  [
+   "2026-11",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-11",
    "hardware",
    "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-11",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-11",
+   "hci",
+   "infrared"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "attention-models"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "attention-models"
   ],
   [
    "2026-11",
@@ -8920,6 +10430,151 @@
   [
    "2026-11",
    "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "saliency-prediction"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
+   "transformers"
+  ],
+  [
+   "2026-11",
+   "ml-ai",
    "transformers"
   ],
   [
@@ -8941,12 +10596,224 @@
    "2026-11",
    "psychology",
    "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "eye-trackers"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "psychology",
+   "reading"
+  ],
+  [
+   "2026-11",
+   "vr-ar",
+   "et-in-ar"
+  ],
+  [
+   "2026-11",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2026-12",
+   "algorithms",
+   "gaze-estimation"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "assistive-tech"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "calibration"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "eye-trackers"
+  ],
+  [
+   "2026-12",
+   "applications",
+   "medical"
+  ],
+  [
+   "2026-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-12",
+   "hardware",
+   "calibration"
+  ],
+  [
+   "2026-12",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-12",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-12",
+   "psychology",
+   "clinical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "calibration"
+  ],
+  [
+   "2026-12",
+   "vr-ar",
+   "et-in-vr"
+  ],
+  [
+   "2026-12",
+   "vr-ar",
+   "vr-hardware"
   ]
  ],
  "venues": [
   {
-   "name": "MED",
-   "papers": 12
+   "name": "Zenodo (CERN European Organization for Nuclear Research)",
+   "papers": 10
+  },
+  {
+   "name": "NeurIPS 2026",
+   "papers": 7
+  },
+  {
+   "name": "Communications in computer and information science",
+   "papers": 5
+  },
+  {
+   "name": "International Journal for Research in Applied Science and Engineering Technology",
+   "papers": 4
   },
   {
    "name": "ECCV 2024",
@@ -8957,7 +10824,31 @@
    "papers": 3
   },
   {
-   "name": "NeurIPS 2026",
+   "name": "CRC Press eBooks",
+   "papers": 3
+  },
+  {
+   "name": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "papers": 3
+  },
+  {
+   "name": "International Scientific Journal of Engineering and Management",
+   "papers": 3
+  },
+  {
+   "name": "Open Science Framework",
+   "papers": 3
+  },
+  {
+   "name": "IEEE Transactions on Visualization and Computer Graphics",
+   "papers": 3
+  },
+  {
+   "name": "Wiley eBooks",
+   "papers": 3
+  },
+  {
+   "name": "Behavior Research Methods",
    "papers": 3
   },
   {
@@ -8967,149 +10858,113 @@
   {
    "name": "ECCV 2026",
    "papers": 2
-  },
-  {
-   "name": "PMC",
-   "papers": 2
-  },
-  {
-   "name": "CVPR 2024",
-   "papers": 2
-  },
-  {
-   "name": "ECCV2024 workshop",
-   "papers": 1
-  },
-  {
-   "name": "IROS 2024",
-   "papers": 1
-  },
-  {
-   "name": "CVPR2024",
-   "papers": 1
-  },
-  {
-   "name": "CIKM 2026",
-   "papers": 1
-  },
-  {
-   "name": "Achieving Success with Your Leadership Project",
-   "papers": 1
-  },
-  {
-   "name": "ICRA 2026",
-   "papers": 1
-  },
-  {
-   "name": "ICML 2025",
-   "papers": 1
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "transformer attention",
-   "recent": 19,
-   "total": 25,
-   "burst_score": 1.58,
-   "recent_share": 0.023
+   "recent": 20,
+   "total": 27,
+   "burst_score": 1.52,
+   "recent_share": 0.0197
   },
   {
    "keyword": "oculomotor",
-   "recent": 6,
-   "total": 11,
+   "recent": 11,
+   "total": 20,
    "burst_score": 1.13,
-   "recent_share": 0.0073
+   "recent_share": 0.0108
+  },
+  {
+   "keyword": "scanpath",
+   "recent": 18,
+   "total": 34,
+   "burst_score": 1.09,
+   "recent_share": 0.0178
+  },
+  {
+   "keyword": "visual attention",
+   "recent": 48,
+   "total": 96,
+   "burst_score": 1.03,
+   "recent_share": 0.0473
   },
   {
    "keyword": "gaze synthesis",
    "recent": 1,
    "total": 2,
-   "burst_score": 1.04,
-   "recent_share": 0.0012
+   "burst_score": 1.03,
+   "recent_share": 0.001
   },
   {
    "keyword": "attention mechanism",
-   "recent": 156,
-   "total": 324,
-   "burst_score": 1.0,
-   "recent_share": 0.1891
-  },
-  {
-   "keyword": "scanpath",
-   "recent": 14,
-   "total": 29,
-   "burst_score": 1.0,
-   "recent_share": 0.017
-  },
-  {
-   "keyword": "visual attention",
-   "recent": 32,
-   "total": 69,
-   "burst_score": 0.96,
-   "recent_share": 0.0388
+   "recent": 173,
+   "total": 352,
+   "burst_score": 1.01,
+   "recent_share": 0.1706
   },
   {
    "keyword": "fixation",
-   "recent": 31,
-   "total": 80,
-   "burst_score": 0.8,
-   "recent_share": 0.0376
+   "recent": 53,
+   "total": 111,
+   "burst_score": 0.98,
+   "recent_share": 0.0523
   },
   {
    "keyword": "saccade",
-   "recent": 9,
-   "total": 25,
-   "burst_score": 0.75,
-   "recent_share": 0.0109
+   "recent": 14,
+   "total": 32,
+   "burst_score": 0.9,
+   "recent_share": 0.0138
   },
   {
    "keyword": "gaze tracking",
-   "recent": 8,
-   "total": 22,
-   "burst_score": 0.75,
-   "recent_share": 0.0097
+   "recent": 26,
+   "total": 62,
+   "burst_score": 0.86,
+   "recent_share": 0.0256
   },
   {
    "keyword": "gaze estimation",
-   "recent": 42,
-   "total": 117,
-   "burst_score": 0.74,
-   "recent_share": 0.0509
+   "recent": 59,
+   "total": 153,
+   "burst_score": 0.79,
+   "recent_share": 0.0582
+  },
+  {
+   "keyword": "eye tracking",
+   "recent": 53,
+   "total": 140,
+   "burst_score": 0.78,
+   "recent_share": 0.0523
+  },
+  {
+   "keyword": "augmented reality",
+   "recent": 21,
+   "total": 61,
+   "burst_score": 0.71,
+   "recent_share": 0.0207
   },
   {
    "keyword": "saliency prediction",
-   "recent": 16,
-   "total": 51,
-   "burst_score": 0.65,
-   "recent_share": 0.0194
+   "recent": 18,
+   "total": 53,
+   "burst_score": 0.7,
+   "recent_share": 0.0178
+  },
+  {
+   "keyword": "pupillometry",
+   "recent": 1,
+   "total": 3,
+   "burst_score": 0.68,
+   "recent_share": 0.001
   },
   {
    "keyword": "foveated vision",
    "recent": 3,
    "total": 10,
    "burst_score": 0.62,
-   "recent_share": 0.0036
-  },
-  {
-   "keyword": "eye tracking",
-   "recent": 19,
-   "total": 66,
-   "burst_score": 0.6,
-   "recent_share": 0.023
-  },
-  {
-   "keyword": "augmented reality",
-   "recent": 11,
-   "total": 40,
-   "burst_score": 0.57,
-   "recent_share": 0.0133
-  },
-  {
-   "keyword": "foveated rendering",
-   "recent": 5,
-   "total": 19,
-   "burst_score": 0.55,
-   "recent_share": 0.0061
+   "recent_share": 0.003
   }
  ]
 }
