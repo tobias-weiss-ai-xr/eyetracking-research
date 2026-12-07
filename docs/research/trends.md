@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-05  
-**Window:** since 2025-12 — 1014 of 2082 papers
+**Generated:** 2026-12-07  
+**Window:** since 2025-12 — 1014 of 2083 papers
 
 ## 🔥 Keyword Bursts
 
@@ -12,7 +12,7 @@
 | oculomotor | 11 | 20 | 1.1× |
 | attention mechanism | 173 | 352 | 1.0× |
 | fixation | 53 | 111 | 1.0× |
-| visual attention | 48 | 96 | 1.0× |
+| visual attention | 48 | 97 | 1.0× |
 | gaze synthesis | 1 | 2 | 1.0× |
 | gaze tracking | 26 | 62 | 0.9× |
 | saccade | 14 | 32 | 0.9× |

@@ -2974,6 +2974,10 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 #### Eye Tracking Devices
 
+##### 2025
+
+- [2025] **Data Management Plan** *CORDIS* [[paper](https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51ddd1835&appId=PPGMS)]
+
 ##### 2024
 
 - [2024] **Eye-tracking on virtual reality: a survey** *Virtual Reality* [[paper](https://doi.org/10.1007/s10055-023-00903-y)]
@@ -3043,7 +3047,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2082 papers** across **9 categories**.  
+**2083 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
@@ -3057,7 +3061,7 @@ Sources: **arXiv** 1802 (87%).
 | algorithms | **186** | 65 | ███░░░░░░░░░ |
 | hci | **168** | 62 | ███░░░░░░░░░ |
 | vr-ar | **83** | 25 | █░░░░░░░░░░░ |
-| survey | **15** | 2 | █░░░░░░░░░░░ |
+| survey | **16** | 2 | █░░░░░░░░░░░ |
 | evaluation | **2** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -3081,7 +3085,7 @@ Sources: **arXiv** 1802 (87%).
 | 2022 | 3 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
 | 2024 | 432 | █████░░░░░░░ |
-| 2025 | 583 | ███████░░░░░ |
+| 2025 | 584 | ███████░░░░░ |
 | 2026 | 949 | ████████████ |
 
 ### Momentum (hottest categories)
@@ -3096,7 +3100,7 @@ Sources: **arXiv** 1802 (87%).
 | Applications | 284 | 8.7/mo | 37% | 28 |
 | Vr Ar | 83 | 2.1/mo | 30% | 23 |
 | Evaluation | 2 | 0.0/mo | 0% | 0 |
-| Survey | 15 | 0.2/mo | 13% | -47 |
+| Survey | 16 | 0.2/mo | 12% | -54 |
 
 ### Trending keywords
 
@@ -3105,8 +3109,8 @@ Sources: **arXiv** 1802 (87%).
 | transformer attention | 20 | 1.52 |
 | oculomotor | 11 | 1.13 |
 | scanpath | 18 | 1.09 |
-| visual attention | 48 | 1.03 |
 | gaze synthesis | 1 | 1.03 |
+| visual attention | 48 | 1.02 |
 | attention mechanism | 173 | 1.01 |
 | fixation | 53 | 0.98 |
 | saccade | 14 | 0.9 |

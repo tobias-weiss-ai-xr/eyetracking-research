@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-05  
-**Corpus:** 2,082 papers across 9 categories
+**Generated:** 2026-12-07  
+**Corpus:** 2,083 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -18,7 +18,7 @@
 | 5 | Gaze Analysis Algorithms | 186 |
 | 6 | Human-Computer Interaction | 168 |
 | 7 | VR, AR & XR | 83 |
-| 8 | Surveys & Reviews | 15 |
+| 8 | Surveys & Reviews | 16 |
 
 **Time span:** 2002–2026 (median year 2017)
 **Dominant aspects:** Transformer-Based Models (307), Clinical Psychology (256), Saliency Prediction (208)
@@ -37,7 +37,7 @@
 | Applications | 284 | 104 | 114 | -9% | 37% | 8.7 |
 | Vr Ar | 83 | 25 | 27 | -7% | 30% | 2.1 |
 | Evaluation | 2 | 0 | 0 | — | 0% | 0.0 |
-| Survey | 15 | 2 | 5 | -60% | 13% | 0.2 |
+| Survey | 16 | 2 | 6 | -67% | 12% | 0.2 |
 
 ---
 
@@ -145,7 +145,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 15 papers
+**Corpus size:** 16 papers
 
 **Recent papers:**
 

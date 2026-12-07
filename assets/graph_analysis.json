@@ -174,26 +174,26 @@
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 15,
+   "count": 16,
    "trajectory": {
     "2012": 1,
     "2017": 1,
     "2019": 1,
     "2023": 1,
     "2024": 4,
-    "2025": 5,
+    "2025": 6,
     "2026": 2
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 15,
+    "total": 16,
     "recent": 2,
-    "prior": 5,
-    "growth_pct": -60.0,
-    "recent_share": 0.133,
+    "prior": 6,
+    "growth_pct": -66.7,
+    "recent_share": 0.125,
     "papers_per_month": 0.2,
-    "score": -46.7
+    "score": -54.2
    }
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "eye-trackers",
    "name": "Eye Tracking Devices",
-   "count": 136
+   "count": 137
   },
   {
    "id": "fixation-detection",
@@ -4526,6 +4526,11 @@
    "2025-06",
    "psychology",
    "clinical"
+  ],
+  [
+   "2025-06",
+   "survey",
+   "eye-trackers"
   ],
   [
    "2025-06",
@@ -10883,18 +10888,18 @@
    "recent_share": 0.0178
   },
   {
-   "keyword": "visual attention",
-   "recent": 48,
-   "total": 96,
-   "burst_score": 1.03,
-   "recent_share": 0.0473
-  },
-  {
    "keyword": "gaze synthesis",
    "recent": 1,
    "total": 2,
    "burst_score": 1.03,
    "recent_share": 0.001
+  },
+  {
+   "keyword": "visual attention",
+   "recent": 48,
+   "total": 97,
+   "burst_score": 1.02,
+   "recent_share": 0.0473
   },
   {
    "keyword": "attention mechanism",
