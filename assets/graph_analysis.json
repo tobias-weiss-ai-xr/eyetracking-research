@@ -75,24 +75,24 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 242,
+   "count": 244,
    "trajectory": {
     "2022": 1,
     "2023": 14,
-    "2024": 56,
+    "2024": 57,
     "2025": 79,
-    "2026": 92
+    "2026": 93
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 242,
-    "recent": 108,
+    "total": 244,
+    "recent": 109,
     "prior": 64,
-    "growth_pct": 68.8,
-    "recent_share": 0.446,
-    "papers_per_month": 9.0,
-    "score": 113.4
+    "growth_pct": 70.3,
+    "recent_share": 0.447,
+    "papers_per_month": 9.1,
+    "score": 115.0
    }
   },
   {
@@ -248,7 +248,7 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 203
+   "count": 204
   },
   {
    "id": "clinical",
@@ -313,7 +313,7 @@
   {
    "id": "infrared",
    "name": "Infrared-Based Tracking",
-   "count": 74
+   "count": 75
   },
   {
    "id": "input-methods",
@@ -2131,6 +2131,11 @@
    "2024-07",
    "hardware",
    "eye-trackers"
+  ],
+  [
+   "2024-07",
+   "hardware",
+   "infrared"
   ],
   [
    "2024-07",
@@ -8180,6 +8185,11 @@
   [
    "2026-06",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2026-06",
+   "hardware",
    "eye-trackers"
   ],
   [
@@ -10885,7 +10895,7 @@
    "recent": 18,
    "total": 34,
    "burst_score": 1.09,
-   "recent_share": 0.0178
+   "recent_share": 0.0177
   },
   {
    "keyword": "gaze synthesis",
@@ -10906,14 +10916,14 @@
    "recent": 173,
    "total": 352,
    "burst_score": 1.01,
-   "recent_share": 0.1706
+   "recent_share": 0.1704
   },
   {
    "keyword": "fixation",
    "recent": 53,
    "total": 111,
    "burst_score": 0.98,
-   "recent_share": 0.0523
+   "recent_share": 0.0522
   },
   {
    "keyword": "saccade",
@@ -10934,14 +10944,14 @@
    "recent": 59,
    "total": 153,
    "burst_score": 0.79,
-   "recent_share": 0.0582
+   "recent_share": 0.0581
   },
   {
    "keyword": "eye tracking",
-   "recent": 53,
-   "total": 140,
-   "burst_score": 0.78,
-   "recent_share": 0.0523
+   "recent": 54,
+   "total": 141,
+   "burst_score": 0.79,
+   "recent_share": 0.0532
   },
   {
    "keyword": "augmented reality",
@@ -10955,7 +10965,7 @@
    "recent": 18,
    "total": 53,
    "burst_score": 0.7,
-   "recent_share": 0.0178
+   "recent_share": 0.0177
   },
   {
    "keyword": "pupillometry",

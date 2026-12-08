@@ -366,6 +366,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2026] **NaviCache: Test-Time Self-Calibration Caching for Video Generation** *ICML 2026* [[paper](https://arxiv.org/abs/2606.26795)]
 - [2026] **Quantile Adaptive Temperature Scaling for Confidence Calibration** [[paper](https://arxiv.org/abs/2606.21749)]
 - [2026] **Reliability-Aware Prototype Calibration for Frozen Pose-Flow Video Anomaly Detection** [[paper](https://arxiv.org/abs/2606.20312)]
+- [2026] **CheatCam: Detection of Abnormal Eye Movement during Online Subject Examination Using Real-Time Eye Tracking** *Sciendo eBooks* [[paper](https://doi.org/10.2478/9788368412468-073)]
 - [2026] **Calibration-Informative Region Selection for Online LiDAR--Camera Calibration in Agricultural Environments** [[paper](https://arxiv.org/abs/2605.23580)]
 - [2026] **Curriculum Group Policy Optimization: Adaptive Sampling for Unleashing the Potential of Text-to-Image Generation** [[paper](https://arxiv.org/abs/2605.17807)]
 - [2026] **Implicit Multi-Camera System Calibration Using Gaussian Processes** [[paper](https://arxiv.org/abs/2605.07491)]
@@ -527,6 +528,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2024
 
 - [2024] **Eye-tracking in Mixed Reality for Diagnosis of Neurodegenerative Diseases** *Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)* [[paper](https://arxiv.org/abs/2404.12984)]
+- [2024] **PRESENCE ONLINE: WHAT DOES ENHANCED PRESENCE REALLY MEAN?** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2024.0605)]
 - [2024] **eyeScrollR: A software method for reproducible mapping of eye-tracking data from scrollable web pages** *Behavior Research Methods* [[paper](https://dx.doi.org/10.3758/s13428-024-02343-1)]
 - [2024] **Human Attention in Virtual Reality Applications: Exploration of VR Artwork** *NECTAR - Northampton Electronic Collection of Thesis and Research (University of Northampton)* [[paper](https://nectar.northampton.ac.uk/id/eprint/20835/1/Dohan_Murtada_2024_Human_Attention_in_Virtual_Reality_Applications_Exploration_of_VR_Artwork.pdf)]
 
@@ -3047,8 +3049,8 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2083 papers** across **9 categories**.  
-Sources: **arXiv** 1802 (87%).  
+**2085 papers** across **9 categories**.  
+Sources: **arXiv** 1802 (86%).  
 
 ### Top categories
 
@@ -3057,7 +3059,7 @@ Sources: **arXiv** 1802 (87%).
 | ml-ai | **690** | 406 | ████████████ |
 | psychology | **412** | 242 | ███████░░░░░ |
 | applications | **284** | 104 | █████░░░░░░░ |
-| hardware | **242** | 108 | ████░░░░░░░░ |
+| hardware | **244** | 109 | ████░░░░░░░░ |
 | algorithms | **186** | 65 | ███░░░░░░░░░ |
 | hci | **168** | 62 | ███░░░░░░░░░ |
 | vr-ar | **83** | 25 | █░░░░░░░░░░░ |
@@ -3084,9 +3086,9 @@ Sources: **arXiv** 1802 (87%).
 | 2021 | 2 | █░░░░░░░░░░░ |
 | 2022 | 3 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
-| 2024 | 432 | █████░░░░░░░ |
+| 2024 | 433 | █████░░░░░░░ |
 | 2025 | 584 | ███████░░░░░ |
-| 2026 | 949 | ████████████ |
+| 2026 | 950 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -3094,7 +3096,7 @@ Sources: **arXiv** 1802 (87%).
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
 | Psychology | 412 | 20.2/mo | 59% | 231 |
-| Hardware | 242 | 9.0/mo | 45% | 113 |
+| Hardware | 244 | 9.1/mo | 45% | 115 |
 | Algorithms | 186 | 5.4/mo | 35% | 55 |
 | Hci | 168 | 5.2/mo | 37% | 37 |
 | Applications | 284 | 8.7/mo | 37% | 28 |
