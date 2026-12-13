@@ -1,0 +1,699 @@
+{
+  "metadata": {
+    "total_papers": 2085,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 9,
+      "subcategories": 32,
+      "total_cells": 288,
+      "filled_cells": 54,
+      "saturation": 18.8,
+      "empty_cells": 234
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "algorithms": 186,
+    "applications": 284,
+    "evaluation": 2,
+    "hardware": 244,
+    "hci": 168,
+    "ml-ai": 690,
+    "psychology": 412,
+    "survey": 16,
+    "vr-ar": 83
+  },
+  "by_subcategory": {
+    "assistive-tech": 113,
+    "attention": 71,
+    "attention-models": 112,
+    "benchmarks": 2,
+    "calibration": 204,
+    "clinical": 256,
+    "education": 2,
+    "et-in-ar": 14,
+    "et-in-vr": 46,
+    "eye-trackers": 137,
+    "fixation-detection": 3,
+    "foveated-rendering": 1,
+    "foveated-vision": 62,
+    "gaming": 4,
+    "gaze-estimation": 124,
+    "gaze-interfaces": 11,
+    "heatmap-generation": 55,
+    "infrared": 75,
+    "input-methods": 7,
+    "literature-review": 5,
+    "marketing": 1,
+    "medical": 115,
+    "reading": 68,
+    "saliency-prediction": 208,
+    "scanpath-analysis": 11,
+    "state-of-the-art": 1,
+    "taxonomy-paper": 1,
+    "transformers": 307,
+    "usability": 47,
+    "visual-perception": 1,
+    "vr-hardware": 10,
+    "vr-interaction": 11
+  },
+  "by_year": {
+    "2002": 1,
+    "2004": 1,
+    "2005": 1,
+    "2006": 1,
+    "2009": 1,
+    "2012": 3,
+    "2014": 2,
+    "2015": 3,
+    "2016": 1,
+    "2017": 3,
+    "2018": 4,
+    "2019": 3,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 88,
+    "2024": 433,
+    "2025": 584,
+    "2026": 950
+  },
+  "by_cell": {
+    "ml-ai/transformers": 307,
+    "psychology/clinical": 256,
+    "ml-ai/saliency-prediction": 208,
+    "hardware/calibration": 164,
+    "algorithms/gaze-estimation": 118,
+    "applications/assistive-tech": 113,
+    "applications/medical": 113,
+    "ml-ai/attention-models": 112,
+    "psychology/attention": 71,
+    "psychology/reading": 68,
+    "ml-ai/foveated-vision": 62,
+    "hardware/eye-trackers": 58,
+    "algorithms/heatmap-generation": 55,
+    "hci/usability": 47,
+    "vr-ar/et-in-vr": 46,
+    "hci/eye-trackers": 41,
+    "applications/eye-trackers": 30,
+    "hci/infrared": 29,
+    "hci/calibration": 23,
+    "hardware/infrared": 18,
+    "applications/infrared": 15,
+    "vr-ar/et-in-ar": 13,
+    "vr-ar/vr-interaction": 11,
+    "hci/gaze-interfaces": 11,
+    "algorithms/scanpath-analysis": 11,
+    "applications/calibration": 11,
+    "vr-ar/vr-hardware": 10,
+    "hci/input-methods": 7,
+    "psychology/infrared": 7,
+    "survey/infrared": 6,
+    "psychology/eye-trackers": 6,
+    "survey/literature-review": 5,
+    "hci/gaze-estimation": 3,
+    "algorithms/fixation-detection": 2,
+    "evaluation/benchmarks": 2,
+    "psychology/calibration": 2,
+    "vr-ar/calibration": 2,
+    "hci/education": 2,
+    "hci/medical": 2,
+    "hci/gaming": 2,
+    "survey/eye-trackers": 2,
+    "survey/calibration": 2,
+    "survey/state-of-the-art": 1,
+    "applications/marketing": 1,
+    "vr-ar/foveated-rendering": 1,
+    "ml-ai/gaze-estimation": 1,
+    "psychology/visual-perception": 1,
+    "psychology/gaming": 1,
+    "applications/gaze-estimation": 1,
+    "hci/taxonomy-paper": 1,
+    "hardware/gaming": 1,
+    "hardware/fixation-detection": 1,
+    "hardware/gaze-estimation": 1,
+    "hardware/et-in-ar": 1
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "transformer attention",
+      "papers": 20
+    },
+    {
+      "keyword": "oculomotor",
+      "papers": 11
+    },
+    {
+      "keyword": "scanpath",
+      "papers": 18
+    },
+    {
+      "keyword": "gaze synthesis",
+      "papers": 1
+    },
+    {
+      "keyword": "visual attention",
+      "papers": 48
+    },
+    {
+      "keyword": "attention mechanism",
+      "papers": 173
+    },
+    {
+      "keyword": "fixation",
+      "papers": 53
+    },
+    {
+      "keyword": "saccade",
+      "papers": 14
+    },
+    {
+      "keyword": "gaze tracking",
+      "papers": 26
+    },
+    {
+      "keyword": "gaze estimation",
+      "papers": 59
+    }
+  ],
+  "momentum": [
+    {
+      "id": "ml-ai",
+      "name": "Ml Ai",
+      "total": 690,
+      "recent": 406,
+      "prior": 132,
+      "growth_pct": 207.6,
+      "recent_share": 0.588,
+      "papers_per_month": 33.8,
+      "score": 266.4
+    },
+    {
+      "id": "psychology",
+      "name": "Psychology",
+      "total": 412,
+      "recent": 242,
+      "prior": 89,
+      "growth_pct": 171.9,
+      "recent_share": 0.587,
+      "papers_per_month": 20.2,
+      "score": 230.6
+    },
+    {
+      "id": "hardware",
+      "name": "Hardware",
+      "total": 244,
+      "recent": 109,
+      "prior": 64,
+      "growth_pct": 70.3,
+      "recent_share": 0.447,
+      "papers_per_month": 9.1,
+      "score": 115.0
+    },
+    {
+      "id": "algorithms",
+      "name": "Algorithms",
+      "total": 186,
+      "recent": 65,
+      "prior": 54,
+      "growth_pct": 20.4,
+      "recent_share": 0.349,
+      "papers_per_month": 5.4,
+      "score": 55.3
+    },
+    {
+      "id": "hci",
+      "name": "Hci",
+      "total": 168,
+      "recent": 62,
+      "prior": 62,
+      "growth_pct": 0.0,
+      "recent_share": 0.369,
+      "papers_per_month": 5.2,
+      "score": 36.9
+    },
+    {
+      "id": "applications",
+      "name": "Applications",
+      "total": 284,
+      "recent": 104,
+      "prior": 114,
+      "growth_pct": -8.8,
+      "recent_share": 0.366,
+      "papers_per_month": 8.7,
+      "score": 27.8
+    },
+    {
+      "id": "vr-ar",
+      "name": "Vr Ar",
+      "total": 83,
+      "recent": 25,
+      "prior": 27,
+      "growth_pct": -7.4,
+      "recent_share": 0.301,
+      "papers_per_month": 2.1,
+      "score": 22.7
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "total": 2,
+      "recent": 0,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 0.0,
+      "papers_per_month": 0.0,
+      "score": 0.0
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 16,
+      "recent": 2,
+      "prior": 6,
+      "growth_pct": -66.7,
+      "recent_share": 0.125,
+      "papers_per_month": 0.2,
+      "score": -54.2
+    }
+  ],
+  "category_trajectory": {
+    "algorithms": {
+      "2006": 1,
+      "2009": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 11,
+      "2024": 57,
+      "2025": 52,
+      "2026": 62
+    },
+    "applications": {
+      "2014": 1,
+      "2015": 1,
+      "2016": 1,
+      "2018": 1,
+      "2023": 8,
+      "2024": 57,
+      "2025": 116,
+      "2026": 99
+    },
+    "evaluation": {
+      "2015": 1,
+      "2018": 1
+    },
+    "hardware": {
+      "2022": 1,
+      "2023": 14,
+      "2024": 57,
+      "2025": 79,
+      "2026": 93
+    },
+    "hci": {
+      "2005": 1,
+      "2012": 1,
+      "2014": 1,
+      "2023": 2,
+      "2024": 41,
+      "2025": 64,
+      "2026": 58
+    },
+    "ml-ai": {
+      "2015": 1,
+      "2017": 2,
+      "2018": 1,
+      "2023": 28,
+      "2024": 131,
+      "2025": 136,
+      "2026": 391
+    },
+    "psychology": {
+      "2002": 1,
+      "2004": 1,
+      "2012": 1,
+      "2019": 1,
+      "2023": 16,
+      "2024": 67,
+      "2025": 102,
+      "2026": 223
+    },
+    "survey": {
+      "2012": 1,
+      "2017": 1,
+      "2019": 1,
+      "2023": 1,
+      "2024": 4,
+      "2025": 6,
+      "2026": 2
+    },
+    "vr-ar": {
+      "2018": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 8,
+      "2024": 19,
+      "2025": 29,
+      "2026": 22
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "transformer attention",
+      "recent": 20,
+      "total": 27,
+      "burst_score": 1.52,
+      "recent_share": 0.0197
+    },
+    {
+      "keyword": "oculomotor",
+      "recent": 11,
+      "total": 20,
+      "burst_score": 1.13,
+      "recent_share": 0.0108
+    },
+    {
+      "keyword": "scanpath",
+      "recent": 18,
+      "total": 34,
+      "burst_score": 1.09,
+      "recent_share": 0.0177
+    },
+    {
+      "keyword": "gaze synthesis",
+      "recent": 1,
+      "total": 2,
+      "burst_score": 1.03,
+      "recent_share": 0.001
+    },
+    {
+      "keyword": "visual attention",
+      "recent": 48,
+      "total": 97,
+      "burst_score": 1.02,
+      "recent_share": 0.0473
+    },
+    {
+      "keyword": "attention mechanism",
+      "recent": 173,
+      "total": 352,
+      "burst_score": 1.01,
+      "recent_share": 0.1704
+    },
+    {
+      "keyword": "fixation",
+      "recent": 53,
+      "total": 111,
+      "burst_score": 0.98,
+      "recent_share": 0.0522
+    },
+    {
+      "keyword": "saccade",
+      "recent": 14,
+      "total": 32,
+      "burst_score": 0.9,
+      "recent_share": 0.0138
+    },
+    {
+      "keyword": "gaze tracking",
+      "recent": 26,
+      "total": 62,
+      "burst_score": 0.86,
+      "recent_share": 0.0256
+    },
+    {
+      "keyword": "gaze estimation",
+      "recent": 59,
+      "total": 153,
+      "burst_score": 0.79,
+      "recent_share": 0.0581
+    },
+    {
+      "keyword": "eye tracking",
+      "recent": 54,
+      "total": 141,
+      "burst_score": 0.79,
+      "recent_share": 0.0532
+    },
+    {
+      "keyword": "augmented reality",
+      "recent": 21,
+      "total": 61,
+      "burst_score": 0.71,
+      "recent_share": 0.0207
+    },
+    {
+      "keyword": "saliency prediction",
+      "recent": 18,
+      "total": 53,
+      "burst_score": 0.7,
+      "recent_share": 0.0177
+    },
+    {
+      "keyword": "pupillometry",
+      "recent": 1,
+      "total": 3,
+      "burst_score": 0.68,
+      "recent_share": 0.001
+    },
+    {
+      "keyword": "foveated vision",
+      "recent": 3,
+      "total": 10,
+      "burst_score": 0.62,
+      "recent_share": 0.003
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 1802,
+    "doi": 251,
+    "other": 32
+  },
+  "venues": [
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 10
+    },
+    {
+      "name": "NeurIPS 2026",
+      "papers": 7
+    },
+    {
+      "name": "Communications in computer and information science",
+      "papers": 5
+    },
+    {
+      "name": "International Journal for Research in Applied Science and Engineering Technology",
+      "papers": 4
+    },
+    {
+      "name": "ECCV 2024",
+      "papers": 3
+    },
+    {
+      "name": "CVPR 2026",
+      "papers": 3
+    },
+    {
+      "name": "CRC Press eBooks",
+      "papers": 3
+    },
+    {
+      "name": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "papers": 3
+    },
+    {
+      "name": "International Scientific Journal of Engineering and Management",
+      "papers": 3
+    },
+    {
+      "name": "Open Science Framework",
+      "papers": 3
+    },
+    {
+      "name": "IEEE Transactions on Visualization and Computer Graphics",
+      "papers": 3
+    },
+    {
+      "name": "Wiley eBooks",
+      "papers": 3
+    },
+    {
+      "name": "Behavior Research Methods",
+      "papers": 3
+    },
+    {
+      "name": "ICLR 2025",
+      "papers": 2
+    },
+    {
+      "name": "ECCV 2026",
+      "papers": 2
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "survey/state-of-the-art",
+        "papers": 1
+      },
+      {
+        "cell": "applications/marketing",
+        "papers": 1
+      },
+      {
+        "cell": "vr-ar/foveated-rendering",
+        "papers": 1
+      },
+      {
+        "cell": "ml-ai/gaze-estimation",
+        "papers": 1
+      },
+      {
+        "cell": "psychology/visual-perception",
+        "papers": 1
+      },
+      {
+        "cell": "psychology/gaming",
+        "papers": 1
+      },
+      {
+        "cell": "applications/gaze-estimation",
+        "papers": 1
+      },
+      {
+        "cell": "hci/taxonomy-paper",
+        "papers": 1
+      },
+      {
+        "cell": "hardware/gaming",
+        "papers": 1
+      },
+      {
+        "cell": "hardware/fixation-detection",
+        "papers": 1
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "psychology/eye-trackers",
+        "total": 6,
+        "recent": 5,
+        "recent_share": 0.83
+      },
+      {
+        "cell": "hardware/infrared",
+        "total": 18,
+        "recent": 11,
+        "recent_share": 0.61
+      },
+      {
+        "cell": "applications/infrared",
+        "total": 15,
+        "recent": 7,
+        "recent_share": 0.47
+      },
+      {
+        "cell": "vr-ar/et-in-ar",
+        "total": 13,
+        "recent": 6,
+        "recent_share": 0.46
+      },
+      {
+        "cell": "applications/calibration",
+        "total": 11,
+        "recent": 5,
+        "recent_share": 0.45
+      },
+      {
+        "cell": "psychology/infrared",
+        "total": 7,
+        "recent": 3,
+        "recent_share": 0.43
+      },
+      {
+        "cell": "vr-ar/vr-interaction",
+        "total": 11,
+        "recent": 4,
+        "recent_share": 0.36
+      },
+      {
+        "cell": "hci/gaze-interfaces",
+        "total": 11,
+        "recent": 3,
+        "recent_share": 0.27
+      },
+      {
+        "cell": "hci/calibration",
+        "total": 23,
+        "recent": 6,
+        "recent_share": 0.26
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Banglei Guan",
+      "papers": 8
+    },
+    {
+      "name": "Huiyu Duan",
+      "papers": 7
+    },
+    {
+      "name": "Marouane Tliba",
+      "papers": 7
+    },
+    {
+      "name": "Shunkun Liang",
+      "papers": 6
+    },
+    {
+      "name": "Zhiming Hu",
+      "papers": 6
+    },
+    {
+      "name": "Bin Wang",
+      "papers": 6
+    },
+    {
+      "name": "Andreas Bulling",
+      "papers": 6
+    },
+    {
+      "name": "next move strategy consulting",
+      "papers": 6
+    },
+    {
+      "name": "Mohamed Amine Kerkouri",
+      "papers": 5
+    },
+    {
+      "name": "Akash Awasthi",
+      "papers": 5
+    },
+    {
+      "name": "Xiao Zhang",
+      "papers": 5
+    },
+    {
+      "name": "Yong Liu",
+      "papers": 5
+    },
+    {
+      "name": "Patrick Carrington",
+      "papers": 4
+    },
+    {
+      "name": "Yang Shang",
+      "papers": 4
+    },
+    {
+      "name": "Andrey Moskalenko",
+      "papers": 4
+    }
+  ]
+}
