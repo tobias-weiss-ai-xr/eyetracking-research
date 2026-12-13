@@ -59,3 +59,14 @@ warnings:
   - "Category cs.CV should have at least 40 papers"
   - "Category q-bio.QM should have at least 15 papers"
   - "Category cs.HC should have at least 20 papers"
+
+settings:
+  cache_file: verify-sources-cache.json
+  reverify_ok_after_days: 1095
+  reverify_botblock_after_days: 90
+inputs:
+  - file: papers.yaml
+    format: yaml
+    list_key: papers
+    id_field: title
+    url_fields: [url, code_url, project_url]
