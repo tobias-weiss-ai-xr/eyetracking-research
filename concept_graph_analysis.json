@@ -1,0 +1,505 @@
+{
+  "stats": {
+    "nodes": 29,
+    "edges": 109,
+    "components": 1,
+    "communities": 1,
+    "modularity": -217.1661
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "term": "framework",
+      "kind": "curated",
+      "df": 643,
+      "degree": 19,
+      "weighted_degree": 903,
+      "degree_centrality": 0.6786,
+      "pagerank": 0.194252,
+      "betweenness": 28.5726,
+      "clustering": 0.4795
+    },
+    {
+      "id": 3,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 380,
+      "degree": 16,
+      "weighted_degree": 602,
+      "degree_centrality": 0.5714,
+      "pagerank": 0.134815,
+      "betweenness": 27.8899,
+      "clustering": 0.5417
+    },
+    {
+      "id": 0,
+      "term": "Machine Learning & AI",
+      "kind": "taxonomy",
+      "df": 690,
+      "degree": 10,
+      "weighted_degree": 490,
+      "degree_centrality": 0.3571,
+      "pagerank": 0.102458,
+      "betweenness": 3.2976,
+      "clustering": 0.5556
+    },
+    {
+      "id": 2,
+      "term": "Cognitive & Psychological Studies",
+      "kind": "taxonomy",
+      "df": 412,
+      "degree": 12,
+      "weighted_degree": 346,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.079368,
+      "betweenness": 7.2455,
+      "clustering": 0.4545
+    },
+    {
+      "id": 6,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 193,
+      "degree": 12,
+      "weighted_degree": 333,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.07255,
+      "betweenness": 5.612,
+      "clustering": 0.5909
+    },
+    {
+      "id": 4,
+      "term": "Applications & Use Cases",
+      "kind": "taxonomy",
+      "df": 284,
+      "degree": 13,
+      "weighted_degree": 190,
+      "degree_centrality": 0.4643,
+      "pagerank": 0.058609,
+      "betweenness": 30.0544,
+      "clustering": 0.3462
+    },
+    {
+      "id": 5,
+      "term": "Hardware & Technology",
+      "kind": "taxonomy",
+      "df": 244,
+      "degree": 11,
+      "weighted_degree": 156,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.039604,
+      "betweenness": 6.0211,
+      "clustering": 0.4545
+    },
+    {
+      "id": 10,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 79,
+      "degree": 12,
+      "weighted_degree": 158,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.038929,
+      "betweenness": 4.5632,
+      "clustering": 0.6061
+    },
+    {
+      "id": 7,
+      "term": "Gaze Analysis Algorithms",
+      "kind": "taxonomy",
+      "df": 186,
+      "degree": 7,
+      "weighted_degree": 166,
+      "degree_centrality": 0.25,
+      "pagerank": 0.038453,
+      "betweenness": 0.7329,
+      "clustering": 0.7143
+    },
+    {
+      "id": 8,
+      "term": "Human-Computer Interaction",
+      "kind": "taxonomy",
+      "df": 168,
+      "degree": 12,
+      "weighted_degree": 108,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.032866,
+      "betweenness": 7.9288,
+      "clustering": 0.4545
+    },
+    {
+      "id": 12,
+      "term": "qualitative",
+      "kind": "curated",
+      "df": 46,
+      "degree": 12,
+      "weighted_degree": 100,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.027706,
+      "betweenness": 3.8867,
+      "clustering": 0.6364
+    },
+    {
+      "id": 13,
+      "term": "survey",
+      "kind": "curated",
+      "df": 46,
+      "degree": 15,
+      "weighted_degree": 68,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.027545,
+      "betweenness": 17.3839,
+      "clustering": 0.4857
+    },
+    {
+      "id": 11,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 55,
+      "degree": 11,
+      "weighted_degree": 79,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.023482,
+      "betweenness": 4.4673,
+      "clustering": 0.5455
+    },
+    {
+      "id": 9,
+      "term": "VR, AR & XR",
+      "kind": "taxonomy",
+      "df": 83,
+      "degree": 7,
+      "weighted_degree": 78,
+      "degree_centrality": 0.25,
+      "pagerank": 0.021875,
+      "betweenness": 0.5333,
+      "clustering": 0.7619
+    },
+    {
+      "id": 16,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 24,
+      "degree": 9,
+      "weighted_degree": 37,
+      "degree_centrality": 0.3214,
+      "pagerank": 0.018108,
+      "betweenness": 4.1545,
+      "clustering": 0.5556
+    },
+    {
+      "id": 14,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 28,
+      "degree": 9,
+      "weighted_degree": 42,
+      "degree_centrality": 0.3214,
+      "pagerank": 0.015664,
+      "betweenness": 2.4375,
+      "clustering": 0.6667
+    },
+    {
+      "id": 15,
+      "term": "case study",
+      "kind": "curated",
+      "df": 26,
+      "degree": 8,
+      "weighted_degree": 38,
+      "degree_centrality": 0.2857,
+      "pagerank": 0.014768,
+      "betweenness": 1.3717,
+      "clustering": 0.6429
+    },
+    {
+      "id": 17,
+      "term": "Surveys & Reviews",
+      "kind": "taxonomy",
+      "df": 16,
+      "degree": 4,
+      "weighted_degree": 14,
+      "degree_centrality": 0.1429,
+      "pagerank": 0.011968,
+      "betweenness": 0.2,
+      "clustering": 0.8333
+    },
+    {
+      "id": 20,
+      "term": "interview",
+      "kind": "curated",
+      "df": 11,
+      "degree": 5,
+      "weighted_degree": 14,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.01112,
+      "betweenness": 0.9318,
+      "clustering": 0.7
+    },
+    {
+      "id": 19,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 13,
+      "degree": 6,
+      "weighted_degree": 16,
+      "degree_centrality": 0.2143,
+      "pagerank": 0.010954,
+      "betweenness": 0.8273,
+      "clustering": 0.6
+    },
+    {
+      "id": 18,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 14,
+      "degree": 6,
+      "weighted_degree": 21,
+      "degree_centrality": 0.2143,
+      "pagerank": 0.010695,
+      "betweenness": 0.8879,
+      "clustering": 0.6
+    },
+    {
+      "id": 21,
+      "term": "research gap",
+      "kind": "curated",
+      "df": 3,
+      "degree": 1,
+      "weighted_degree": 3,
+      "degree_centrality": 0.0357,
+      "pagerank": 0.007308,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 22,
+      "term": "Evaluation & Benchmarks",
+      "kind": "taxonomy",
+      "df": 2,
+      "degree": 1,
+      "weighted_degree": 2,
+      "degree_centrality": 0.0357,
+      "pagerank": 0.006902,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 23,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 1,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 24,
+      "term": "grounded theory",
+      "kind": "curated",
+      "df": 1,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 25,
+      "term": "triangulation",
+      "kind": "curated",
+      "df": 1,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 26,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 1,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 27,
+      "term": "meta analysis",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 28,
+      "term": "open access",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    }
+  ],
+  "communities": [
+    {
+      "size": 23,
+      "members": [
+        "Applications & Use Cases",
+        "Cognitive & Psychological Studies",
+        "Evaluation & Benchmarks",
+        "Gaze Analysis Algorithms",
+        "Hardware & Technology",
+        "Human-Computer Interaction",
+        "Machine Learning & AI",
+        "Surveys & Reviews",
+        "VR, AR & XR",
+        "benchmark",
+        "case study",
+        "dataset",
+        "experiment",
+        "framework",
+        "interview",
+        "literature review",
+        "qualitative",
+        "quantitative",
+        "reproducibility",
+        "research gap",
+        "survey",
+        "systematic review",
+        "taxonomy"
+      ]
+    }
+  ],
+  "top_hubs": [
+    "framework",
+    "dataset",
+    "Machine Learning & AI",
+    "Cognitive & Psychological Studies",
+    "benchmark",
+    "Applications & Use Cases",
+    "Hardware & Technology",
+    "quantitative",
+    "Gaze Analysis Algorithms",
+    "Human-Computer Interaction"
+  ],
+  "bridge_nodes": [
+    "Applications & Use Cases",
+    "framework",
+    "dataset",
+    "survey",
+    "Human-Computer Interaction",
+    "Cognitive & Psychological Studies",
+    "Hardware & Technology",
+    "benchmark",
+    "quantitative",
+    "experiment"
+  ],
+  "bridge_edges": [
+    {
+      "source": "Applications & Use Cases",
+      "target": "research gap",
+      "weight": 3,
+      "edge_betweenness": 22.0
+    },
+    {
+      "source": "dataset",
+      "target": "Evaluation & Benchmarks",
+      "weight": 2,
+      "edge_betweenness": 22.0
+    },
+    {
+      "source": "framework",
+      "target": "Surveys & Reviews",
+      "weight": 2,
+      "edge_betweenness": 10.75
+    },
+    {
+      "source": "dataset",
+      "target": "Applications & Use Cases",
+      "weight": 48,
+      "edge_betweenness": 7.3361
+    },
+    {
+      "source": "framework",
+      "target": "interview",
+      "weight": 2,
+      "edge_betweenness": 7.0333
+    },
+    {
+      "source": "survey",
+      "target": "Surveys & Reviews",
+      "weight": 6,
+      "edge_betweenness": 6.25
+    },
+    {
+      "source": "framework",
+      "target": "taxonomy",
+      "weight": 4,
+      "edge_betweenness": 5.85
+    },
+    {
+      "source": "framework",
+      "target": "Gaze Analysis Algorithms",
+      "weight": 69,
+      "edge_betweenness": 5.8104
+    },
+    {
+      "source": "Applications & Use Cases",
+      "target": "interview",
+      "weight": 6,
+      "edge_betweenness": 5.7152
+    },
+    {
+      "source": "survey",
+      "target": "literature review",
+      "weight": 2,
+      "edge_betweenness": 5.2015
+    },
+    {
+      "source": "Applications & Use Cases",
+      "target": "literature review",
+      "weight": 6,
+      "edge_betweenness": 5.1106
+    },
+    {
+      "source": "Applications & Use Cases",
+      "target": "quantitative",
+      "weight": 6,
+      "edge_betweenness": 5.0877
+    },
+    {
+      "source": "Applications & Use Cases",
+      "target": "systematic review",
+      "weight": 7,
+      "edge_betweenness": 5.0812
+    },
+    {
+      "source": "Applications & Use Cases",
+      "target": "taxonomy",
+      "weight": 3,
+      "edge_betweenness": 4.9359
+    },
+    {
+      "source": "survey",
+      "target": "interview",
+      "weight": 2,
+      "edge_betweenness": 4.8667
+    }
+  ]
+}

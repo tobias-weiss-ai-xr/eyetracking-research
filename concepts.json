@@ -1,0 +1,520 @@
+{
+  "count": 29,
+  "concepts": [
+    {
+      "term": "Machine Learning & AI",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 690,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "ml-ai"
+      },
+      "top_cells": [
+        "ml-ai/transformers",
+        "ml-ai/saliency-prediction",
+        "ml-ai/attention-models",
+        "ml-ai/foveated-vision"
+      ],
+      "papers": 690
+    },
+    {
+      "term": "framework",
+      "kind": "curated",
+      "seed": true,
+      "df": 643,
+      "match": {
+        "type": "text",
+        "forms": [
+          "framework"
+        ]
+      },
+      "papers": 643,
+      "top_cells": [
+        "psychology/clinical",
+        "ml-ai/transformers",
+        "ml-ai/saliency-prediction",
+        "algorithms/gaze-estimation"
+      ]
+    },
+    {
+      "term": "Cognitive & Psychological Studies",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 412,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "psychology"
+      },
+      "top_cells": [
+        "psychology/clinical",
+        "psychology/attention",
+        "psychology/reading",
+        "psychology/infrared"
+      ],
+      "papers": 412
+    },
+    {
+      "term": "dataset",
+      "kind": "curated",
+      "seed": true,
+      "df": 380,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dataset"
+        ]
+      },
+      "papers": 380,
+      "top_cells": [
+        "ml-ai/saliency-prediction",
+        "psychology/clinical",
+        "applications/medical",
+        "algorithms/gaze-estimation"
+      ]
+    },
+    {
+      "term": "Applications & Use Cases",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 284,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "applications"
+      },
+      "top_cells": [
+        "applications/assistive-tech",
+        "applications/medical",
+        "applications/eye-trackers",
+        "applications/infrared"
+      ],
+      "papers": 284
+    },
+    {
+      "term": "Hardware & Technology",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 244,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "hardware"
+      },
+      "top_cells": [
+        "hardware/calibration",
+        "hardware/eye-trackers",
+        "hardware/infrared",
+        "hardware/gaming"
+      ],
+      "papers": 244
+    },
+    {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 193,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 193,
+      "top_cells": [
+        "psychology/clinical",
+        "ml-ai/transformers",
+        "ml-ai/saliency-prediction",
+        "algorithms/gaze-estimation"
+      ]
+    },
+    {
+      "term": "Gaze Analysis Algorithms",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 186,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "algorithms"
+      },
+      "top_cells": [
+        "algorithms/gaze-estimation",
+        "algorithms/heatmap-generation",
+        "algorithms/scanpath-analysis",
+        "algorithms/fixation-detection"
+      ],
+      "papers": 186
+    },
+    {
+      "term": "Human-Computer Interaction",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 168,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "hci"
+      },
+      "top_cells": [
+        "hci/usability",
+        "hci/eye-trackers",
+        "hci/infrared",
+        "hci/calibration"
+      ],
+      "papers": 168
+    },
+    {
+      "term": "VR, AR & XR",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 83,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "vr-ar"
+      },
+      "top_cells": [
+        "vr-ar/et-in-vr",
+        "vr-ar/et-in-ar",
+        "vr-ar/vr-interaction",
+        "vr-ar/vr-hardware"
+      ],
+      "papers": 83
+    },
+    {
+      "term": "quantitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 79,
+      "match": {
+        "type": "text",
+        "forms": [
+          "quantitative"
+        ]
+      },
+      "papers": 79,
+      "top_cells": [
+        "psychology/clinical",
+        "ml-ai/saliency-prediction",
+        "hci/usability",
+        "applications/medical"
+      ]
+    },
+    {
+      "term": "experiment",
+      "kind": "curated",
+      "seed": true,
+      "df": 55,
+      "match": {
+        "type": "text",
+        "forms": [
+          "experiment"
+        ]
+      },
+      "papers": 55,
+      "top_cells": [
+        "hardware/calibration",
+        "psychology/reading",
+        "algorithms/gaze-estimation",
+        "ml-ai/saliency-prediction"
+      ]
+    },
+    {
+      "term": "qualitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "qualitative"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "ml-ai/saliency-prediction",
+        "applications/assistive-tech",
+        "hci/usability",
+        "algorithms/heatmap-generation"
+      ]
+    },
+    {
+      "term": "survey",
+      "kind": "curated",
+      "seed": true,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "survey"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "applications/assistive-tech",
+        "psychology/clinical",
+        "hci/usability",
+        "ml-ai/attention-models"
+      ]
+    },
+    {
+      "term": "reproducibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reproducibility"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "psychology/clinical",
+        "ml-ai/attention-models",
+        "psychology/attention",
+        "ml-ai/saliency-prediction"
+      ]
+    },
+    {
+      "term": "case study",
+      "kind": "curated",
+      "seed": true,
+      "df": 26,
+      "match": {
+        "type": "text",
+        "forms": [
+          "case study"
+        ]
+      },
+      "papers": 26,
+      "top_cells": [
+        "hci/usability",
+        "applications/assistive-tech",
+        "psychology/clinical",
+        "ml-ai/transformers"
+      ]
+    },
+    {
+      "term": "systematic review",
+      "kind": "curated",
+      "seed": true,
+      "df": 24,
+      "match": {
+        "type": "text",
+        "forms": [
+          "systematic review"
+        ]
+      },
+      "papers": 24,
+      "top_cells": [
+        "psychology/clinical",
+        "applications/assistive-tech",
+        "applications/medical",
+        "survey/literature-review"
+      ]
+    },
+    {
+      "term": "Surveys & Reviews",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 16,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "survey"
+      },
+      "top_cells": [
+        "survey/infrared",
+        "survey/literature-review",
+        "survey/eye-trackers",
+        "survey/calibration"
+      ],
+      "papers": 16
+    },
+    {
+      "term": "taxonomy",
+      "kind": "curated",
+      "seed": true,
+      "df": 14,
+      "match": {
+        "type": "text",
+        "forms": [
+          "taxonomy"
+        ]
+      },
+      "papers": 14,
+      "top_cells": [
+        "ml-ai/transformers",
+        "applications/assistive-tech",
+        "psychology/clinical",
+        "psychology/reading"
+      ]
+    },
+    {
+      "term": "literature review",
+      "kind": "curated",
+      "seed": true,
+      "df": 13,
+      "match": {
+        "type": "text",
+        "forms": [
+          "literature review"
+        ]
+      },
+      "papers": 13,
+      "top_cells": [
+        "applications/assistive-tech",
+        "psychology/clinical",
+        "hci/usability",
+        "psychology/eye-trackers"
+      ]
+    },
+    {
+      "term": "interview",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "interview"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "applications/assistive-tech",
+        "hci/usability",
+        "survey/infrared",
+        "applications/medical"
+      ]
+    },
+    {
+      "term": "research gap",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "research gap"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "applications/assistive-tech",
+        "applications/medical"
+      ]
+    },
+    {
+      "term": "Evaluation & Benchmarks",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "evaluation"
+      },
+      "top_cells": [
+        "evaluation/benchmarks"
+      ],
+      "papers": 2
+    },
+    {
+      "term": "mixed methods",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mixed methods"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "hci/usability"
+      ]
+    },
+    {
+      "term": "grounded theory",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "grounded theory"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "applications/assistive-tech"
+      ]
+    },
+    {
+      "term": "triangulation",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "triangulation"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "hardware/calibration"
+      ]
+    },
+    {
+      "term": "peer review",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "peer review"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "survey/infrared"
+      ]
+    },
+    {
+      "term": "meta analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "meta analysis"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "open access",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "open access"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    }
+  ]
+}
