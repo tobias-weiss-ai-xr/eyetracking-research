@@ -64,6 +64,7 @@ settings:
   cache_file: verify-sources-cache.json
   reverify_ok_after_days: 1095
   reverify_botblock_after_days: 90
+  report: verify-sources-report.json
 inputs:
   - file: papers.yaml
     format: yaml
