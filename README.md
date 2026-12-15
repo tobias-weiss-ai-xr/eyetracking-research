@@ -226,7 +226,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
   - [Calibration Methods](#calibration-methods)
   - [Eyetracking in VR](#eyetracking-in-vr)
   - [Eyetracking in AR](#eyetracking-in-ar)
-  - [Foveated Rendering](#foveated-rendering)
   - [VR Interaction Techniques](#vr-interaction-techniques)
   - [VR Eye Tracking Hardware](#vr-eye-tracking-hardware)
 - [📚 Machine Learning & AI](#machine-learning-&-ai)
@@ -242,7 +241,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
   - [Calibration Methods](#calibration-methods)
   - [Infrared-Based Tracking](#infrared-based-tracking)
   - [Literature Review](#literature-review)
-  - [State of the Art](#state-of-the-art)
 
 ### Hardware & Technology
 
@@ -316,10 +314,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2023] **Aria-NeRF: Multimodal Egocentric View Synthesis** [[paper](https://arxiv.org/abs/2311.06455)]
 - [2023] **Evaluating the Significance of Outdoor Advertising from Driver's Perspective Using Computer Vision** [[paper](https://arxiv.org/abs/2311.07390)]
 - [2023] **Pupil Labs Eye Tracking Platform Overview** [[paper](https://pupil-labs.com/)]
-
-##### 2022
-
-- [2022] **Tobii Pro Spectacles: Wearable Eye Tracking for Natural Behavior Research** [[paper](https://www.tobii.com/products/wearable-eye-tracking/tobii-pro-spectacles/)]
 
 [⬆ Back to top](#paper-list)
 
@@ -442,7 +436,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2025] **Navigating Semantic Drift in Task-Agnostic Class-Incremental Learning** [[paper](https://arxiv.org/abs/2502.07560)] [[code](https://github.com/fwu11/MACIL.git)]
 - [2025] **PTZ-Calib: Robust Pan-Tilt-Zoom Camera Calibration** [[paper](https://arxiv.org/abs/2502.09075)] [[code](https://github.com/gjgjh/PTZ-Calib)]
 - [2025] **Automatic Calibration of a Multi-Camera System with Limited Overlapping Fields of View for 3D Surgical Scene Reconstruction** [[paper](https://arxiv.org/abs/2501.16221)]
-- [2025] **eKalibr: Dynamic Intrinsic Calibration for Event Cameras From First Principles of Events** [[paper](https://arxiv.org/abs/2501.05688)] [[code](https://github.com/Unsigned-Long/eKalibr)]
+- [2025] **eKalibr: Dynamic Intrinsic Calibration for Event Cameras From First Principles of Events** [[paper](https://arxiv.org/abs/2501.05688)]
 - [2025] **Universal Online Temporal Calibration for Optimization-based Visual-Inertial Navigation Systems** [[paper](https://arxiv.org/abs/2501.01788)]
 
 ##### 2024
@@ -469,7 +463,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2024] **YOCO: You Only Calibrate Once for Accurate Extrinsic Parameter in LiDAR-Camera Systems** [[paper](https://arxiv.org/abs/2407.18043)]
 - [2024] **Multi-Camera Hand-Eye Calibration for Human-Robot Collaboration in Industrial Robotic Workcells** [[paper](https://arxiv.org/abs/2406.11392)] [[code](https://github.com/davidea97/Multi-Camera-Hand-Eye-Calibration.git)]
 - [2024] **Selectively Answering Visual Questions** [[paper](https://arxiv.org/abs/2406.00980)]
-- [2024] **Eye-tracking as a tool for researching user behavior** *COMPUTER-INTEGRATED TECHNOLOGIES EDUCATION SCIENCE PRODUCTION* [[paper](https://doi.org/10.36910/6775-2524-0560-2024-55-23)]
 - [2024] **Improving Transferable Targeted Adversarial Attack via Normalized Logit Calibration and Truncated Feature Mixing** [[paper](https://arxiv.org/abs/2405.06340)]
 - [2024] **Mask-TS Net: Mask Temperature Scaling Uncertainty Calibration for Polyp Segmentation** [[paper](https://arxiv.org/abs/2405.05830)]
 - [2024] **Minimal Perspective Autocalibration** *CVPR 2024* [[paper](https://arxiv.org/abs/2405.05605)] [[code](https://github.com/andreadalcin/MinimalPerspectiveAutocalibration)]
@@ -741,17 +734,13 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2024] **OAT: Object-Level Attention Transformer for Gaze Scanpath Prediction** *ECCV 2024* [[paper](https://arxiv.org/abs/2407.13335)]
 - [2024] **MambaPupil: Bidirectional Selective Recurrent model for Event-based Eye tracking** [[paper](https://arxiv.org/abs/2404.12083)]
 
-##### 2009
-
-- [2009] **ScanMatch: Comparing Scanpaths Using MultiMatch** [[paper](https://doi.org/10.1177/0018720809339090)]
-
 [⬆ Back to top](#paper-list)
 
 #### Heatmap Generation
 
 ##### 2026
 
-- [2026] **AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards** [[paper](https://arxiv.org/abs/2611.37752)] [[code](https://github.com/gmum/AtomEx)]
+- [2026] **AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards** [[paper](https://arxiv.org/abs/2611.37752)]
 - [2026] **Bridging Human and Model Attention: Explainability Analysis of CNN, Mamba, and ViT Architectures with Gaze-Based Validation** [[paper](https://arxiv.org/abs/2610.12703)]
 - [2026] **For Those Who Believe in Faithfulness: Optimizing the Area Under Insertion and Deletion Curves for Ranking Relative Feature Importance** [[paper](https://arxiv.org/abs/2610.09844)] [[code](https://github.com/baerminator/Ra_Nem)]
 - [2026] **Generative Text Modelling and Language-Guided Visual Attention for Deciphering Palimpsests** [[paper](https://arxiv.org/abs/2610.24060)]
@@ -1049,10 +1038,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2023] **Characterizing Barriers and Technology Needs in the Kitchen for Blind and Low Vision People** [[paper](https://arxiv.org/abs/2310.05396)]
 - [2023] **My Machine and I: ChatGPT and the Future of Human-Machine Collaboration in Africa** [[paper](https://arxiv.org/abs/2310.13704)]
 
-##### 2015
-
-- [2015] **Gaze-Based Control for Wheelchair Navigation** [[paper](https://doi.org/10.1109/TNSRE.2015.2456000)]
-
 [⬆ Back to top](#paper-list)
 
 #### Medical & Diagnostic
@@ -1130,7 +1115,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2025] **An integrated language-vision foundation model for conversational diagnostics and triaging in primary eye care** [[paper](https://arxiv.org/abs/2505.08414)]
 - [2025] **AutoMiSeg: Automatic Medical Image Segmentation via Test-Time Adaptation of Foundation Models** [[paper](https://arxiv.org/abs/2505.17931)]
 - [2025] **Decentralized LoRA augmented transformer with multi-scale feature learning for secured eye diagnosis** [[paper](https://arxiv.org/abs/2505.06982)]
-- [2025] **Do you see what I see? An Ambiguous Optical Illusion Dataset exposing limitations of Explainable AI** [[paper](https://arxiv.org/abs/2505.21589)] [[code](https://github.com/KDD-OpenSource/Ambivision.git)]
+- [2025] **Do you see what I see? An Ambiguous Optical Illusion Dataset exposing limitations of Explainable AI** [[paper](https://arxiv.org/abs/2505.21589)]
 - [2025] **Enjoying Information Dividend: Gaze Track-based Medical Weakly Supervised Segmentation** [[paper](https://arxiv.org/abs/2505.22230)]
 - [2025] **Look &amp; Mark: Leveraging Radiologist Eye Fixations and Bounding boxes in Multimodal Large Language Models for Chest X-ray Report Generation** [[paper](https://arxiv.org/abs/2505.22222)]
 - [2025] **Zero-Shot Gaze-based Volumetric Medical Image Segmentation** [[paper](https://arxiv.org/abs/2505.15256)]
@@ -1179,10 +1164,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2023] **Explainable Severity ranking via pairwise n-hidden comparison: a case study of glaucoma** [[paper](https://arxiv.org/abs/2312.02541)]
 - [2023] **Mining Gaze for Contrastive Learning toward Computer-Assisted Diagnosis** [[paper](https://arxiv.org/abs/2312.06069)]
 - [2023] **FairVision: Equitable Deep Learning for Eye Disease Screening via Fair Identity Scaling** [[paper](https://arxiv.org/abs/2310.02492)]
-
-##### 2016
-
-- [2016] **Eye Tracking in Surgical Training: A Systematic Review** [[paper](https://doi.org/10.1007/s00464-015-4619-0)]
 
 ##### 2014
 
@@ -1281,7 +1262,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 - [2025] **Physics-Informed Neural Koopman Machine for Interpretable Longitudinal Personalized Alzheimer's Disease Forecasting** [[paper](https://arxiv.org/abs/2512.06134)]
 - [2025] **SpikGPT: A High-Accuracy and Interpretable Spiking Attention Framework for Single-Cell Annotation** [[paper](https://arxiv.org/abs/2512.03286)]
-- [2025] **LLM^3-DTI: A Large Language Model and Multi-modal data co-powered framework for Drug-Target Interaction prediction** [[paper](https://arxiv.org/abs/2511.06269)] [[code](https://github.com/chaser-gua/LLM3DTI)]
+- [2025] **LLM^3-DTI: A Large Language Model and Multi-modal data co-powered framework for Drug-Target Interaction prediction** [[paper](https://arxiv.org/abs/2511.06269)]
 - [2025] **Dual-attention ResNet outperforms transformers in HER2 prediction on DCE-MRI** [[paper](https://arxiv.org/abs/2510.13897)]
 - [2025] **Head and Eye Control in Persons with Low Vision during Urban Navigation** [[paper](https://arxiv.org/abs/2510.02533)]
 - [2025] **Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features** [[paper](https://arxiv.org/abs/2509.16629)] [[code](https://github.com/Catchxu/CAPE)]
@@ -1345,10 +1326,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2023] **Improving Molecular Properties Prediction Through Latent Space Fusion** [[paper](https://arxiv.org/abs/2310.13802)]
 - [2023] **Node-based Knowledge Graph Contrastive Learning for Medical Relationship Prediction** [[paper](https://arxiv.org/abs/2310.10138)] [[code](https://github.com/zhi520/NC-KGE)]
 
-##### 2002
-
-- [2002] **Visual Attention and thełu neural Basis of Saccadic Eye Movements** [[paper](https://doi.org/10.1016/S1364-6613(01)02283-0)]
-
 [⬆ Back to top](#paper-list)
 
 #### Reading Research
@@ -1400,7 +1377,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2025] **pHapCompass: Probabilistic Assembly and Uncertainty Quantification of Polyploid Haplotype Phase** [[paper](https://arxiv.org/abs/2512.04393)] [[code](https://github.com/bayesomicslab/pHapCompass)]
 - [2025] **Process Bigraphs and the Architecture of Compositional Systems Biology** [[paper](https://arxiv.org/abs/2512.23754)]
 - [2025] **Weak Independence and Coupled Parallelism in Biological Petri Nets** [[paper](https://arxiv.org/abs/2512.17106)] [[code](https://github.com/simao-eugenio/shypn)]
-- [2025] **Fully Automated Deep Learning Based Glenoid Bone Loss Measurement and Severity Stratification on 3D CT in Shoulder Instability** [[paper](https://arxiv.org/abs/2511.14083)] [[code](https://github.com/Edenliu1/Auto-Glenoid-Measurement-DL-Pipeline)]
+- [2025] **Fully Automated Deep Learning Based Glenoid Bone Loss Measurement and Severity Stratification on 3D CT in Shoulder Instability** [[paper](https://arxiv.org/abs/2511.14083)]
 - [2025] **General Microstructure Factor Analysis of Diffusion MRI in Gray-Matter Predicts Cognitive Scores** [[paper](https://arxiv.org/abs/2510.24879)]
 - [2025] **RawBench: A Comprehensive Benchmarking Framework for Raw Nanopore Signal Analysis Techniques** [[paper](https://arxiv.org/abs/2510.03629)]
 - [2025] **Pangenome-guided sequence assembly via binary optimisation** [[paper](https://arxiv.org/abs/2508.08200)]
@@ -1431,10 +1408,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 - [2023] **Expanding to Arbitrary Study Designs: ANOVA to Estimate Limits of Agreement for MRMC Studies** [[paper](https://arxiv.org/abs/2312.16097)]
 - [2023] **From Microbes to Methane: AI-Based Predictive Modeling of Feed Additive Efficacy in Dairy Cows** [[paper](https://arxiv.org/abs/2311.12901)]
-
-##### 2004
-
-- [2004] **Eye Movements in Reading and Information Processing: 20 Years of Research** [[paper](https://doi.org/10.1037/0096-3445.128.5.909)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2084,10 +2057,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2023] **VisionaryVR: An Optical Simulation Tool for Evaluating and Optimizing Vision Correction Solutions in Virtual Reality** [[paper](https://arxiv.org/abs/2312.00692)]
 - [2023] **Voila-A: Aligning Vision-Language Models with User's Gaze Attention** [[paper](https://arxiv.org/abs/2401.09454)]
 
-##### 2018
-
-- [2018] **The Benefits of Eye Tracking in Virtual Reality** [[paper](https://doi.org/10.1109/VR.2018.8446487)]
-
 [⬆ Back to top](#paper-list)
 
 #### Eyetracking in AR
@@ -2115,18 +2084,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2023
 
 - [2023] **Teaching Unknown Objects by Leveraging Human Gaze and Augmented Reality in Human-Robot Interaction** [[paper](https://arxiv.org/abs/2312.07638)]
-
-##### 2022
-
-- [2022] **Eye Tracking in Augmented Reality: Challenges and Opportunities** [[paper](https://doi.org/10.1109/ISMAR.2022.00023)]
-
-[⬆ Back to top](#paper-list)
-
-#### Foveated Rendering
-
-##### 2019
-
-- [2019] **Foveated Rendering for Virtual Reality Head-Mounted Displays** [[paper](https://doi.org/10.1109/TVCG.2019.2934646)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2179,10 +2136,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 - [2023] **Facial Emotion Recognition in VR Games** [[paper](https://arxiv.org/abs/2312.06925)]
 - [2023] **DeepMetricEye: Metric Depth Estimation in Periocular VR Imagery** [[paper](https://arxiv.org/abs/2311.07235)]
-
-##### 2021
-
-- [2021] **Integrated Eye Tracking in VR Head-Mounted Displays: The Varjo XR-1 Case Study** [[paper](https://varjo.com/products/xr-1/)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2343,7 +2296,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2025] **Quality Assessment and Distortion-aware Saliency Prediction for AI-Generated Omnidirectional Images** [[paper](https://arxiv.org/abs/2506.21925)] [[code](https://github.com/IntMeGroup/AIGCOIQA)]
 - [2025] **Transparency Techniques for Neural Networks trained on Writer Identification and Writer Verification** [[paper](https://arxiv.org/abs/2506.16331)]
 - [2025] **Discovering Fine-Grained Visual-Concept Relations by Disentangled Optimal Transport Concept Bottleneck Models** [[paper](https://arxiv.org/abs/2505.07209)]
-- [2025] **SOTA: Spike-Navigated Optimal TrAnsport Saliency Region Detection in Composite-bias Videos** [[paper](https://arxiv.org/abs/2505.00394)] [[code](https://github.com/lwxfight/sota)]
+- [2025] **SOTA: Spike-Navigated Optimal TrAnsport Saliency Region Detection in Composite-bias Videos** [[paper](https://arxiv.org/abs/2505.00394)]
 - [2025] **Do Segmentation Models Understand Vascular Structure? A Blob-Based XAI Framework** [[paper](https://arxiv.org/abs/2504.11469)]
 - [2025] **DTFSal: Audio-Visual Dynamic Token Fusion for Video Saliency Prediction** [[paper](https://arxiv.org/abs/2504.10070)]
 - [2025] **LMME3DHF: Benchmarking and Evaluating Multimodal 3D Human Face Generation with LMMs** [[paper](https://arxiv.org/abs/2504.20466)]
@@ -2703,7 +2656,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2026] **Context Features Are Cheap: Rank-Aware Decomposition for Efficient Feature Interaction in Recommender Systems** [[paper](https://arxiv.org/abs/2605.27450)]
 - [2026] **CTQWformer: A CTQW-based Transformer for Graph Classification** [[paper](https://arxiv.org/abs/2605.09486)]
 - [2026] **Curvature-Aware Captioning:Leveraging Geodesic Attention for 3D Scene Understanding** [[paper](https://arxiv.org/abs/2605.08808)]
-- [2026] **DARE: Diffusion Language Model Activation Reuse for Efficient Inference** [[paper](https://arxiv.org/abs/2605.08134)] [[code](https://github.com/enyac-group/DARE)]
+- [2026] **DARE: Diffusion Language Model Activation Reuse for Efficient Inference** [[paper](https://arxiv.org/abs/2605.08134)]
 - [2026] **Energy-Gated Attention: Spectral Salience as an Inductive Bias for Transformer Attention** [[paper](https://arxiv.org/abs/2605.21842)]
 - [2026] **FAiT: Frequency-Aware Inverted Transformer for Multivariate Time Series Forecasting** [[paper](https://arxiv.org/abs/2606.01306)]
 - [2026] **Gradient Flow Structure and Quantitative Dynamics of Multi-Head Self-Attention** [[paper](https://arxiv.org/abs/2605.04279)]
@@ -2835,7 +2788,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2024] **An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing** [[paper](https://arxiv.org/abs/2409.04940)]
 - [2024] **Self-attention as an attractor network: transient memories without backpropagation** [[paper](https://arxiv.org/abs/2409.16112)]
 - [2024] **Sequential Recommendation via Adaptive Robust Attention with Multi-dimensional Embeddings** [[paper](https://arxiv.org/abs/2409.05022)]
-- [2024] **SAMSA: Efficient Transformer for Many Data Modalities** [[paper](https://arxiv.org/abs/2408.05391)] [[code](https://github.com/HySonLab/SAMSA)]
+- [2024] **SAMSA: Efficient Transformer for Many Data Modalities** [[paper](https://arxiv.org/abs/2408.05391)]
 - [2024] **Attention Based Simple Primitives for Open World Compositional Zero-Shot Learning** [[paper](https://arxiv.org/abs/2407.13715)]
 - [2024] **Clustering in pure-attention hardmax transformers and its role in sentiment analysis** [[paper](https://arxiv.org/abs/2407.01602)]
 - [2024] **Loki: Low-rank Keys for Efficient Sparse Attention** [[paper](https://arxiv.org/abs/2406.02542)]
@@ -2885,7 +2838,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2026
 
 - [2026] **GVT3D: Gesture-Vision-Text Token Enrichment for 3D Embodied Reference Understanding** [[paper](https://arxiv.org/abs/2611.04422)]
-- [2026] **Adaptive Observation Control for Active Visual Recognition** [[paper](https://arxiv.org/abs/2610.19624)] [[code](https://github.com/GZHU-DVL/LI-Dikai)]
+- [2026] **Adaptive Observation Control for Active Visual Recognition** [[paper](https://arxiv.org/abs/2610.19624)]
 - [2026] **FoAViS: Analyzing Learned Fixation Strategies in a Foveated Active Vision System** [[paper](https://arxiv.org/abs/2610.41987)]
 - [2026] **Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs** [[paper](https://arxiv.org/abs/2610.07729)]
 - [2026] **Point-Focused Attention Meets Context-Scan State Space: Robust Biological Visual Perception for Point Cloud Representation** [[paper](https://arxiv.org/abs/2610.11342)]
@@ -2966,10 +2919,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 - [2018] **GazeCom: Gaze Following Dataset and Benchmark** [[paper](https://arxiv.org/abs/1808.04863)]
 
-##### 2015
-
-- [2015] **MPIIGaze: Real World Dataset for Appearance-Based Gaze Estimation** [[paper](https://github.com/mpii-gaze/mpii-gaze)]
-
 [⬆ Back to top](#paper-list)
 
 ### Surveys & Reviews
@@ -3035,58 +2984,46 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 [⬆ Back to top](#paper-list)
 
-#### State of the Art
-
-##### 2017
-
-- [2017] **Advances in Eye Movement Research: Trends from the Past, Gaze toward the Future** [[paper](https://doi.org/10.1007/978-3-319-66774-6)]
-
-[⬆ Back to top](#paper-list)
-
 <!-- END PAPER LIST -->
 
 <!-- BEGIN CORPUS STATISTICS -->
 
 ## 📊 Corpus Statistics
 
-**2085 papers** across **9 categories**.  
-Sources: **arXiv** 1802 (86%).  
+**2072 papers** across **9 categories**.  
+Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | ml-ai | **690** | 406 | ████████████ |
-| psychology | **412** | 242 | ███████░░░░░ |
-| applications | **284** | 104 | █████░░░░░░░ |
-| hardware | **244** | 109 | ████░░░░░░░░ |
-| algorithms | **186** | 65 | ███░░░░░░░░░ |
+| psychology | **410** | 242 | ███████░░░░░ |
+| applications | **282** | 104 | █████░░░░░░░ |
+| hardware | **242** | 109 | ████░░░░░░░░ |
+| algorithms | **185** | 65 | ███░░░░░░░░░ |
 | hci | **168** | 62 | ███░░░░░░░░░ |
-| vr-ar | **83** | 25 | █░░░░░░░░░░░ |
-| survey | **16** | 2 | █░░░░░░░░░░░ |
-| evaluation | **2** | 0 | █░░░░░░░░░░░ |
+| vr-ar | **79** | 25 | █░░░░░░░░░░░ |
+| survey | **15** | 2 | █░░░░░░░░░░░ |
+| evaluation | **1** | 0 | █░░░░░░░░░░░ |
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
-| 2002 | 1 | █░░░░░░░░░░░ |
-| 2004 | 1 | █░░░░░░░░░░░ |
 | 2005 | 1 | █░░░░░░░░░░░ |
 | 2006 | 1 | █░░░░░░░░░░░ |
-| 2009 | 1 | █░░░░░░░░░░░ |
 | 2012 | 3 | █░░░░░░░░░░░ |
 | 2014 | 2 | █░░░░░░░░░░░ |
-| 2015 | 3 | █░░░░░░░░░░░ |
-| 2016 | 1 | █░░░░░░░░░░░ |
-| 2017 | 3 | █░░░░░░░░░░░ |
-| 2018 | 4 | █░░░░░░░░░░░ |
-| 2019 | 3 | █░░░░░░░░░░░ |
+| 2015 | 1 | █░░░░░░░░░░░ |
+| 2017 | 2 | █░░░░░░░░░░░ |
+| 2018 | 3 | █░░░░░░░░░░░ |
+| 2019 | 2 | █░░░░░░░░░░░ |
 | 2020 | 1 | █░░░░░░░░░░░ |
-| 2021 | 2 | █░░░░░░░░░░░ |
-| 2022 | 3 | █░░░░░░░░░░░ |
+| 2021 | 1 | █░░░░░░░░░░░ |
+| 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
-| 2024 | 433 | █████░░░░░░░ |
+| 2024 | 432 | █████░░░░░░░ |
 | 2025 | 584 | ███████░░░░░ |
 | 2026 | 950 | ████████████ |
 
@@ -3095,27 +3032,27 @@ Sources: **arXiv** 1802 (86%).
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
-| Psychology | 412 | 20.2/mo | 59% | 231 |
-| Hardware | 244 | 9.1/mo | 45% | 115 |
-| Algorithms | 186 | 5.4/mo | 35% | 55 |
+| Psychology | 410 | 20.2/mo | 59% | 231 |
+| Hardware | 242 | 9.1/mo | 45% | 115 |
+| Algorithms | 185 | 5.4/mo | 35% | 56 |
 | Hci | 168 | 5.2/mo | 37% | 37 |
-| Applications | 284 | 8.7/mo | 37% | 28 |
-| Vr Ar | 83 | 2.1/mo | 30% | 23 |
-| Evaluation | 2 | 0.0/mo | 0% | 0 |
-| Survey | 16 | 0.2/mo | 12% | -54 |
+| Applications | 282 | 8.7/mo | 37% | 28 |
+| Vr Ar | 79 | 2.1/mo | 32% | 24 |
+| Evaluation | 1 | 0.0/mo | 0% | 0 |
+| Survey | 15 | 0.2/mo | 13% | -53 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| transformer attention | 20 | 1.52 |
-| oculomotor | 11 | 1.13 |
-| scanpath | 18 | 1.09 |
-| gaze synthesis | 1 | 1.03 |
+| transformer attention | 20 | 1.51 |
+| oculomotor | 11 | 1.12 |
+| scanpath | 18 | 1.11 |
 | visual attention | 48 | 1.02 |
-| attention mechanism | 173 | 1.01 |
-| fixation | 53 | 0.98 |
-| saccade | 14 | 0.9 |
+| gaze synthesis | 1 | 1.02 |
+| attention mechanism | 173 | 1.0 |
+| fixation | 53 | 0.97 |
+| saccade | 14 | 0.89 |
 
 ### Top venues
 
@@ -3136,11 +3073,11 @@ Sources: **arXiv** 1802 (86%).
 
 | Cell | Papers |
 |------|--------|
-| `survey/state-of-the-art` | 1 |
 | `applications/marketing` | 1 |
-| `vr-ar/foveated-rendering` | 1 |
 | `ml-ai/gaze-estimation` | 1 |
+| `evaluation/benchmarks` | 1 |
 | `psychology/visual-perception` | 1 |
+| `psychology/gaming` | 1 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

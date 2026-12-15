@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-15  
-**Corpus:** 2,085 papers across 9 categories
+**Corpus:** 2,072 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,15 +12,15 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Machine Learning & AI | 690 |
-| 2 | Cognitive & Psychological Studies | 412 |
-| 3 | Applications & Use Cases | 284 |
-| 4 | Hardware & Technology | 244 |
-| 5 | Gaze Analysis Algorithms | 186 |
+| 2 | Cognitive & Psychological Studies | 410 |
+| 3 | Applications & Use Cases | 282 |
+| 4 | Hardware & Technology | 242 |
+| 5 | Gaze Analysis Algorithms | 185 |
 | 6 | Human-Computer Interaction | 168 |
-| 7 | VR, AR & XR | 83 |
-| 8 | Surveys & Reviews | 16 |
+| 7 | VR, AR & XR | 79 |
+| 8 | Surveys & Reviews | 15 |
 
-**Time span:** 2002–2026 (median year 2017)
+**Time span:** 2005–2026 (median year 2019)
 **Dominant aspects:** Transformer-Based Models (307), Clinical Psychology (256), Saliency Prediction (208)
 
 ---
@@ -30,14 +30,14 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Ml Ai | 690 | 406 | 132 | +208% | 59% | 33.8 |
-| Psychology | 412 | 242 | 89 | +172% | 59% | 20.2 |
-| Hardware | 244 | 109 | 64 | +70% | 45% | 9.1 |
-| Algorithms | 186 | 65 | 54 | +20% | 35% | 5.4 |
+| Psychology | 410 | 242 | 89 | +172% | 59% | 20.2 |
+| Hardware | 242 | 109 | 64 | +70% | 45% | 9.1 |
+| Algorithms | 185 | 65 | 54 | +20% | 35% | 5.4 |
 | Hci | 168 | 62 | 62 | +0% | 37% | 5.2 |
-| Applications | 284 | 104 | 114 | -9% | 37% | 8.7 |
-| Vr Ar | 83 | 25 | 27 | -7% | 30% | 2.1 |
-| Evaluation | 2 | 0 | 0 | — | 0% | 0.0 |
-| Survey | 16 | 2 | 6 | -67% | 12% | 0.2 |
+| Applications | 282 | 104 | 114 | -9% | 37% | 8.7 |
+| Vr Ar | 79 | 25 | 27 | -7% | 32% | 2.1 |
+| Evaluation | 1 | 0 | 0 | — | 0% | 0.0 |
+| Survey | 15 | 2 | 6 | -67% | 13% | 0.2 |
 
 ---
 
@@ -45,14 +45,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `survey/state-of-the-art` | 1 |
 | `applications/marketing` | 1 |
-| `vr-ar/foveated-rendering` | 1 |
 | `ml-ai/gaze-estimation` | 1 |
+| `evaluation/benchmarks` | 1 |
 | `psychology/visual-perception` | 1 |
 | `psychology/gaming` | 1 |
 | `applications/gaze-estimation` | 1 |
 | `hci/taxonomy-paper` | 1 |
+| `hardware/gaming` | 1 |
 
 ---
 
@@ -73,7 +73,7 @@
 
 ### Cognitive & Psychological Studies (`psychology`)
 
-**Corpus size:** 412 papers
+**Corpus size:** 410 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Applications & Use Cases (`applications`)
 
-**Corpus size:** 284 papers
+**Corpus size:** 282 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Hardware & Technology (`hardware`)
 
-**Corpus size:** 244 papers
+**Corpus size:** 242 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Gaze Analysis Algorithms (`algorithms`)
 
-**Corpus size:** 186 papers
+**Corpus size:** 185 papers
 
 **Recent papers:**
 
@@ -133,7 +133,7 @@
 
 ### VR, AR & XR (`vr-ar`)
 
-**Corpus size:** 83 papers
+**Corpus size:** 79 papers
 
 **Recent papers:**
 
@@ -145,7 +145,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 16 papers
+**Corpus size:** 15 papers
 
 **Recent papers:**
 
@@ -157,12 +157,11 @@
 
 ### Evaluation & Benchmarks (`evaluation`)
 
-**Corpus size:** 2 papers
+**Corpus size:** 1 papers
 
 **Recent papers:**
 
 - [2018-08] GazeCom: Gaze Following Dataset and Benchmark — https://arxiv.org/abs/1808.04863
-- [2015-10] MPIIGaze: Real World Dataset for Appearance-Based Gaze Estimation — https://github.com/mpii-gaze/mpii-gaze
 
 ---
 

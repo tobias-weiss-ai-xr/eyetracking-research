@@ -1487,7 +1487,7 @@
         "Yuan-Gen Wang"
       ],
       "venue": "",
-      "code_url": "https://github.com/GZHU-DVL/LI-Dikai",
+      "code_url": null,
       "project_url": "",
       "abstract": "Visual recognition models usually process a fixed view under a fixed computation budget, although images often benefit from different scales and amounts of spatial evidence. Active vision can adapt by observing a coarse scene and then selecting informative fixations, but the public AdaptiveNN-DeiT-S pipeline still fixes both field of view and observation count. We extend this fixed-step recognizer with a controllable observation interface that adapts both the field of view and the number of fixations to the input. Specifically, the model predicts a per-fixation scale that sets its field of view, refines each selected crop with optional scale-gated foveation and a residual high-resolution detail-token branch, and uses label-grounded stop heads for input-dependent early termination. Experiments across fine-grained benchmarks, full ImageNet-1K, and ImageNet-A/R-derived classification splits show that the interface remains competitive with fixed-step references while exposing a controllable observation budget. The same checkpoint enables threshold-controlled accuracy-compute trade-offs without per-threshold retraining. On sequential ImageNet-1K, the learned stop rule outperforms fixed-step truncation of the same checkpoint, sustaining 81.9% top-1 using 2.45 of the four focus steps and exceeding three-step truncation at lower cost. On each benchmark, a variant combining scale control and detail-token fusion achieves the highest accuracy among the tested component-added non-exit variants. Our code is available at https://github.com/GZHU-DVL/LI-Dikai."
     },
@@ -1508,18 +1508,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "In video generation models, particularly world models, training large-scale video diffusion Transformers (such as DiT and MMDiT) poses significant computational challenges due to the extreme variance in sequence lengths within mixed-mode datasets. Existing bucket-based data loading strategies typically rely on \"equal token length\" constraints. This approach fails to account for the quadratic complexity of self-attention mechanisms, leading to severe load imbalance and underutilization of GPU resources. This paper proposes AdaptiveLoad, an integrated optimization framework consisting of two core components: (1) A dual-constraint adaptive load balancing system, which eliminates long-sequence bottlenecks by simultaneously limiting memory consumption and computational load (B \\times S^p \\le M_{comp}); (2) A fused LayerNorm-Modulate CUDA kernel, which utilizes a D-tile coalesced reduction strategy to increase throughput and alleviate memory pressure. Experimental results on the Wan 2.1 world model demonstrate that our method reduces the computational imbalance rate from 39\\% to 18.9\\%, improves peak VRAM utilization efficiency by 22.7\\%, and achieves an overall training throughput increase of 27.2\\%."
-    },
-    {
-      "title": "Advances in Eye Movement Research: Trends from the Past, Gaze toward the Future",
-      "date": "2017-12",
-      "url": "https://doi.org/10.1007/978-3-319-66774-6",
-      "category": "survey",
-      "subcategory": "state-of-the-art",
-      "authors": [
-        "Fischer, M.H.",
-        "Biscaldi, M."
-      ],
-      "abstract": "Collection of state-of-the-art reviews in eye movement research"
     },
     {
       "title": "Advancing bioinformatics with large language models: components, applications and perspectives",
@@ -5570,7 +5558,7 @@
         "Mohamed S. Abdelfattah"
       ],
       "venue": "",
-      "code_url": "https://github.com/enyac-group/DARE",
+      "code_url": null,
       "project_url": "",
       "abstract": "Diffusion Large Language Models (dLLMs) have emerged as a promising alternative to auto-regressive (AR) models, offering greater expressive capacity and potential for parallel generation and faster inference. However, open-source dLLMs remain immature, lagging behind AR models in both efficiency and quality. We identify an underexplored property of dLLMs: *token-wise redundancy* in bi-directional self-attention. Self-attention activations are highly correlated across tokens, and temporal changes in query representations can predict redundancy in corresponding key, value, and output activations. We introduce DARE, with two complementary mechanisms: DARE-KV, which reuses cached key-value (KV) activations, and DARE-O, which reuses output activations to reduce redundant computation while preserving quality. DARE achieves up to 1.20x per-layer latency reduction and reuses up to 87% of attention activations, with negligible degradation on reasoning and code-generation benchmarks. DARE-KV and DARE-O incur average performance drops of only 2.0% and 1.2%, respectively. Combined with techniques such as prefix caching and Fast-dLLM, DARE provides additive gains without retraining. These results establish token-wise reuse as an effective strategy for improving the efficiency of diffusion-based LLMs while preserving generation fidelity. Code: https://github.com/enyac-group/DARE"
     },
@@ -6734,7 +6722,7 @@
         "Emmanuel Müller"
       ],
       "venue": "",
-      "code_url": "https://github.com/KDD-OpenSource/Ambivision.git",
+      "code_url": null,
       "project_url": "",
       "abstract": "From uncertainty quantification to real-world object detection, we recognize the importance of machine learning algorithms, particularly in safety-critical domains such as autonomous driving or medical diagnostics. In machine learning, ambiguous data plays an important role in various machine learning domains. Optical illusions present a compelling area of study in this context, as they offer insight into the limitations of both human and machine perception. Despite this relevance, optical illusion datasets remain scarce. In this work, we introduce a novel dataset of optical illusions featuring intermingled animal pairs designed to evoke perceptual ambiguity. We identify generalizable visual concepts, particularly gaze direction and eye cues, as subtle yet impactful features that significantly influence model accuracy. By confronting models with perceptual ambiguity, our findings underscore the importance of concepts in visual learning and provide a foundation for studying bias and alignment between human and machine vision. To make this dataset useful for general purposes, we generate optical illusions systematically with different concepts discussed in our bias mitigation section. The dataset is accessible in Kaggle via https://kaggle.com/datasets/693bf7c6dd2cb45c8a863f9177350c8f9849a9508e9d50526e2ffcc5559a8333. Our source code can be found at https://github.com/KDD-OpenSource/Ambivision.git."
     },
@@ -7522,7 +7510,7 @@
         "Ziao Liu"
       ],
       "venue": "",
-      "code_url": "https://github.com/Unsigned-Long/eKalibr",
+      "code_url": null,
       "project_url": "",
       "abstract": "The bio-inspired event camera has garnered extensive research attention in recent years, owing to its significant potential derived from its high dynamic range and low latency characteristics. Similar to the standard camera, the event camera requires precise intrinsic calibration to facilitate further high-level visual applications, such as pose estimation and mapping. While several calibration methods for event cameras have been proposed, most of them are either (i) engineering-driven, heavily relying on conventional image-based calibration pipelines, or (ii) inconvenient, requiring complex instrumentation. To this end, we propose an accurate and convenient intrinsic calibration method for event cameras, named eKalibr, which builds upon a carefully designed event-based circle grid pattern recognition algorithm. To extract target patterns from events, we perform event-based normal flow estimation to identify potential events generated by circle edges, and cluster them spatially. Subsequently, event clusters associated with the same grid circles are matched and grouped using normal flows, for subsequent time-varying ellipse estimation. Fitted ellipse centers are time-synchronized, for final grid pattern recognition. We conducted extensive experiments to evaluate the performance of eKalibr in terms of pattern extraction and intrinsic calibration. The implementation of eKalibr is open-sourced at (https://github.com/Unsigned-Long/eKalibr) to benefit the research community."
     },
@@ -8824,29 +8812,6 @@
       "abstract": "Vision-Language Models (VLMs) deliver impressive performance in understanding visual content with language instructions. However, redundancy in vision tokens results in the degenerated inference efficiency of VLMs, which hinders real-time use on edge consumer devices such as AR/VR devices. Existing efficiency methods commonly prune visual tokens using learned saliency, sparse attention schedules, or controller policies, but they often require architectural modification or access to intermediate activations. These pipelines add inference-time modules that increase compute and memory and often lead to an accuracy trade-off. Moreover, they also suffer from misalignment between the prompts and the region of interest in the images. Without human guidance, the model may focus on the wrong regions and miss small, high-frequency details when prompts or scenes change. In this paper, we propose GazeVLM, a training-free framework that uses the human eye gaze as a natural supervisory signal to allocate computation where it matters. By extracting gaze-driven regions of interest (ROIs) and optionally combining them with a low-resolution global view, GazeVLM mimics fovea-periphery perception to cut redundant visual tokens while preserving task-relevant details. We evaluate the visual question answering tasks on Qwen2.5-VL-3B/7B on the VOILA-COCO benchmark with human gaze. Quality of the answer is assessed by GPT-4o pairwise judging and a weighted score over coverage, accuracy, details, and fluency. Efficiency is measured by token counts and FLOPs. GazeVLM reduces visual tokens by up to 93.1%, total tokens by up to 59.6%, and FLOPs by 50%, while keeping better answer quality relative to full-resolution baselines. Our results show that aligning model computation with human gaze offers a simple, plug-and-play path toward efficient VLM inference on consumer devices."
     },
     {
-      "title": "Eye Movements in Reading and Information Processing: 20 Years of Research",
-      "date": "2004-05",
-      "url": "https://doi.org/10.1037/0096-3445.128.5.909",
-      "category": "psychology",
-      "subcategory": "reading",
-      "authors": [
-        "Rayner, K."
-      ],
-      "abstract": "Comprehensive review of eye movement research in reading and information processing"
-    },
-    {
-      "title": "Eye Tracking in Augmented Reality: Challenges and Opportunities",
-      "date": "2022-07",
-      "url": "https://doi.org/10.1109/ISMAR.2022.00023",
-      "category": "vr-ar",
-      "subcategory": "et-in-ar",
-      "authors": [
-        "Piumsomboon, T.",
-        "Billinghurst, M."
-      ],
-      "abstract": "Comprehensive analysis of eye tracking challenges and opportunities in AR environments"
-    },
-    {
       "title": "Eye Tracking in Autism Spectrum Disorder: A Review",
       "date": "2019-03",
       "url": "https://doi.org/10.1016/j.neubiorev.2018.12.005",
@@ -8886,21 +8851,6 @@
         "Maintz, D."
       ],
       "abstract": "Systematic review of eye tracking in medical image interpretation"
-    },
-    {
-      "title": "Eye Tracking in Surgical Training: A Systematic Review",
-      "date": "2016-04",
-      "url": "https://doi.org/10.1007/s00464-015-4619-0",
-      "category": "applications",
-      "subcategory": "medical",
-      "authors": [
-        "Wilson, M.R.",
-        "Margues, P.V.",
-        "Herbison, P.",
-        "Crawford, R.W.",
-        "Lovell, N.H."
-      ],
-      "abstract": "Review of eye tracking applications in surgical skills training"
     },
     {
       "title": "Eye Tracking Methodology: Theory and Practice",
@@ -10035,18 +9985,6 @@
       "abstract": "Vision-language models benefit from high-resolution images, but the increase in visual-token count incurs high compute overhead. Humans resolve this tension via foveation: a coarse view guides \"where to look\", while selectively acquired high-acuity evidence refines \"what to think\". We introduce Foveated Reasoner, an autoregressive vision-language framework that unifies foveation and reasoning within a single decoding trajectory. Starting from a low-resolution view, the model triggers foveation only when needed, retrieves high-resolution evidence from selected regions, and injects it back into the same decoding trajectory. We train the method with a two-stage pipeline: coldstart supervision to bootstrap foveation behavior, followed by reinforcement learning to jointly improve evidence acquisition and task accuracy while discouraging trivial \"see-everything\" solutions. Experiments show that the method learns effective foveation policies and achieves stronger accuracy under tight visual-token budgets across multiple vision-language benchmarks."
     },
     {
-      "title": "Foveated Rendering for Virtual Reality Head-Mounted Displays",
-      "date": "2019-05",
-      "url": "https://doi.org/10.1109/TVCG.2019.2934646",
-      "category": "vr-ar",
-      "subcategory": "foveated-rendering",
-      "authors": [
-        "Fraser, C.",
-        "Banks, M.S."
-      ],
-      "abstract": "Survey and implementation of foveated rendering techniques for VR HMDs"
-    },
-    {
       "title": "Foveated Retinotopy Improves Classification and Localization in Convolutional Neural Networks",
       "date": "2024-02",
       "url": "https://arxiv.org/abs/2402.15480",
@@ -10518,7 +10456,7 @@
         "Jay M. Levin"
       ],
       "venue": "",
-      "code_url": "https://github.com/Edenliu1/Auto-Glenoid-Measurement-DL-Pipeline",
+      "code_url": null,
       "project_url": "",
       "abstract": "To develop and validate a fully automated, deep-learning pipeline for measuring glenoid bone loss on 3D CT scans using linear-based, en-face view, and best-circle method. Shoulder CT scans of 81 patients were retrospectively collected between January 2013 and March 2023. Our algorithm consists of three main stages: (1) Segmentation, where we developed a U-Net to automatically segment the glenoid and humerus; (2) anatomical landmark detection, where a second network predicts glenoid rim points; and (3) geometric fitting, where we applied a principal component analysis (PCA), projection, and circle fitting to compute the percentage of bone loss. The performance of the pipeline was evaluated using DSC for segmentation and MAE and ICC for bone-loss measurement; intermediate outputs (rim point sets and en-face view) were also assessed. Automated measurements showed strong agreement with consensus readings, exceeding surgeon-to-surgeon consistency (ICC 0.84 vs 0.78 for all patients; ICC 0.71 vs 0.63 for low bone loss; ICC 0.83 vs 0.21 for high bone loss; P &lt; 0.001). For the classification task of assigning each patient to different bone loss severity subgroups, the pipeline's sensitivity was 71.4% for the low-severity group and 85.7% for the high-severity group, with no instances of misclassifying low as high or vice versa. A fully automated, deep learning-based pipeline for glenoid bone-loss measurement on CT scans can be a clinically reliable tool to assist clinicians with preoperative planning for shoulder instability. We are releasing our model and dataset at https://github.com/Edenliu1/Auto-Glenoid-Measurement-DL-Pipeline ."
     },
@@ -10885,20 +10823,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "The annotation of patient organs is a crucial part of various diagnostic and treatment procedures, such as radiotherapy planning. Manual annotation is extremely time-consuming, while its automation using modern image analysis techniques has not yet reached levels sufficient for clinical adoption. This paper investigates the idea of semi-supervised medical image segmentation using human gaze as interactive input for segmentation correction. In particular, we fine-tuned the Segment Anything Model in Medical Images (MedSAM), a public solution that uses various prompt types as additional input for semi-automated segmentation correction. We used human gaze data from reading abdominal images as a prompt for fine-tuning MedSAM. The model was validated on a public WORD database, which consists of 120 CT scans of 16 abdominal organs. The results of the gaze-assisted MedSAM were shown to be superior to the results of the state-of-the-art segmentation models. In particular, the average Dice coefficient for 16 abdominal organs was 85.8%, 86.7%, 81.7%, and 90.5% for nnUNetV2, ResUNet, original MedSAM, and our gaze-assisted MedSAM model, respectively."
-    },
-    {
-      "title": "Gaze-Based Control for Wheelchair Navigation",
-      "date": "2015-11",
-      "url": "https://doi.org/10.1109/TNSRE.2015.2456000",
-      "category": "applications",
-      "subcategory": "assistive-tech",
-      "authors": [
-        "Citi, L.",
-        "Cerrato, P.",
-        "Abdelkader, N.",
-        "Cipollini, B."
-      ],
-      "abstract": "Eye tracking interface for controlling electric wheelchairs"
     },
     {
       "title": "Gaze-Based Interaction in Virtual Reality: A Survey",
@@ -13515,17 +13439,6 @@
       "abstract": "BEV-based 3D perception has emerged as a focal point of research in end-to-end autonomous driving. However, existing BEV approaches encounter significant challenges due to the large feature space, complicating efficient modeling and hindering effective integration of global attention mechanisms. We propose a novel modeling strategy, called InstanceBEV, that synergistically combines the strengths of both map-centric approaches and object-centric approaches. Our method effectively extracts instance-level features within the BEV features, facilitating the implementation of global attention modeling in a highly compressed feature space, thereby addressing the efficiency challenges inherent in map-centric global modeling. Furthermore, our approach enables effective multi-task learning without introducing additional module. We validate the efficiency and accuracy of the proposed model through predicting occupancy, achieving 3D occupancy panoptic segmentation by combining instance information. Experimental results on the OCC3D-nuScenes dataset demonstrate that InstanceBEV, utilizing only 8 frames, achieves a RayPQ of 15.3 and a RayIoU of 38.2. This surpasses SparseOcc's RayPQ by 9.3% and RayIoU by 10.7%, showcasing the effectiveness of multi-task synergy."
     },
     {
-      "title": "Integrated Eye Tracking in VR Head-Mounted Displays: The Varjo XR-1 Case Study",
-      "date": "2021-03",
-      "url": "https://varjo.com/products/xr-1/",
-      "category": "vr-ar",
-      "subcategory": "vr-hardware",
-      "authors": [
-        "Varjo Technologies"
-      ],
-      "abstract": "High-precision integrated eye tracking in the Varjo XR-1 professional VR/AR headset"
-    },
-    {
       "title": "Integrating Biological and Machine Intelligence: Attention Mechanisms in Brain-Computer Interfaces",
       "date": "2025-02",
       "url": "https://arxiv.org/abs/2502.19281",
@@ -15142,7 +15055,7 @@
         "Hongyan Cui"
       ],
       "venue": "",
-      "code_url": "https://github.com/chaser-gua/LLM3DTI",
+      "code_url": null,
       "project_url": "",
       "abstract": "Drug-target interaction (DTI) prediction is of great significance for drug discovery and drug repurposing. With the accumulation of a large volume of valuable data, data-driven methods have been increasingly harnessed to predict DTIs, reducing costs across various dimensions. Therefore, this paper proposes a Large Language Model and Multi-Model data co-powered Drug Target Interaction prediction framework, named LLM^3-DTI. LLM^3-DTI constructs multi-modal data embedding to enhance DTI prediction performance. In this framework, the text semantic embeddings of drugs and targets are encoded by a domain-specific LLM. To effectively align and fuse multi-modal embedding. We propose the dual cross-attention mechanism and the TSFusion module. Finally, these multi-modal data are utilized for the DTI task through an output network. The experimental results indicate that LLM^3-DTI can proficiently identify validated DTIs, surpassing the performance of the models employed for comparison across diverse scenarios. Consequently, LLM^3-DTI is adept at fulfilling the task of DTI prediction with excellence. The data and code are available at https://github.com/chaser-gua/LLM3DTI."
     },
@@ -16525,20 +16438,6 @@
       "code_url": "",
       "project_url": "https://huggingface.co/datasets/bethgelab/video_saliency",
       "abstract": "Video saliency prediction is inherently harder to model than static image saliency due to the additional temporal dimension. Video saliency benchmarks rest on the premise that predicting gaze on video requires utilizing temporal activity distributed across frames. Prior work has challenged this, showing that static baselines recover a significant fraction of the explainable gaze information on LEDOV, a popular video saliency dataset, and that video saliency models fail in the same places as this static baseline. We verify that this diagnosis still stands: under a more capable gold standard than the original analysis, and an updated panel of recent architectures, the strongest temporal architecture in the panel still does not substantially improve over a fine-tuned static baseline. However, it remains unclear whether the marginal gain reflects limitations of current temporal architectures or a lack of temporal patterns in the benchmark itself. We introduce SalTempto, a video saliency benchmark with greater dynamism: 224 clips of highly dynamic content, sourced from the HACS-Segments dataset so that each clip contains an event together with its lead-up and aftermath, with gaze recordings from up to 16 subjects and a training split for adapting pretrained models. On SalTempto, the static baseline recovers only about 13\\% of the headroom above the centerbias, against more than half on LEDOV. A fine-tuned temporal architecture shows a substantial gain in performance over the static baseline, indicating that it does capture meaningfully more temporal information, which LEDOV fails to measure. Yet, even this SoTA model still leaves nearly half of SalTempto's headroom unexplained, indicating room for improvement in video saliency modelling. Examination of SalTempto also lets us describe human tendencies that models miss. SalTempto link: https://huggingface.co/datasets/bethgelab/video_saliency."
-    },
-    {
-      "title": "MPIIGaze: Real World Dataset for Appearance-Based Gaze Estimation",
-      "date": "2015-10",
-      "url": "https://github.com/mpii-gaze/mpii-gaze",
-      "category": "evaluation",
-      "subcategory": "benchmarks",
-      "authors": [
-        "Zhang, X.",
-        "Sugano, Y.",
-        "Fohl, M.",
-        "Bulling, A."
-      ],
-      "abstract": "Large-scale dataset for appearance-based gaze estimation in real-world scenarios"
     },
     {
       "title": "MRC-GAT: A Meta-Relational Copula-Based Graph Attention Network for Interpretable Multimodal Alzheimer's Disease Diagnosis",
@@ -20486,7 +20385,7 @@
         "Dao Huu Hung"
       ],
       "venue": "",
-      "code_url": "https://github.com/HySonLab/SAMSA",
+      "code_url": null,
       "project_url": "",
       "abstract": "The versatility of self-attention mechanism earned transformers great success in almost all data modalities, with limitations on the quadratic complexity and difficulty of training. Efficient transformers, on the other hand, often rely on clever data-modality-dependent construction to get over the quadratic complexity of transformers. This greatly hinders their applications on different data modalities, which is one of the pillars of contemporary foundational modeling. In this paper, we lay the groundwork for efficient foundational modeling by proposing SAMSA - SAMpling-Self-Attention, a context-aware linear complexity self-attention mechanism that works well on multiple data modalities. Our mechanism is based on a differentiable sampling without replacement method we discovered. This enables the self-attention module to attend to the most important token set, where the importance is defined by data. Moreover, as differentiability is not needed in inference, the sparse formulation of our method costs little time overhead, further lowering computational costs. In short, SAMSA achieved competitive or even SOTA results on many benchmarks, while being faster in inference, compared to other very specialized models. Against full self-attention, real inference time significantly decreases while performance ranges from negligible degradation to outperformance. We release our source code in the repository: https://github.com/HySonLab/SAMSA"
     },
@@ -20561,19 +20460,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "Traditional crowd counting networks suffer from information loss when feature maps are downsized through pooling layers, leading to inaccuracies in counting crowds at a distance. Existing methods often assume correct annotations during training, disregarding the impact of noisy annotations, especially in crowded scenes. Furthermore, the use of a fixed Gaussian kernel fails to account for the varying pixel distribution with respect to the camera distance. To overcome these challenges, we propose a Scale-Aware Crowd Counting Network (SACC-Net) that introduces a ``scale-aware'' architecture with error-correcting capabilities of noisy annotations. For the first time, we {\\bf simultaneously} model labeling errors (mean) and scale variations (variance) by spatially-varying Gaussian distributions to produce fine-grained heat maps for crowd counting. Furthermore, the proposed adaptive Gaussian kernel variance enables the model to learn dynamically with a low-rank approximation, leading to improved convergence efficiency with comparable accuracy. The performance of SACC-Net is extensively evaluated on four public datasets: UCF-QNRF, UCF CC 50, NWPU, and ShanghaiTech A-B. Experimental results demonstrate that SACC-Net outperforms all state-of-the-art methods, validating its effectiveness in achieving superior crowd counting accuracy."
-    },
-    {
-      "title": "ScanMatch: Comparing Scanpaths Using MultiMatch",
-      "date": "2009-01",
-      "url": "https://doi.org/10.1177/0018720809339090",
-      "category": "algorithms",
-      "subcategory": "scanpath-analysis",
-      "authors": [
-        "Jarodzka, H.",
-        "Holmqvist, K.",
-        "Nyström, M."
-      ],
-      "abstract": "MultiMatch algorithm for comparing scanpaths across multiple dimensions"
     },
     {
       "title": "Scene Parameter Saliency via Differentiable Light Transport",
@@ -21777,7 +21663,7 @@
         "Zhaofei Yu"
       ],
       "venue": "",
-      "code_url": "https://github.com/lwxfight/sota",
+      "code_url": null,
       "project_url": "",
       "abstract": "Existing saliency detection methods struggle in real-world scenarios due to motion blur and occlusions. In contrast, spike cameras, with their high temporal resolution, significantly enhance visual saliency maps. However, the composite noise inherent to spike camera imaging introduces discontinuities in saliency detection. Low-quality samples further distort model predictions, leading to saliency bias. To address these challenges, we propose Spike-navigated Optimal TrAnsport Saliency Region Detection (SOTA), a framework that leverages the strengths of spike cameras while mitigating biases in both spatial and temporal dimensions. Our method introduces Spike-based Micro-debias (SM) to capture subtle frame-to-frame variations and preserve critical details, even under minimal scene or lighting changes. Additionally, Spike-based Global-debias (SG) refines predictions by reducing inconsistencies across diverse conditions. Extensive experiments on real and synthetic datasets demonstrate that SOTA outperforms existing methods by eliminating composite noise bias. Our code and dataset will be released at https://github.com/lwxfight/sota."
     },
@@ -22951,21 +22837,6 @@
       "abstract": "Multimodal large language models (MLLMs) read images through visual tokens, and under the small per-image budgets that efficient deployment requires, the fine text of documents, charts and infographics becomes illegible. Zooming in recovers the evidence, but the region must be chosen before the model answers. We find that MLLMs know where the evidence is, but not in a form that can be read before they answer: the answer tokens localize it from the middle layers on, whereas the attention available before answering does so only in the top layers, at a depth that varies across models, and diffusely. Supervising the pre-answer attention to point degrades reading, and the benefit of zooming is governed by each image's information gap. Building on these findings, we introduce ours, which lets an MLLM look where its answer would. A dedicated look token, processed in a single prefill and kept out of the answering pass, learns in hindsight to attend as the model's own correct answers do, extracting this knowledge into a concentrated pointer before any answer exists. Its hidden state then selects how to look, from no zoom to crops, square windows, windows that adapt to the pointer and foveated warps, supervised by the counterfactual outcome of every view. ours needs no box annotations, per-model layer search, external localizers or generation before the answer. On Qwen3-VL at three scales and five text-rich benchmarks, it surpasses the strongest baseline by 4.8-9.1 points at 98 visual tokens per view and attention-guided zooming by 11.1-17.0 points, while running faster than attention-guided and grounding-based zooming."
     },
     {
-      "title": "The Benefits of Eye Tracking in Virtual Reality",
-      "date": "2018-04",
-      "url": "https://doi.org/10.1109/VR.2018.8446487",
-      "category": "vr-ar",
-      "subcategory": "et-in-vr",
-      "authors": [
-        "Kohli, D.",
-        "Lathuiliere, S.",
-        "Frey, S.",
-        "Billeter, M.",
-        "Sумmer, C."
-      ],
-      "abstract": "Comprehensive analysis of eye tracking benefits for VR including foveated rendering, interaction, and user studies"
-    },
-    {
       "title": "The Cost of Binarizing Survival Outcomes in Clinical Prognostic Modeling",
       "date": "2026-08",
       "url": "https://arxiv.org/abs/2608.04046",
@@ -23395,17 +23266,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "Task transition detection aims to identify when a person shifts from one task to another, providing a foundation for continuous health monitoring and timely context-aware interventions. While statistical and deep feature representations have demonstrated strong classification performance, they often rely on aggregated or latent features that are difficult to interpret in behavioural terms. Event-based features provide a compact and interpretable alternative by encoding behavioural and physiological patterns as discrete tokens with explicit semantic meaning, making them well suited for behavioural analysis in health informatics. Self-attention offers a mechanism for modelling interactions among such tokens; however, conventional self-attention classifiers primarily rely on token order and do not explicitly incorporate timing or duration information. As a result, informative temporal cues in event representations may not be fully exploited for task transition detection. This study proposes an event-based time-aware self-attention framework that represents behavioural signals as sequences of discrete events augmented with onset timestamps and durations. Event timing is encoded using a parameter-efficient kernel-based representation, while a novel type-aware duration embedding modulates information propagation according to event persistence. Experiments on a semi-naturalistic wearable dataset show that the proposed model outperforms existing event-based approaches, achieves performance beyond or comparable with statistical and deep-learning models with a more compact input representation, and provides improved interpretability through integrated-gradient-based analysis. These results indicate that explicit modelling of event timing and duration enhances both classification performance and interpretability, supporting reliable deployment in biomedical and health informatics applications."
-    },
-    {
-      "title": "Tobii Pro Spectacles: Wearable Eye Tracking for Natural Behavior Research",
-      "date": "2022-08",
-      "url": "https://www.tobii.com/products/wearable-eye-tracking/tobii-pro-spectacles/",
-      "category": "hardware",
-      "subcategory": "eye-trackers",
-      "authors": [
-        "Tobii AB"
-      ],
-      "abstract": "Wearable eye tracking glasses for research in natural environments"
     },
     {
       "title": "Token Statistics Transformer: Linear-Time Attention via Variational Rate Reduction",
@@ -25406,18 +25266,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "Prior foveated rendering methods often suffer from a limitation where the shading load escalates with increasing display resolution, leading to decreased efficiency, particularly when dealing with retinal-level resolutions. To tackle this challenge, we begin with the essence of the human visual system (HVS) perception and present visual acuity-consistent foveated rendering (VaFR), aiming to achieve exceptional rendering performance at retinal-level resolutions. Specifically, we propose a method with a novel log-polar mapping function derived from the human visual acuity model, which accommodates the natural bandwidth of the visual system. This mapping function and its associated shading rate guarantee a consistent output of rendering information, regardless of variations in the display resolution of the VR HMD. Consequently, our VaFR outperforms alternative methods, improving rendering speed while preserving perceptual visual quality, particularly when operating at retinal resolutions. We validate our approach using both the rasterization and ray-casting rendering pipelines. We also validate our approach using different binocular rendering strategies for HMD devices. In diverse testing scenarios, our approach delivers better perceptual visual quality than prior foveated rendering while achieving an impressive speedup of 6.5\\times-9.29\\times for deferred rendering of 3D scenarios and an even more powerful speedup of 10.4\\times-16.4\\times for ray-casting at retinal resolution. Additionally, our approach significantly enhances the rendering performance of binocular 8K path tracing, achieving smooth frame rates."
-    },
-    {
-      "title": "Visual Attention and thełu neural Basis of Saccadic Eye Movements",
-      "date": "2002-01",
-      "url": "https://doi.org/10.1016/S1364-6613(01)02283-0",
-      "category": "psychology",
-      "subcategory": "attention",
-      "authors": [
-        "Gottlieb, J.P.",
-        "Balaban, M."
-      ],
-      "abstract": "Neural mechanisms underlying saccadic eye movements and visual attention"
     },
     {
       "title": "Visual Attention Graph",
@@ -32108,19 +31956,6 @@
       "venue": "Proceedings of the IEEE"
     },
     {
-      "title": "Eye-tracking as a tool for researching user behavior",
-      "date": "2024-06",
-      "url": "https://doi.org/10.36910/6775-2524-0560-2024-55-23",
-      "category": "hardware",
-      "subcategory": "calibration",
-      "authors": [
-        "Валентин РЕШЕТНЯК",
-        "Еміль Віталійович Фауре"
-      ],
-      "abstract": "This article discusses eye-tracking technology, one of the critical technologies in analyzing user behavior when interacting with computer systems, and has a wide range of practical applications. The current capabilities and limitations of existing methods and equipment for eye tracking were reviewed and analyzed, and problems and promising areas for further research were identified. The central hardware systems were studied, such as desktop trackers, mobile glasses for eye-tracking, systems for immersive environments, and systems based on embedded cameras. This research also includes analyzing and classifying eye localization methods: eye shape-based, feature-based, and appearance-based. Also were investigated modern gaze-tracking methods, which are crucial to analyzing eye movement and determining the user's point of view. Feature-based methods provide accuracy but have limitations in strong lighting conditions. Model-based methods require high image resolution and calibration to measure gaze direction using facial characteristics. Cross-ratio-based methods do not require calibration but require additional lighting. Appearance-based methods are effective with low-quality images but have limitations concerning head position. The study indicates significant potential for improving gaze-tracking technologies to enhance user interfaces and increase accessibility. It emphasizes the need to develop adaptive methods that function in different environmental conditions and hardware limitations.",
-      "venue": "COMPUTER-INTEGRATED TECHNOLOGIES EDUCATION SCIENCE PRODUCTION"
-    },
-    {
       "title": "The Evaluation of Eye-tracking Technology for Human-Computer Interaction Control",
       "date": "2025-07",
       "url": "https://doi.org/10.54254/2753-7064/2025.lc25546",
@@ -33397,7 +33232,7 @@
         "Jacek Tabor"
       ],
       "venue": "",
-      "code_url": "https://github.com/gmum/AtomEx",
+      "code_url": null,
       "project_url": "",
       "abstract": "A visual explanation should make its components understandable and give a simple rule for combining them. Heat maps show where the relevant evidence lies, but not how it combines into a decision. We introduce AtomEx, a method that explains the class decision of a frozen vision transformer using recurring spatial components and an integer scorecard. A component earns points when its area exceeds its threshold, and the image is accepted when the total reaches the required score. AtomEx learns the components from the classifier's own tokens and decisions, without a segmentation model or part annotations. To learn the components, we use a monotone surrogate that reads only their maps, together with total variation on a 56 x 56 lattice, which favors smaller and less fragmented components. The scorecard is then fitted on the frozen components. Across twenty randomly sampled ImageNet classes, these positive-evidence cards achieve 98.4% balanced fidelity to the teacher, versus 98.9% for the surrogate; 58 of 60 cards use four to six components. Two-sided cards can additionally represent evidence against the class. The components often correspond to recognizable parts and localize evidence competitively with most attribution methods, although LeGrad is more precise. AtomEx thus turns a visual explanation into an explicit procedure: identify the components, compare their areas with the thresholds, and add up the points. Project page: https://github.com/gmum/AtomEx."
     },
