@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-18  
-**Window:** since 2025-12 — 1015 of 2074 papers
+**Window:** since 2025-12 — 1015 of 2073 papers
 
 ## 🔥 Keyword Bursts
 
@@ -17,7 +17,7 @@
 | gaze tracking | 26 | 62 | 0.9× |
 | saccade | 14 | 32 | 0.9× |
 | gaze estimation | 59 | 152 | 0.8× |
-| eye tracking | 54 | 135 | 0.8× |
+| eye tracking | 54 | 134 | 0.8× |
 | augmented reality | 21 | 60 | 0.7× |
 | saliency prediction | 18 | 53 | 0.7× |
 | pupillometry | 1 | 3 | 0.7× |

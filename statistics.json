@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2074,
+    "total_papers": 2073,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -18,7 +18,7 @@
     "algorithms": 185,
     "applications": 282,
     "evaluation": 1,
-    "hardware": 243,
+    "hardware": 242,
     "hci": 168,
     "ml-ai": 690,
     "psychology": 411,
@@ -30,7 +30,7 @@
     "attention": 70,
     "attention-models": 112,
     "benchmarks": 1,
-    "calibration": 204,
+    "calibration": 203,
     "clinical": 256,
     "education": 2,
     "et-in-ar": 13,
@@ -70,7 +70,7 @@
     "2021": 1,
     "2022": 1,
     "2023": 88,
-    "2024": 434,
+    "2024": 433,
     "2025": 584,
     "2026": 950
   },
@@ -78,7 +78,7 @@
     "ml-ai/transformers": 307,
     "psychology/clinical": 256,
     "ml-ai/saliency-prediction": 208,
-    "hardware/calibration": 164,
+    "hardware/calibration": 163,
     "algorithms/gaze-estimation": 118,
     "applications/assistive-tech": 112,
     "ml-ai/attention-models": 112,
@@ -196,13 +196,13 @@
     {
       "id": "hardware",
       "name": "Hardware",
-      "total": 243,
+      "total": 242,
       "recent": 109,
       "prior": 64,
       "growth_pct": 70.3,
-      "recent_share": 0.449,
+      "recent_share": 0.45,
       "papers_per_month": 9.1,
-      "score": 115.2
+      "score": 115.3
     },
     {
       "id": "algorithms",
@@ -294,7 +294,7 @@
     },
     "hardware": {
       "2023": 14,
-      "2024": 57,
+      "2024": 56,
       "2025": 79,
       "2026": 93
     },
@@ -407,7 +407,7 @@
     {
       "keyword": "eye tracking",
       "recent": 54,
-      "total": 135,
+      "total": 134,
       "burst_score": 0.82,
       "recent_share": 0.0532
     },
@@ -422,7 +422,7 @@
       "keyword": "augmented reality",
       "recent": 21,
       "total": 60,
-      "burst_score": 0.72,
+      "burst_score": 0.71,
       "recent_share": 0.0207
     },
     {
@@ -449,7 +449,7 @@
   ],
   "source_breakdown": {
     "arxiv": 1802,
-    "doi": 243,
+    "doi": 242,
     "other": 29
   },
   "venues": [

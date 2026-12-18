@@ -463,7 +463,6 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2024] **YOCO: You Only Calibrate Once for Accurate Extrinsic Parameter in LiDAR-Camera Systems** [[paper](https://arxiv.org/abs/2407.18043)]
 - [2024] **Multi-Camera Hand-Eye Calibration for Human-Robot Collaboration in Industrial Robotic Workcells** [[paper](https://arxiv.org/abs/2406.11392)] [[code](https://github.com/davidea97/Multi-Camera-Hand-Eye-Calibration.git)]
 - [2024] **Selectively Answering Visual Questions** [[paper](https://arxiv.org/abs/2406.00980)]
-- [2024] **Eye-tracking as a tool for researching user behavior** *COMPUTER-INTEGRATED TECHNOLOGIES: EDUCATION, SCIENCE, PRODUCTION* [[paper](https://doi.org/10.36910/6775-2524-0560-2024-55-23)]
 - [2024] **Improving Transferable Targeted Adversarial Attack via Normalized Logit Calibration and Truncated Feature Mixing** [[paper](https://arxiv.org/abs/2405.06340)]
 - [2024] **Mask-TS Net: Mask Temperature Scaling Uncertainty Calibration for Polyp Segmentation** [[paper](https://arxiv.org/abs/2405.05830)]
 - [2024] **Minimal Perspective Autocalibration** *CVPR 2024* [[paper](https://arxiv.org/abs/2405.05605)] [[code](https://github.com/andreadalcin/MinimalPerspectiveAutocalibration)]
@@ -2992,7 +2991,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2074 papers** across **9 categories**.  
+**2073 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
@@ -3002,7 +3001,7 @@ Sources: **arXiv** 1802 (87%).
 | ml-ai | **690** | 406 | ████████████ |
 | psychology | **411** | 242 | ███████░░░░░ |
 | applications | **282** | 104 | █████░░░░░░░ |
-| hardware | **243** | 109 | ████░░░░░░░░ |
+| hardware | **242** | 109 | ████░░░░░░░░ |
 | algorithms | **185** | 65 | ███░░░░░░░░░ |
 | hci | **168** | 62 | ███░░░░░░░░░ |
 | vr-ar | **79** | 25 | █░░░░░░░░░░░ |
@@ -3025,7 +3024,7 @@ Sources: **arXiv** 1802 (87%).
 | 2021 | 1 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
-| 2024 | 434 | █████░░░░░░░ |
+| 2024 | 433 | █████░░░░░░░ |
 | 2025 | 584 | ███████░░░░░ |
 | 2026 | 950 | ████████████ |
 
@@ -3035,7 +3034,7 @@ Sources: **arXiv** 1802 (87%).
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
 | Psychology | 411 | 20.2/mo | 59% | 231 |
-| Hardware | 243 | 9.1/mo | 45% | 115 |
+| Hardware | 242 | 9.1/mo | 45% | 115 |
 | Algorithms | 185 | 5.4/mo | 35% | 56 |
 | Hci | 168 | 5.2/mo | 37% | 37 |
 | Applications | 282 | 8.7/mo | 37% | 28 |

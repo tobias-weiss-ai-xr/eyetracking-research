@@ -71,23 +71,23 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 243,
+   "count": 242,
    "trajectory": {
     "2023": 14,
-    "2024": 57,
+    "2024": 56,
     "2025": 79,
     "2026": 93
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 243,
+    "total": 242,
     "recent": 109,
     "prior": 64,
     "growth_pct": 70.3,
-    "recent_share": 0.449,
+    "recent_share": 0.45,
     "papers_per_month": 9.1,
-    "score": 115.2
+    "score": 115.3
    }
   },
   {
@@ -236,7 +236,7 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 204
+   "count": 203
   },
   {
    "id": "clinical",
@@ -1834,11 +1834,6 @@
    "2024-06",
    "applications",
    "medical"
-  ],
-  [
-   "2024-06",
-   "hardware",
-   "calibration"
   ],
   [
    "2024-06",
@@ -10865,7 +10860,7 @@
   {
    "keyword": "eye tracking",
    "recent": 54,
-   "total": 135,
+   "total": 134,
    "burst_score": 0.82,
    "recent_share": 0.0532
   },
@@ -10880,7 +10875,7 @@
    "keyword": "augmented reality",
    "recent": 21,
    "total": 60,
-   "burst_score": 0.72,
+   "burst_score": 0.71,
    "recent_share": 0.0207
   },
   {
