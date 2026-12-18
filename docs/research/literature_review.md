@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-15  
-**Corpus:** 2,072 papers across 9 categories
+**Generated:** 2026-12-18  
+**Corpus:** 2,074 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,9 +12,9 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Machine Learning & AI | 690 |
-| 2 | Cognitive & Psychological Studies | 410 |
+| 2 | Cognitive & Psychological Studies | 411 |
 | 3 | Applications & Use Cases | 282 |
-| 4 | Hardware & Technology | 242 |
+| 4 | Hardware & Technology | 243 |
 | 5 | Gaze Analysis Algorithms | 185 |
 | 6 | Human-Computer Interaction | 168 |
 | 7 | VR, AR & XR | 79 |
@@ -30,8 +30,8 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Ml Ai | 690 | 406 | 132 | +208% | 59% | 33.8 |
-| Psychology | 410 | 242 | 89 | +172% | 59% | 20.2 |
-| Hardware | 242 | 109 | 64 | +70% | 45% | 9.1 |
+| Psychology | 411 | 242 | 89 | +172% | 59% | 20.2 |
+| Hardware | 243 | 109 | 64 | +70% | 45% | 9.1 |
 | Algorithms | 185 | 65 | 54 | +20% | 35% | 5.4 |
 | Hci | 168 | 62 | 62 | +0% | 37% | 5.2 |
 | Applications | 282 | 104 | 114 | -9% | 37% | 8.7 |
@@ -73,7 +73,7 @@
 
 ### Cognitive & Psychological Studies (`psychology`)
 
-**Corpus size:** 410 papers
+**Corpus size:** 411 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Hardware & Technology (`hardware`)
 
-**Corpus size:** 242 papers
+**Corpus size:** 243 papers
 
 **Recent papers:**
 

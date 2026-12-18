@@ -71,23 +71,23 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 242,
+   "count": 243,
    "trajectory": {
     "2023": 14,
-    "2024": 56,
+    "2024": 57,
     "2025": 79,
     "2026": 93
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 242,
+    "total": 243,
     "recent": 109,
     "prior": 64,
     "growth_pct": 70.3,
-    "recent_share": 0.45,
+    "recent_share": 0.449,
     "papers_per_month": 9.1,
-    "score": 115.3
+    "score": 115.2
    }
   },
   {
@@ -143,25 +143,25 @@
   {
    "id": "psychology",
    "name": "Cognitive & Psychological Studies",
-   "count": 410,
+   "count": 411,
    "trajectory": {
     "2012": 1,
     "2019": 1,
     "2023": 16,
-    "2024": 67,
+    "2024": 68,
     "2025": 102,
     "2026": 223
    },
    "momentum": {
     "id": "psychology",
     "name": "Psychology",
-    "total": 410,
+    "total": 411,
     "recent": 242,
     "prior": 89,
     "growth_pct": 171.9,
-    "recent_share": 0.59,
+    "recent_share": 0.589,
     "papers_per_month": 20.2,
-    "score": 230.9
+    "score": 230.8
    }
   },
   {
@@ -236,7 +236,7 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 203
+   "count": 204
   },
   {
    "id": "clinical",
@@ -261,7 +261,7 @@
   {
    "id": "eye-trackers",
    "name": "Eye Tracking Devices",
-   "count": 136
+   "count": 137
   },
   {
    "id": "fixation-detection",
@@ -1848,6 +1848,11 @@
   [
    "2024-06",
    "hardware",
+   "calibration"
+  ],
+  [
+   "2024-06",
+   "hardware",
    "eye-trackers"
   ],
   [
@@ -2724,6 +2729,11 @@
    "2024-10",
    "psychology",
    "clinical"
+  ],
+  [
+   "2024-10",
+   "psychology",
+   "eye-trackers"
   ],
   [
    "2024-10",
@@ -10764,6 +10774,10 @@
    "papers": 3
   },
   {
+   "name": "PsyArXiv (OSF Preprints)",
+   "papers": 3
+  },
+  {
    "name": "Open Science Framework",
    "papers": 3
   },
@@ -10782,10 +10796,6 @@
   {
    "name": "ICLR 2025",
    "papers": 2
-  },
-  {
-   "name": "ECCV 2026",
-   "papers": 2
   }
  ],
  "keyword_bursts": [
@@ -10797,18 +10807,18 @@
    "recent_share": 0.0197
   },
   {
-   "keyword": "oculomotor",
-   "recent": 11,
-   "total": 20,
-   "burst_score": 1.12,
-   "recent_share": 0.0108
-  },
-  {
    "keyword": "scanpath",
    "recent": 18,
    "total": 33,
    "burst_score": 1.11,
    "recent_share": 0.0177
+  },
+  {
+   "keyword": "oculomotor",
+   "recent": 11,
+   "total": 21,
+   "burst_score": 1.07,
+   "recent_share": 0.0108
   },
   {
    "keyword": "visual attention",
@@ -10835,7 +10845,7 @@
    "keyword": "fixation",
    "recent": 53,
    "total": 111,
-   "burst_score": 0.97,
+   "burst_score": 0.98,
    "recent_share": 0.0522
   },
   {
@@ -10855,7 +10865,7 @@
   {
    "keyword": "eye tracking",
    "recent": 54,
-   "total": 134,
+   "total": 135,
    "burst_score": 0.82,
    "recent_share": 0.0532
   },
@@ -10870,7 +10880,7 @@
    "keyword": "augmented reality",
    "recent": 21,
    "total": 60,
-   "burst_score": 0.71,
+   "burst_score": 0.72,
    "recent_share": 0.0207
   },
   {

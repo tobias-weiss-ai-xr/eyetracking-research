@@ -463,6 +463,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2024] **YOCO: You Only Calibrate Once for Accurate Extrinsic Parameter in LiDAR-Camera Systems** [[paper](https://arxiv.org/abs/2407.18043)]
 - [2024] **Multi-Camera Hand-Eye Calibration for Human-Robot Collaboration in Industrial Robotic Workcells** [[paper](https://arxiv.org/abs/2406.11392)] [[code](https://github.com/davidea97/Multi-Camera-Hand-Eye-Calibration.git)]
 - [2024] **Selectively Answering Visual Questions** [[paper](https://arxiv.org/abs/2406.00980)]
+- [2024] **Eye-tracking as a tool for researching user behavior** *COMPUTER-INTEGRATED TECHNOLOGIES: EDUCATION, SCIENCE, PRODUCTION* [[paper](https://doi.org/10.36910/6775-2524-0560-2024-55-23)]
 - [2024] **Improving Transferable Targeted Adversarial Attack via Normalized Logit Calibration and Truncated Feature Mixing** [[paper](https://arxiv.org/abs/2405.06340)]
 - [2024] **Mask-TS Net: Mask Temperature Scaling Uncertainty Calibration for Polyp Segmentation** [[paper](https://arxiv.org/abs/2405.05830)]
 - [2024] **Minimal Perspective Autocalibration** *CVPR 2024* [[paper](https://arxiv.org/abs/2405.05605)] [[code](https://github.com/andreadalcin/MinimalPerspectiveAutocalibration)]
@@ -1194,6 +1195,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2024
 
 - [2024] **The Development of Oculomotor Coordination and its Relationship to Reading Skill** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/ptsq4)]
+- [2024] **The Development of Oculomotor Coordination During the School Age Years: Effects of Reading and General Speed of Processing** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/ptsq4_v1)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2990,7 +2992,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2072 papers** across **9 categories**.  
+**2074 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
@@ -2998,9 +3000,9 @@ Sources: **arXiv** 1802 (87%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | ml-ai | **690** | 406 | ████████████ |
-| psychology | **410** | 242 | ███████░░░░░ |
+| psychology | **411** | 242 | ███████░░░░░ |
 | applications | **282** | 104 | █████░░░░░░░ |
-| hardware | **242** | 109 | ████░░░░░░░░ |
+| hardware | **243** | 109 | ████░░░░░░░░ |
 | algorithms | **185** | 65 | ███░░░░░░░░░ |
 | hci | **168** | 62 | ███░░░░░░░░░ |
 | vr-ar | **79** | 25 | █░░░░░░░░░░░ |
@@ -3023,7 +3025,7 @@ Sources: **arXiv** 1802 (87%).
 | 2021 | 1 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
-| 2024 | 432 | █████░░░░░░░ |
+| 2024 | 434 | █████░░░░░░░ |
 | 2025 | 584 | ███████░░░░░ |
 | 2026 | 950 | ████████████ |
 
@@ -3032,8 +3034,8 @@ Sources: **arXiv** 1802 (87%).
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
-| Psychology | 410 | 20.2/mo | 59% | 231 |
-| Hardware | 242 | 9.1/mo | 45% | 115 |
+| Psychology | 411 | 20.2/mo | 59% | 231 |
+| Hardware | 243 | 9.1/mo | 45% | 115 |
 | Algorithms | 185 | 5.4/mo | 35% | 56 |
 | Hci | 168 | 5.2/mo | 37% | 37 |
 | Applications | 282 | 8.7/mo | 37% | 28 |
@@ -3046,12 +3048,12 @@ Sources: **arXiv** 1802 (87%).
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | transformer attention | 20 | 1.51 |
-| oculomotor | 11 | 1.12 |
 | scanpath | 18 | 1.11 |
+| oculomotor | 11 | 1.07 |
 | visual attention | 48 | 1.02 |
 | gaze synthesis | 1 | 1.02 |
 | attention mechanism | 173 | 1.0 |
-| fixation | 53 | 0.97 |
+| fixation | 53 | 0.98 |
 | saccade | 14 | 0.89 |
 
 ### Top venues
@@ -3067,7 +3069,7 @@ Sources: **arXiv** 1802 (87%).
 | CRC Press eBooks | 3 |
 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | 3 |
 | International Scientific Journal of Engineering and Management | 3 |
-| Open Science Framework | 3 |
+| PsyArXiv (OSF Preprints) | 3 |
 
 ### Research gaps (thinnest cells)
 

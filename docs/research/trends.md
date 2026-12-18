@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-15  
-**Window:** since 2025-12 — 1015 of 2072 papers
+**Generated:** 2026-12-18  
+**Window:** since 2025-12 — 1015 of 2074 papers
 
 ## 🔥 Keyword Bursts
 
@@ -9,7 +9,7 @@
 |---------|--------|-------|-------|
 | transformer attention | 20 | 27 | 1.5× |
 | scanpath | 18 | 33 | 1.1× |
-| oculomotor | 11 | 20 | 1.1× |
+| oculomotor | 11 | 21 | 1.1× |
 | attention mechanism | 173 | 352 | 1.0× |
 | fixation | 53 | 111 | 1.0× |
 | visual attention | 48 | 96 | 1.0× |
@@ -17,7 +17,7 @@
 | gaze tracking | 26 | 62 | 0.9× |
 | saccade | 14 | 32 | 0.9× |
 | gaze estimation | 59 | 152 | 0.8× |
-| eye tracking | 54 | 134 | 0.8× |
+| eye tracking | 54 | 135 | 0.8× |
 | augmented reality | 21 | 60 | 0.7× |
 | saliency prediction | 18 | 53 | 0.7× |
 | pupillometry | 1 | 3 | 0.7× |
@@ -33,7 +33,7 @@
 | `hci/education` | 2 | 2 | 100% |
 | `survey/calibration` | 2 | 2 | 100% |
 | `hardware/fixation-detection` | 1 | 1 | 100% |
-| `psychology/eye-trackers` | 5 | 6 | 83% |
+| `psychology/eye-trackers` | 5 | 7 | 71% |
 | `ml-ai/transformers` | 214 | 307 | 70% |
 | `psychology/clinical` | 176 | 256 | 69% |
 | `psychology/reading` | 42 | 67 | 63% |

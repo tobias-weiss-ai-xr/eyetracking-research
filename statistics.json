@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2072,
+    "total_papers": 2074,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -18,10 +18,10 @@
     "algorithms": 185,
     "applications": 282,
     "evaluation": 1,
-    "hardware": 242,
+    "hardware": 243,
     "hci": 168,
     "ml-ai": 690,
-    "psychology": 410,
+    "psychology": 411,
     "survey": 15,
     "vr-ar": 79
   },
@@ -30,12 +30,12 @@
     "attention": 70,
     "attention-models": 112,
     "benchmarks": 1,
-    "calibration": 203,
+    "calibration": 204,
     "clinical": 256,
     "education": 2,
     "et-in-ar": 13,
     "et-in-vr": 45,
-    "eye-trackers": 136,
+    "eye-trackers": 137,
     "fixation-detection": 3,
     "foveated-vision": 62,
     "gaming": 4,
@@ -70,7 +70,7 @@
     "2021": 1,
     "2022": 1,
     "2023": 88,
-    "2024": 432,
+    "2024": 434,
     "2025": 584,
     "2026": 950
   },
@@ -78,7 +78,7 @@
     "ml-ai/transformers": 307,
     "psychology/clinical": 256,
     "ml-ai/saliency-prediction": 208,
-    "hardware/calibration": 163,
+    "hardware/calibration": 164,
     "algorithms/gaze-estimation": 118,
     "applications/assistive-tech": 112,
     "ml-ai/attention-models": 112,
@@ -103,9 +103,9 @@
     "algorithms/scanpath-analysis": 10,
     "vr-ar/vr-hardware": 9,
     "hci/input-methods": 7,
+    "psychology/eye-trackers": 7,
     "psychology/infrared": 7,
     "survey/infrared": 6,
-    "psychology/eye-trackers": 6,
     "survey/literature-review": 5,
     "hci/gaze-estimation": 3,
     "algorithms/fixation-detection": 2,
@@ -134,12 +134,12 @@
       "papers": 20
     },
     {
-      "keyword": "oculomotor",
-      "papers": 11
-    },
-    {
       "keyword": "scanpath",
       "papers": 18
+    },
+    {
+      "keyword": "oculomotor",
+      "papers": 11
     },
     {
       "keyword": "visual attention",
@@ -185,24 +185,24 @@
     {
       "id": "psychology",
       "name": "Psychology",
-      "total": 410,
+      "total": 411,
       "recent": 242,
       "prior": 89,
       "growth_pct": 171.9,
-      "recent_share": 0.59,
+      "recent_share": 0.589,
       "papers_per_month": 20.2,
-      "score": 230.9
+      "score": 230.8
     },
     {
       "id": "hardware",
       "name": "Hardware",
-      "total": 242,
+      "total": 243,
       "recent": 109,
       "prior": 64,
       "growth_pct": 70.3,
-      "recent_share": 0.45,
+      "recent_share": 0.449,
       "papers_per_month": 9.1,
-      "score": 115.3
+      "score": 115.2
     },
     {
       "id": "algorithms",
@@ -294,7 +294,7 @@
     },
     "hardware": {
       "2023": 14,
-      "2024": 56,
+      "2024": 57,
       "2025": 79,
       "2026": 93
     },
@@ -320,7 +320,7 @@
       "2012": 1,
       "2019": 1,
       "2023": 16,
-      "2024": 67,
+      "2024": 68,
       "2025": 102,
       "2026": 223
     },
@@ -349,18 +349,18 @@
       "recent_share": 0.0197
     },
     {
-      "keyword": "oculomotor",
-      "recent": 11,
-      "total": 20,
-      "burst_score": 1.12,
-      "recent_share": 0.0108
-    },
-    {
       "keyword": "scanpath",
       "recent": 18,
       "total": 33,
       "burst_score": 1.11,
       "recent_share": 0.0177
+    },
+    {
+      "keyword": "oculomotor",
+      "recent": 11,
+      "total": 21,
+      "burst_score": 1.07,
+      "recent_share": 0.0108
     },
     {
       "keyword": "visual attention",
@@ -387,7 +387,7 @@
       "keyword": "fixation",
       "recent": 53,
       "total": 111,
-      "burst_score": 0.97,
+      "burst_score": 0.98,
       "recent_share": 0.0522
     },
     {
@@ -407,7 +407,7 @@
     {
       "keyword": "eye tracking",
       "recent": 54,
-      "total": 134,
+      "total": 135,
       "burst_score": 0.82,
       "recent_share": 0.0532
     },
@@ -422,7 +422,7 @@
       "keyword": "augmented reality",
       "recent": 21,
       "total": 60,
-      "burst_score": 0.71,
+      "burst_score": 0.72,
       "recent_share": 0.0207
     },
     {
@@ -449,7 +449,7 @@
   ],
   "source_breakdown": {
     "arxiv": 1802,
-    "doi": 241,
+    "doi": 243,
     "other": 29
   },
   "venues": [
@@ -490,6 +490,10 @@
       "papers": 3
     },
     {
+      "name": "PsyArXiv (OSF Preprints)",
+      "papers": 3
+    },
+    {
       "name": "Open Science Framework",
       "papers": 3
     },
@@ -507,10 +511,6 @@
     },
     {
       "name": "ICLR 2025",
-      "papers": 2
-    },
-    {
-      "name": "ECCV 2026",
       "papers": 2
     }
   ],
@@ -560,9 +560,9 @@
     "white_space": [
       {
         "cell": "psychology/eye-trackers",
-        "total": 6,
+        "total": 7,
         "recent": 5,
-        "recent_share": 0.83
+        "recent_share": 0.71
       },
       {
         "cell": "hardware/infrared",
