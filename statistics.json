@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2073,
+    "total_papers": 2075,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -18,7 +18,7 @@
     "algorithms": 185,
     "applications": 282,
     "evaluation": 1,
-    "hardware": 242,
+    "hardware": 244,
     "hci": 168,
     "ml-ai": 690,
     "psychology": 411,
@@ -30,7 +30,7 @@
     "attention": 70,
     "attention-models": 112,
     "benchmarks": 1,
-    "calibration": 203,
+    "calibration": 204,
     "clinical": 256,
     "education": 2,
     "et-in-ar": 13,
@@ -42,7 +42,7 @@
     "gaze-estimation": 124,
     "gaze-interfaces": 11,
     "heatmap-generation": 55,
-    "infrared": 75,
+    "infrared": 76,
     "input-methods": 7,
     "literature-review": 5,
     "marketing": 1,
@@ -70,15 +70,15 @@
     "2021": 1,
     "2022": 1,
     "2023": 88,
-    "2024": 433,
+    "2024": 434,
     "2025": 584,
-    "2026": 950
+    "2026": 951
   },
   "by_cell": {
     "ml-ai/transformers": 307,
     "psychology/clinical": 256,
     "ml-ai/saliency-prediction": 208,
-    "hardware/calibration": 163,
+    "hardware/calibration": 164,
     "algorithms/gaze-estimation": 118,
     "applications/assistive-tech": 112,
     "ml-ai/attention-models": 112,
@@ -94,7 +94,7 @@
     "applications/eye-trackers": 30,
     "hci/infrared": 29,
     "hci/calibration": 23,
-    "hardware/infrared": 18,
+    "hardware/infrared": 19,
     "applications/infrared": 15,
     "vr-ar/et-in-ar": 12,
     "vr-ar/vr-interaction": 11,
@@ -143,7 +143,7 @@
     },
     {
       "keyword": "visual attention",
-      "papers": 48
+      "papers": 49
     },
     {
       "keyword": "gaze synthesis",
@@ -196,13 +196,13 @@
     {
       "id": "hardware",
       "name": "Hardware",
-      "total": 242,
-      "recent": 109,
+      "total": 244,
+      "recent": 110,
       "prior": 64,
-      "growth_pct": 70.3,
-      "recent_share": 0.45,
-      "papers_per_month": 9.1,
-      "score": 115.3
+      "growth_pct": 71.9,
+      "recent_share": 0.451,
+      "papers_per_month": 9.2,
+      "score": 117.0
     },
     {
       "id": "algorithms",
@@ -294,9 +294,9 @@
     },
     "hardware": {
       "2023": 14,
-      "2024": 56,
+      "2024": 57,
       "2025": 79,
-      "2026": 93
+      "2026": 94
     },
     "hci": {
       "2005": 1,
@@ -364,10 +364,10 @@
     },
     {
       "keyword": "visual attention",
-      "recent": 48,
-      "total": 96,
-      "burst_score": 1.02,
-      "recent_share": 0.0473
+      "recent": 49,
+      "total": 97,
+      "burst_score": 1.03,
+      "recent_share": 0.0482
     },
     {
       "keyword": "gaze synthesis",
@@ -381,7 +381,7 @@
       "recent": 173,
       "total": 352,
       "burst_score": 1.0,
-      "recent_share": 0.1704
+      "recent_share": 0.1703
     },
     {
       "keyword": "fixation",
@@ -407,9 +407,9 @@
     {
       "keyword": "eye tracking",
       "recent": 54,
-      "total": 134,
+      "total": 135,
       "burst_score": 0.82,
-      "recent_share": 0.0532
+      "recent_share": 0.0531
     },
     {
       "keyword": "gaze estimation",
@@ -449,7 +449,7 @@
   ],
   "source_breakdown": {
     "arxiv": 1802,
-    "doi": 242,
+    "doi": 244,
     "other": 29
   },
   "venues": [
@@ -566,9 +566,9 @@
       },
       {
         "cell": "hardware/infrared",
-        "total": 18,
-        "recent": 11,
-        "recent_share": 0.61
+        "total": 19,
+        "recent": 12,
+        "recent_share": 0.63
       },
       {
         "cell": "vr-ar/et-in-ar",

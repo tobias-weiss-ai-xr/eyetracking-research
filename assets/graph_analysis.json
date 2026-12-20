@@ -71,23 +71,23 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 242,
+   "count": 244,
    "trajectory": {
     "2023": 14,
-    "2024": 56,
+    "2024": 57,
     "2025": 79,
-    "2026": 93
+    "2026": 94
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 242,
-    "recent": 109,
+    "total": 244,
+    "recent": 110,
     "prior": 64,
-    "growth_pct": 70.3,
-    "recent_share": 0.45,
-    "papers_per_month": 9.1,
-    "score": 115.3
+    "growth_pct": 71.9,
+    "recent_share": 0.451,
+    "papers_per_month": 9.2,
+    "score": 117.0
    }
   },
   {
@@ -236,7 +236,7 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 203
+   "count": 204
   },
   {
    "id": "clinical",
@@ -296,7 +296,7 @@
   {
    "id": "infrared",
    "name": "Infrared-Based Tracking",
-   "count": 75
+   "count": 76
   },
   {
    "id": "input-methods",
@@ -1834,6 +1834,11 @@
    "2024-06",
    "applications",
    "medical"
+  ],
+  [
+   "2024-06",
+   "hardware",
+   "calibration"
   ],
   [
    "2024-06",
@@ -10327,6 +10332,11 @@
   ],
   [
    "2026-11",
+   "hardware",
+   "infrared"
+  ],
+  [
+   "2026-11",
    "hci",
    "infrared"
   ],
@@ -10817,10 +10827,10 @@
   },
   {
    "keyword": "visual attention",
-   "recent": 48,
-   "total": 96,
-   "burst_score": 1.02,
-   "recent_share": 0.0473
+   "recent": 49,
+   "total": 97,
+   "burst_score": 1.03,
+   "recent_share": 0.0482
   },
   {
    "keyword": "gaze synthesis",
@@ -10834,7 +10844,7 @@
    "recent": 173,
    "total": 352,
    "burst_score": 1.0,
-   "recent_share": 0.1704
+   "recent_share": 0.1703
   },
   {
    "keyword": "fixation",
@@ -10860,9 +10870,9 @@
   {
    "keyword": "eye tracking",
    "recent": 54,
-   "total": 134,
+   "total": 135,
    "burst_score": 0.82,
-   "recent_share": 0.0532
+   "recent_share": 0.0531
   },
   {
    "keyword": "gaze estimation",
