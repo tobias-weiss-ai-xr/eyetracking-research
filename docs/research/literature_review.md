@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-21  
-**Corpus:** 2,075 papers across 9 categories
+**Generated:** 2026-12-23  
+**Corpus:** 2,077 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -14,9 +14,9 @@
 | 1 | Machine Learning & AI | 690 |
 | 2 | Cognitive & Psychological Studies | 411 |
 | 3 | Applications & Use Cases | 282 |
-| 4 | Hardware & Technology | 244 |
+| 4 | Hardware & Technology | 245 |
 | 5 | Gaze Analysis Algorithms | 185 |
-| 6 | Human-Computer Interaction | 168 |
+| 6 | Human-Computer Interaction | 169 |
 | 7 | VR, AR & XR | 79 |
 | 8 | Surveys & Reviews | 15 |
 
@@ -31,9 +31,9 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Ml Ai | 690 | 406 | 132 | +208% | 59% | 33.8 |
 | Psychology | 411 | 242 | 89 | +172% | 59% | 20.2 |
-| Hardware | 244 | 110 | 64 | +72% | 45% | 9.2 |
+| Hardware | 245 | 111 | 64 | +73% | 45% | 9.2 |
 | Algorithms | 185 | 65 | 54 | +20% | 35% | 5.4 |
-| Hci | 168 | 62 | 62 | +0% | 37% | 5.2 |
+| Hci | 169 | 63 | 62 | +2% | 37% | 5.2 |
 | Applications | 282 | 104 | 114 | -9% | 37% | 8.7 |
 | Vr Ar | 79 | 25 | 27 | -7% | 32% | 2.1 |
 | Evaluation | 1 | 0 | 0 | — | 0% | 0.0 |
@@ -97,7 +97,7 @@
 
 ### Hardware & Technology (`hardware`)
 
-**Corpus size:** 244 papers
+**Corpus size:** 245 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@
 
 ### Human-Computer Interaction (`hci`)
 
-**Corpus size:** 168 papers
+**Corpus size:** 169 papers
 
 **Recent papers:**
 
