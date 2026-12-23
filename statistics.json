@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2075,
+    "total_papers": 2077,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -18,8 +18,8 @@
     "algorithms": 185,
     "applications": 282,
     "evaluation": 1,
-    "hardware": 244,
-    "hci": 168,
+    "hardware": 245,
+    "hci": 169,
     "ml-ai": 690,
     "psychology": 411,
     "survey": 15,
@@ -30,12 +30,12 @@
     "attention": 70,
     "attention-models": 112,
     "benchmarks": 1,
-    "calibration": 204,
+    "calibration": 205,
     "clinical": 256,
     "education": 2,
     "et-in-ar": 13,
     "et-in-vr": 45,
-    "eye-trackers": 137,
+    "eye-trackers": 138,
     "fixation-detection": 3,
     "foveated-vision": 62,
     "gaming": 4,
@@ -72,7 +72,7 @@
     "2023": 88,
     "2024": 434,
     "2025": 584,
-    "2026": 951
+    "2026": 953
   },
   "by_cell": {
     "ml-ai/transformers": 307,
@@ -86,14 +86,14 @@
     "psychology/attention": 70,
     "psychology/reading": 67,
     "ml-ai/foveated-vision": 62,
-    "hardware/eye-trackers": 57,
+    "hardware/eye-trackers": 58,
     "algorithms/heatmap-generation": 55,
     "hci/usability": 47,
     "vr-ar/et-in-vr": 45,
     "hci/eye-trackers": 41,
     "applications/eye-trackers": 30,
     "hci/infrared": 29,
-    "hci/calibration": 23,
+    "hci/calibration": 24,
     "hardware/infrared": 19,
     "applications/infrared": 15,
     "vr-ar/et-in-ar": 12,
@@ -155,11 +155,11 @@
     },
     {
       "keyword": "fixation",
-      "papers": 53
+      "papers": 54
     },
     {
       "keyword": "saccade",
-      "papers": 14
+      "papers": 15
     },
     {
       "keyword": "gaze tracking",
@@ -196,13 +196,13 @@
     {
       "id": "hardware",
       "name": "Hardware",
-      "total": 244,
-      "recent": 110,
+      "total": 245,
+      "recent": 111,
       "prior": 64,
-      "growth_pct": 71.9,
-      "recent_share": 0.451,
+      "growth_pct": 73.4,
+      "recent_share": 0.453,
       "papers_per_month": 9.2,
-      "score": 117.0
+      "score": 118.7
     },
     {
       "id": "algorithms",
@@ -218,13 +218,13 @@
     {
       "id": "hci",
       "name": "Hci",
-      "total": 168,
-      "recent": 62,
+      "total": 169,
+      "recent": 63,
       "prior": 62,
-      "growth_pct": 0.0,
-      "recent_share": 0.369,
+      "growth_pct": 1.6,
+      "recent_share": 0.373,
       "papers_per_month": 5.2,
-      "score": 36.9
+      "score": 38.9
     },
     {
       "id": "applications",
@@ -296,7 +296,7 @@
       "2023": 14,
       "2024": 57,
       "2025": 79,
-      "2026": 94
+      "2026": 95
     },
     "hci": {
       "2005": 1,
@@ -305,7 +305,7 @@
       "2023": 2,
       "2024": 41,
       "2025": 64,
-      "2026": 58
+      "2026": 59
     },
     "ml-ai": {
       "2015": 1,
@@ -346,7 +346,7 @@
       "recent": 20,
       "total": 27,
       "burst_score": 1.51,
-      "recent_share": 0.0197
+      "recent_share": 0.0196
     },
     {
       "keyword": "scanpath",
@@ -367,7 +367,7 @@
       "recent": 49,
       "total": 97,
       "burst_score": 1.03,
-      "recent_share": 0.0482
+      "recent_share": 0.0481
     },
     {
       "keyword": "gaze synthesis",
@@ -381,49 +381,49 @@
       "recent": 173,
       "total": 352,
       "burst_score": 1.0,
-      "recent_share": 0.1703
+      "recent_share": 0.1699
     },
     {
       "keyword": "fixation",
-      "recent": 53,
-      "total": 111,
+      "recent": 54,
+      "total": 112,
       "burst_score": 0.98,
-      "recent_share": 0.0522
+      "recent_share": 0.053
     },
     {
       "keyword": "saccade",
-      "recent": 14,
-      "total": 32,
-      "burst_score": 0.89,
-      "recent_share": 0.0138
+      "recent": 15,
+      "total": 33,
+      "burst_score": 0.93,
+      "recent_share": 0.0147
     },
     {
       "keyword": "gaze tracking",
       "recent": 26,
       "total": 62,
       "burst_score": 0.86,
-      "recent_share": 0.0256
+      "recent_share": 0.0255
     },
     {
       "keyword": "eye tracking",
       "recent": 54,
       "total": 135,
       "burst_score": 0.82,
-      "recent_share": 0.0531
+      "recent_share": 0.053
     },
     {
       "keyword": "gaze estimation",
       "recent": 59,
       "total": 152,
       "burst_score": 0.79,
-      "recent_share": 0.0581
+      "recent_share": 0.058
     },
     {
       "keyword": "augmented reality",
       "recent": 21,
       "total": 60,
       "burst_score": 0.71,
-      "recent_share": 0.0207
+      "recent_share": 0.0206
     },
     {
       "keyword": "saliency prediction",
@@ -444,13 +444,13 @@
       "recent": 3,
       "total": 10,
       "burst_score": 0.61,
-      "recent_share": 0.003
+      "recent_share": 0.0029
     }
   ],
   "source_breakdown": {
     "arxiv": 1802,
-    "doi": 244,
-    "other": 29
+    "doi": 245,
+    "other": 30
   },
   "venues": [
     {
@@ -601,16 +601,16 @@
         "recent_share": 0.36
       },
       {
+        "cell": "hci/calibration",
+        "total": 24,
+        "recent": 7,
+        "recent_share": 0.29
+      },
+      {
         "cell": "hci/gaze-interfaces",
         "total": 11,
         "recent": 3,
         "recent_share": 0.27
-      },
-      {
-        "cell": "hci/calibration",
-        "total": 23,
-        "recent": 6,
-        "recent_share": 0.26
       }
     ]
   },

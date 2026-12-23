@@ -71,29 +71,29 @@
   {
    "id": "hardware",
    "name": "Hardware & Technology",
-   "count": 244,
+   "count": 245,
    "trajectory": {
     "2023": 14,
     "2024": 57,
     "2025": 79,
-    "2026": 94
+    "2026": 95
    },
    "momentum": {
     "id": "hardware",
     "name": "Hardware",
-    "total": 244,
-    "recent": 110,
+    "total": 245,
+    "recent": 111,
     "prior": 64,
-    "growth_pct": 71.9,
-    "recent_share": 0.451,
+    "growth_pct": 73.4,
+    "recent_share": 0.453,
     "papers_per_month": 9.2,
-    "score": 117.0
+    "score": 118.7
    }
   },
   {
    "id": "hci",
    "name": "Human-Computer Interaction",
-   "count": 168,
+   "count": 169,
    "trajectory": {
     "2005": 1,
     "2012": 1,
@@ -101,18 +101,18 @@
     "2023": 2,
     "2024": 41,
     "2025": 64,
-    "2026": 58
+    "2026": 59
    },
    "momentum": {
     "id": "hci",
     "name": "Hci",
-    "total": 168,
-    "recent": 62,
+    "total": 169,
+    "recent": 63,
     "prior": 62,
-    "growth_pct": 0.0,
-    "recent_share": 0.369,
+    "growth_pct": 1.6,
+    "recent_share": 0.373,
     "papers_per_month": 5.2,
-    "score": 36.9
+    "score": 38.9
    }
   },
   {
@@ -236,7 +236,7 @@
   {
    "id": "calibration",
    "name": "Calibration Methods",
-   "count": 204
+   "count": 205
   },
   {
    "id": "clinical",
@@ -261,7 +261,7 @@
   {
    "id": "eye-trackers",
    "name": "Eye Tracking Devices",
-   "count": 137
+   "count": 138
   },
   {
    "id": "fixation-detection",
@@ -8123,6 +8123,11 @@
   [
    "2026-06",
    "hci",
+   "calibration"
+  ],
+  [
+   "2026-06",
+   "hci",
    "eye-trackers"
   ],
   [
@@ -9249,6 +9254,11 @@
    "2026-09",
    "hardware",
    "calibration"
+  ],
+  [
+   "2026-09",
+   "hardware",
+   "eye-trackers"
   ],
   [
    "2026-09",
@@ -10809,7 +10819,7 @@
    "recent": 20,
    "total": 27,
    "burst_score": 1.51,
-   "recent_share": 0.0197
+   "recent_share": 0.0196
   },
   {
    "keyword": "scanpath",
@@ -10830,7 +10840,7 @@
    "recent": 49,
    "total": 97,
    "burst_score": 1.03,
-   "recent_share": 0.0482
+   "recent_share": 0.0481
   },
   {
    "keyword": "gaze synthesis",
@@ -10844,49 +10854,49 @@
    "recent": 173,
    "total": 352,
    "burst_score": 1.0,
-   "recent_share": 0.1703
+   "recent_share": 0.1699
   },
   {
    "keyword": "fixation",
-   "recent": 53,
-   "total": 111,
+   "recent": 54,
+   "total": 112,
    "burst_score": 0.98,
-   "recent_share": 0.0522
+   "recent_share": 0.053
   },
   {
    "keyword": "saccade",
-   "recent": 14,
-   "total": 32,
-   "burst_score": 0.89,
-   "recent_share": 0.0138
+   "recent": 15,
+   "total": 33,
+   "burst_score": 0.93,
+   "recent_share": 0.0147
   },
   {
    "keyword": "gaze tracking",
    "recent": 26,
    "total": 62,
    "burst_score": 0.86,
-   "recent_share": 0.0256
+   "recent_share": 0.0255
   },
   {
    "keyword": "eye tracking",
    "recent": 54,
    "total": 135,
    "burst_score": 0.82,
-   "recent_share": 0.0531
+   "recent_share": 0.053
   },
   {
    "keyword": "gaze estimation",
    "recent": 59,
    "total": 152,
    "burst_score": 0.79,
-   "recent_share": 0.0581
+   "recent_share": 0.058
   },
   {
    "keyword": "augmented reality",
    "recent": 21,
    "total": 60,
    "burst_score": 0.71,
-   "recent_share": 0.0207
+   "recent_share": 0.0206
   },
   {
    "keyword": "saliency prediction",
@@ -10907,7 +10917,7 @@
    "recent": 3,
    "total": 10,
    "burst_score": 0.61,
-   "recent_share": 0.003
+   "recent_share": 0.0029
   }
  ]
 }

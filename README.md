@@ -251,6 +251,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2026] **“Low-Cost Webcam-Based Eye Tracking in ALS: A Clinical Case Series in Neurorehabilitation”** *Technology and Disability* [[paper](https://doi.org/10.1177/10554181261494774)]
 - [2026] **Context-Aware Causal Gaze Forecasting for Human-Vehicle Interaction During In-Cabin Tracking Dropouts** [[paper](https://arxiv.org/abs/2609.12374)]
 - [2026] **The Use of Eye-Tracking Technology in Research on Psychotherapists and Clinicians: A PRISMA-ScR Scoping Review.** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/etwdc)]
+- [2026] **学習・模倣・実践・評価による匠の技の技術・技能習得促進システムの提案・実装・評価** *Institutional Repositories DataBase (IRDB)* [[paper](https://yamanashi.repo.nii.ac.jp/records/2001228)]
 - [2026] **Measuring Browser Webcam Gaze Honestly: A Capture-Clock Methodology and Open Reference Implementation** [[paper](https://arxiv.org/abs/2608.11566)]
 - [2026] **CursorVision: AI-Driven Real-Time Gaze-Controlled Framework for Accessible STEM Learning and Educational Gaming** *Southeast Symposium on Contemporary Engineering Topics (SSCET)* [[paper](https://doi.org/10.1109/sscet69323.2026.11735585)]
 - [2026] **Binocular Gaze Estimation with Single Camera and Single Light Source** [[paper](https://arxiv.org/abs/2607.05473)]
@@ -1750,6 +1751,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2026
 
 - [2026] **Multimodal Deep Learning for Participatory Public Art Assessment: Integrating Computer Vision and Behavioral Analytics for Community Engagement** *Journal of Visualized Experiments* [[paper](https://doi.org/10.3791/72001)]
+- [2026] **Seeing Conversations: Communication Context Identification in Egocentric Video** *IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings* [[paper](https://doi.org/10.1109/cvpr54509.2026.03620)]
 - [2026] **Deep Learning Models for Real-Time Human–Computer Interaction Using Multimodal Data** *International Journal of Research and Review in Applied Science Humanities and Technology* [[paper](https://doi.org/10.71143/qyywk291)]
 - [2026] **NEXORA: Eye Tracking, Voice Command and Gesture Integration System for Enhanced Human-Computer Interface** *International Conference on Recent Advancement in Electrical, Computer and Communication Technologies (IECCT)* [[paper](https://doi.org/10.1109/iecct68664.2026.11542046)]
 - [2026] **Real-Time Human–Computer Interaction Using CNN-Based Gaze Tracking for Hands-Free Control** *International Conference on Image Processing and Robotics (ICIPRoB)* [[paper](https://doi.org/10.1109/iciprob69625.2026.11497785)]
@@ -2993,7 +2995,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2075 papers** across **9 categories**.  
+**2077 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
@@ -3003,9 +3005,9 @@ Sources: **arXiv** 1802 (87%).
 | ml-ai | **690** | 406 | ████████████ |
 | psychology | **411** | 242 | ███████░░░░░ |
 | applications | **282** | 104 | █████░░░░░░░ |
-| hardware | **244** | 110 | ████░░░░░░░░ |
+| hardware | **245** | 111 | ████░░░░░░░░ |
 | algorithms | **185** | 65 | ███░░░░░░░░░ |
-| hci | **168** | 62 | ███░░░░░░░░░ |
+| hci | **169** | 63 | ███░░░░░░░░░ |
 | vr-ar | **79** | 25 | █░░░░░░░░░░░ |
 | survey | **15** | 2 | █░░░░░░░░░░░ |
 | evaluation | **1** | 0 | █░░░░░░░░░░░ |
@@ -3028,7 +3030,7 @@ Sources: **arXiv** 1802 (87%).
 | 2023 | 88 | █░░░░░░░░░░░ |
 | 2024 | 434 | █████░░░░░░░ |
 | 2025 | 584 | ███████░░░░░ |
-| 2026 | 951 | ████████████ |
+| 2026 | 953 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -3036,9 +3038,9 @@ Sources: **arXiv** 1802 (87%).
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
 | Psychology | 411 | 20.2/mo | 59% | 231 |
-| Hardware | 244 | 9.2/mo | 45% | 117 |
+| Hardware | 245 | 9.2/mo | 45% | 119 |
 | Algorithms | 185 | 5.4/mo | 35% | 56 |
-| Hci | 168 | 5.2/mo | 37% | 37 |
+| Hci | 169 | 5.2/mo | 37% | 39 |
 | Applications | 282 | 8.7/mo | 37% | 28 |
 | Vr Ar | 79 | 2.1/mo | 32% | 24 |
 | Evaluation | 1 | 0.0/mo | 0% | 0 |
@@ -3054,8 +3056,8 @@ Sources: **arXiv** 1802 (87%).
 | visual attention | 49 | 1.03 |
 | gaze synthesis | 1 | 1.02 |
 | attention mechanism | 173 | 1.0 |
-| fixation | 53 | 0.98 |
-| saccade | 14 | 0.89 |
+| fixation | 54 | 0.98 |
+| saccade | 15 | 0.93 |
 
 ### Top venues
 
