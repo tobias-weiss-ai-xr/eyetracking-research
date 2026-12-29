@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 2,077 papers across 9 categories
+**Generated:** 2026-12-29  
+**Corpus:** 2,082 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,11 +12,11 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Machine Learning & AI | 690 |
-| 2 | Cognitive & Psychological Studies | 411 |
-| 3 | Applications & Use Cases | 282 |
-| 4 | Hardware & Technology | 245 |
+| 2 | Cognitive & Psychological Studies | 412 |
+| 3 | Applications & Use Cases | 284 |
+| 4 | Hardware & Technology | 246 |
 | 5 | Gaze Analysis Algorithms | 185 |
-| 6 | Human-Computer Interaction | 169 |
+| 6 | Human-Computer Interaction | 170 |
 | 7 | VR, AR & XR | 79 |
 | 8 | Surveys & Reviews | 15 |
 
@@ -30,11 +30,11 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Ml Ai | 690 | 406 | 132 | +208% | 59% | 33.8 |
-| Psychology | 411 | 242 | 89 | +172% | 59% | 20.2 |
-| Hardware | 245 | 111 | 64 | +73% | 45% | 9.2 |
+| Psychology | 412 | 242 | 90 | +169% | 59% | 20.2 |
+| Hardware | 246 | 112 | 64 | +75% | 46% | 9.3 |
 | Algorithms | 185 | 65 | 54 | +20% | 35% | 5.4 |
-| Hci | 169 | 63 | 62 | +2% | 37% | 5.2 |
-| Applications | 282 | 104 | 114 | -9% | 37% | 8.7 |
+| Hci | 170 | 64 | 62 | +3% | 38% | 5.3 |
+| Applications | 284 | 106 | 114 | -7% | 37% | 8.8 |
 | Vr Ar | 79 | 25 | 27 | -7% | 32% | 2.1 |
 | Evaluation | 1 | 0 | 0 | — | 0% | 0.0 |
 | Survey | 15 | 2 | 6 | -67% | 13% | 0.2 |
@@ -73,7 +73,7 @@
 
 ### Cognitive & Psychological Studies (`psychology`)
 
-**Corpus size:** 411 papers
+**Corpus size:** 412 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Applications & Use Cases (`applications`)
 
-**Corpus size:** 282 papers
+**Corpus size:** 284 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Hardware & Technology (`hardware`)
 
-**Corpus size:** 245 papers
+**Corpus size:** 246 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@
 
 ### Human-Computer Interaction (`hci`)
 
-**Corpus size:** 169 papers
+**Corpus size:** 170 papers
 
 **Recent papers:**
 

@@ -3003,7 +3003,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2077 papers** across **9 categories**.  
+**2082 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
@@ -3011,11 +3011,11 @@ Sources: **arXiv** 1802 (87%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | ml-ai | **690** | 406 | ████████████ |
-| psychology | **411** | 242 | ███████░░░░░ |
-| applications | **282** | 104 | █████░░░░░░░ |
-| hardware | **245** | 111 | ████░░░░░░░░ |
+| psychology | **412** | 242 | ███████░░░░░ |
+| applications | **284** | 106 | █████░░░░░░░ |
+| hardware | **246** | 112 | ████░░░░░░░░ |
 | algorithms | **185** | 65 | ███░░░░░░░░░ |
-| hci | **169** | 63 | ███░░░░░░░░░ |
+| hci | **170** | 64 | ███░░░░░░░░░ |
 | vr-ar | **79** | 25 | █░░░░░░░░░░░ |
 | survey | **15** | 2 | █░░░░░░░░░░░ |
 | evaluation | **1** | 0 | █░░░░░░░░░░░ |
@@ -3037,19 +3037,19 @@ Sources: **arXiv** 1802 (87%).
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
 | 2024 | 434 | █████░░░░░░░ |
-| 2025 | 584 | ███████░░░░░ |
-| 2026 | 953 | ████████████ |
+| 2025 | 585 | ███████░░░░░ |
+| 2026 | 957 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Ml Ai | 690 | 33.8/mo | 59% | 266 |
-| Psychology | 411 | 20.2/mo | 59% | 231 |
-| Hardware | 245 | 9.2/mo | 45% | 119 |
+| Psychology | 412 | 20.2/mo | 59% | 228 |
+| Hardware | 246 | 9.3/mo | 46% | 120 |
 | Algorithms | 185 | 5.4/mo | 35% | 56 |
-| Hci | 169 | 5.2/mo | 37% | 39 |
-| Applications | 282 | 8.7/mo | 37% | 28 |
+| Hci | 170 | 5.3/mo | 38% | 41 |
+| Applications | 284 | 8.8/mo | 37% | 30 |
 | Vr Ar | 79 | 2.1/mo | 32% | 24 |
 | Evaluation | 1 | 0.0/mo | 0% | 0 |
 | Survey | 15 | 0.2/mo | 13% | -53 |
@@ -3059,19 +3059,19 @@ Sources: **arXiv** 1802 (87%).
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | transformer attention | 20 | 1.51 |
-| scanpath | 18 | 1.11 |
+| scanpath | 19 | 1.14 |
 | oculomotor | 11 | 1.07 |
-| visual attention | 49 | 1.03 |
+| visual attention | 50 | 1.04 |
 | gaze synthesis | 1 | 1.02 |
 | attention mechanism | 173 | 1.0 |
-| fixation | 54 | 0.98 |
+| fixation | 54 | 0.97 |
 | saccade | 15 | 0.93 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 10 |
+| Zenodo (CERN European Organization for Nuclear Research) | 11 |
 | NeurIPS 2026 | 7 |
 | Communications in computer and information science | 5 |
 | International Journal for Research in Applied Science and Engineering Technology | 4 |

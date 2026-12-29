@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2077,
+    "total_papers": 2082,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -16,12 +16,12 @@
   },
   "by_category": {
     "algorithms": 185,
-    "applications": 282,
+    "applications": 284,
     "evaluation": 1,
-    "hardware": 245,
-    "hci": 169,
+    "hardware": 246,
+    "hci": 170,
     "ml-ai": 690,
-    "psychology": 411,
+    "psychology": 412,
     "survey": 15,
     "vr-ar": 79
   },
@@ -30,19 +30,19 @@
     "attention": 70,
     "attention-models": 112,
     "benchmarks": 1,
-    "calibration": 205,
+    "calibration": 206,
     "clinical": 256,
     "education": 2,
     "et-in-ar": 13,
     "et-in-vr": 45,
-    "eye-trackers": 138,
+    "eye-trackers": 141,
     "fixation-detection": 3,
     "foveated-vision": 62,
     "gaming": 4,
     "gaze-estimation": 124,
     "gaze-interfaces": 11,
     "heatmap-generation": 55,
-    "infrared": 76,
+    "infrared": 77,
     "input-methods": 7,
     "literature-review": 5,
     "marketing": 1,
@@ -71,8 +71,8 @@
     "2022": 1,
     "2023": 88,
     "2024": 434,
-    "2025": 584,
-    "2026": 953
+    "2025": 585,
+    "2026": 957
   },
   "by_cell": {
     "ml-ai/transformers": 307,
@@ -86,24 +86,24 @@
     "psychology/attention": 70,
     "psychology/reading": 67,
     "ml-ai/foveated-vision": 62,
-    "hardware/eye-trackers": 58,
+    "hardware/eye-trackers": 59,
     "algorithms/heatmap-generation": 55,
     "hci/usability": 47,
     "vr-ar/et-in-vr": 45,
-    "hci/eye-trackers": 41,
+    "hci/eye-trackers": 42,
     "applications/eye-trackers": 30,
     "hci/infrared": 29,
     "hci/calibration": 24,
     "hardware/infrared": 19,
-    "applications/infrared": 15,
+    "applications/infrared": 16,
     "vr-ar/et-in-ar": 12,
+    "applications/calibration": 12,
     "vr-ar/vr-interaction": 11,
     "hci/gaze-interfaces": 11,
-    "applications/calibration": 11,
     "algorithms/scanpath-analysis": 10,
     "vr-ar/vr-hardware": 9,
+    "psychology/eye-trackers": 8,
     "hci/input-methods": 7,
-    "psychology/eye-trackers": 7,
     "psychology/infrared": 7,
     "survey/infrared": 6,
     "survey/literature-review": 5,
@@ -135,7 +135,7 @@
     },
     {
       "keyword": "scanpath",
-      "papers": 18
+      "papers": 19
     },
     {
       "keyword": "oculomotor",
@@ -143,7 +143,7 @@
     },
     {
       "keyword": "visual attention",
-      "papers": 49
+      "papers": 50
     },
     {
       "keyword": "gaze synthesis",
@@ -185,24 +185,24 @@
     {
       "id": "psychology",
       "name": "Psychology",
-      "total": 411,
+      "total": 412,
       "recent": 242,
-      "prior": 89,
-      "growth_pct": 171.9,
-      "recent_share": 0.589,
+      "prior": 90,
+      "growth_pct": 168.9,
+      "recent_share": 0.587,
       "papers_per_month": 20.2,
-      "score": 230.8
+      "score": 227.6
     },
     {
       "id": "hardware",
       "name": "Hardware",
-      "total": 245,
-      "recent": 111,
+      "total": 246,
+      "recent": 112,
       "prior": 64,
-      "growth_pct": 73.4,
-      "recent_share": 0.453,
-      "papers_per_month": 9.2,
-      "score": 118.7
+      "growth_pct": 75.0,
+      "recent_share": 0.455,
+      "papers_per_month": 9.3,
+      "score": 120.5
     },
     {
       "id": "algorithms",
@@ -218,24 +218,24 @@
     {
       "id": "hci",
       "name": "Hci",
-      "total": 169,
-      "recent": 63,
+      "total": 170,
+      "recent": 64,
       "prior": 62,
-      "growth_pct": 1.6,
-      "recent_share": 0.373,
-      "papers_per_month": 5.2,
-      "score": 38.9
+      "growth_pct": 3.2,
+      "recent_share": 0.376,
+      "papers_per_month": 5.3,
+      "score": 40.8
     },
     {
       "id": "applications",
       "name": "Applications",
-      "total": 282,
-      "recent": 104,
+      "total": 284,
+      "recent": 106,
       "prior": 114,
-      "growth_pct": -8.8,
-      "recent_share": 0.369,
-      "papers_per_month": 8.7,
-      "score": 28.1
+      "growth_pct": -7.0,
+      "recent_share": 0.373,
+      "papers_per_month": 8.8,
+      "score": 30.3
     },
     {
       "id": "vr-ar",
@@ -287,7 +287,7 @@
       "2023": 8,
       "2024": 57,
       "2025": 116,
-      "2026": 99
+      "2026": 101
     },
     "evaluation": {
       "2018": 1
@@ -296,7 +296,7 @@
       "2023": 14,
       "2024": 57,
       "2025": 79,
-      "2026": 95
+      "2026": 96
     },
     "hci": {
       "2005": 1,
@@ -305,7 +305,7 @@
       "2023": 2,
       "2024": 41,
       "2025": 64,
-      "2026": 59
+      "2026": 60
     },
     "ml-ai": {
       "2015": 1,
@@ -321,7 +321,7 @@
       "2019": 1,
       "2023": 16,
       "2024": 68,
-      "2025": 102,
+      "2025": 103,
       "2026": 223
     },
     "survey": {
@@ -350,10 +350,10 @@
     },
     {
       "keyword": "scanpath",
-      "recent": 18,
-      "total": 33,
-      "burst_score": 1.11,
-      "recent_share": 0.0177
+      "recent": 19,
+      "total": 34,
+      "burst_score": 1.14,
+      "recent_share": 0.0186
     },
     {
       "keyword": "oculomotor",
@@ -364,10 +364,10 @@
     },
     {
       "keyword": "visual attention",
-      "recent": 49,
-      "total": 97,
-      "burst_score": 1.03,
-      "recent_share": 0.0481
+      "recent": 50,
+      "total": 98,
+      "burst_score": 1.04,
+      "recent_share": 0.0489
     },
     {
       "keyword": "gaze synthesis",
@@ -381,14 +381,14 @@
       "recent": 173,
       "total": 352,
       "burst_score": 1.0,
-      "recent_share": 0.1699
+      "recent_share": 0.1693
     },
     {
       "keyword": "fixation",
       "recent": 54,
-      "total": 112,
-      "burst_score": 0.98,
-      "recent_share": 0.053
+      "total": 113,
+      "burst_score": 0.97,
+      "recent_share": 0.0528
     },
     {
       "keyword": "saccade",
@@ -401,36 +401,36 @@
       "keyword": "gaze tracking",
       "recent": 26,
       "total": 62,
-      "burst_score": 0.86,
-      "recent_share": 0.0255
+      "burst_score": 0.85,
+      "recent_share": 0.0254
     },
     {
       "keyword": "eye tracking",
       "recent": 54,
       "total": 135,
-      "burst_score": 0.82,
-      "recent_share": 0.053
+      "burst_score": 0.81,
+      "recent_share": 0.0528
     },
     {
       "keyword": "gaze estimation",
       "recent": 59,
       "total": 152,
       "burst_score": 0.79,
-      "recent_share": 0.058
+      "recent_share": 0.0577
     },
     {
       "keyword": "augmented reality",
       "recent": 21,
       "total": 60,
       "burst_score": 0.71,
-      "recent_share": 0.0206
+      "recent_share": 0.0205
     },
     {
       "keyword": "saliency prediction",
       "recent": 18,
       "total": 53,
       "burst_score": 0.69,
-      "recent_share": 0.0177
+      "recent_share": 0.0176
     },
     {
       "keyword": "pupillometry",
@@ -449,13 +449,13 @@
   ],
   "source_breakdown": {
     "arxiv": 1802,
-    "doi": 245,
-    "other": 30
+    "doi": 248,
+    "other": 32
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 10
+      "papers": 11
     },
     {
       "name": "NeurIPS 2026",
@@ -559,16 +559,22 @@
     ],
     "white_space": [
       {
-        "cell": "psychology/eye-trackers",
-        "total": 7,
-        "recent": 5,
-        "recent_share": 0.71
-      },
-      {
         "cell": "hardware/infrared",
         "total": 19,
         "recent": 12,
         "recent_share": 0.63
+      },
+      {
+        "cell": "psychology/eye-trackers",
+        "total": 8,
+        "recent": 5,
+        "recent_share": 0.62
+      },
+      {
+        "cell": "applications/infrared",
+        "total": 16,
+        "recent": 8,
+        "recent_share": 0.5
       },
       {
         "cell": "vr-ar/et-in-ar",
@@ -577,16 +583,10 @@
         "recent_share": 0.5
       },
       {
-        "cell": "applications/infrared",
-        "total": 15,
-        "recent": 7,
-        "recent_share": 0.47
-      },
-      {
         "cell": "applications/calibration",
-        "total": 11,
-        "recent": 5,
-        "recent_share": 0.45
+        "total": 12,
+        "recent": 6,
+        "recent_share": 0.5
       },
       {
         "cell": "psychology/infrared",
