@@ -249,6 +249,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ##### 2026
 
 - [2026] **“Low-Cost Webcam-Based Eye Tracking in ALS: A Clinical Case Series in Neurorehabilitation”** *Technology and Disability* [[paper](https://doi.org/10.1177/10554181261494774)]
+- [2026] **Attention-Driven Adaptive Rendering: A Perception-Centric Framework for Optimizing Virtual Human Assets in AR/VR Systems** *ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)* [[paper](https://doi.org/10.1145/3798063.3842635)]
 - [2026] **Context-Aware Causal Gaze Forecasting for Human-Vehicle Interaction During In-Cabin Tracking Dropouts** [[paper](https://arxiv.org/abs/2609.12374)]
 - [2026] **The Use of Eye-Tracking Technology in Research on Psychotherapists and Clinicians: A PRISMA-ScR Scoping Review.** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/etwdc)]
 - [2026] **学習・模倣・実践・評価による匠の技の技術・技能習得促進システムの提案・実装・評価** *Institutional Repositories DataBase (IRDB)* [[paper](https://yamanashi.repo.nii.ac.jp/records/2001228)]
@@ -861,6 +862,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 - [2026] **AI Gaze Control: Intelligent Eye-Tracking for Hands-Free Human-Computer Interaction** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24713275)]
 - [2026] **A Computationally Efficient Real-Time Gaze-Based Human–Robot Interface (HRI) for Continuous Industrial Robot Control** *IEEE National Aerospace and Electronics Conference (NAECON)* [[paper](https://doi.org/10.1109/naecon70028.2026.11674946)]
+- [2026] **Human–AI collaboration through rehabilitation robotics and generative models of attention** *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* [[paper](https://hdl.handle.net/2142/134750)]
 - [2026] **Hybrid Eye-Gaze Controlled Wheelchair Navigation Using CNN–EAR Fusion** *International Conference on Connected Intelligence for Industrial Applications (CI2A)* [[paper](https://doi.org/10.1109/ci2a69097.2026.11576798)]
 
 ##### 2025
@@ -883,6 +885,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ##### 2026
 
+- [2026] **Project Sovereign Genesis: Hex-Tek Neuro-Vascular, Preventative & Regenerative Omnibus, Proactive Stroke Prevention, Three-Wave Dissolvable SPION Delivery, Whisper-Net Thermoregulation & Adaptive Smart HUD Optics (DOI: 10.5281/zenodo.25620642)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25620641)]
 - [2026] **Enhancing Social Agency and Inclusion for Severe Speech and Motor Impaired Individuals through Gamified, Eye-Gaze Controlled Socially Assistive Robotics** *International Journal of Social Robotics* [[paper](https://doi.org/10.1007/s12369-026-01426-7)]
 - [2026] **Perceptual and Motor Constraints on Sequential Input in Gaze and Mouse Typing** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/xgyqz_v1)]
 - [2026] **From Single-Modal to Hybrid Control: A Bibliometric Mapping of HMI Technologies for Smart Wheelchairs** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-3-032-34189-1_39)]
@@ -1193,6 +1196,10 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2026] **Effects of Pictogram and Typeface Complexity on Visual Attention: Eye-Tracking Study** *Journal of Eye Movement Research* [[paper](https://doi.org/10.3390/jemr19040073)]
 - [2026] **Testing for Directionality Effects on the Aesthetic Judgment of Dance** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/2j7eg)]
 - [2026] **EYE TRACKING IN EDUCATION** *Professional Pedagogics* [[paper](https://doi.org/10.32835/2707-3092.2026.32.204-211)]
+
+##### 2025
+
+- [2025] **Exploring the effect of background music on visual cognitive tasks with multimodal learning analytics** *The HKU Scholars Hub (University of Hong Kong)* [[paper](https://hdl.handle.net/10722/370801)]
 
 ##### 2024
 
@@ -1714,6 +1721,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 - [2026] **Dyslexic Friendly Buddy: An Integrated OCR–TTS–STT and Read-Along System for Accessible Reading Support** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem05722)]
 - [2026] **GazeTrack : Preliminary Evaluation of Multimodal Gaze and Gesture Interaction in HCI** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets89213)]
 - [2026] **"Virtual Mouse Using Hand & Eye Gesture and Chatbot"** *International Journal of Scientific Research and Engineering Trends* [[paper](https://doi.org/10.5281/zenodo.18169211)]
+- [2026] **Sketch Input Method Editor: A Systematic Sketch Interaction Scheme** *IEEE Transactions on Circuits and Systems for Video Technology* [[paper](https://doi.org/10.1109/tcsvt.2026.3767268)]
 
 ##### 2025
 
