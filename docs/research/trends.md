@@ -1,27 +1,27 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-31  
-**Window:** since 2025-12 — 1022 of 2082 papers
+**Generated:** 2027-01-01  
+**Window:** since 2026-01 — 957 of 2083 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| transformer attention | 20 | 27 | 1.5× |
-| scanpath | 19 | 34 | 1.1× |
+| transformer attention | 20 | 27 | 1.6× |
+| scanpath | 18 | 34 | 1.2× |
+| visual attention | 48 | 99 | 1.1× |
 | oculomotor | 11 | 21 | 1.1× |
-| attention mechanism | 173 | 352 | 1.0× |
-| fixation | 54 | 113 | 1.0× |
-| visual attention | 50 | 98 | 1.0× |
-| gaze synthesis | 1 | 2 | 1.0× |
-| gaze tracking | 26 | 62 | 0.9× |
-| saccade | 15 | 33 | 0.9× |
-| gaze estimation | 59 | 152 | 0.8× |
-| eye tracking | 54 | 135 | 0.8× |
-| augmented reality | 21 | 60 | 0.7× |
+| gaze synthesis | 1 | 2 | 1.1× |
+| attention mechanism | 167 | 352 | 1.0× |
+| fixation | 46 | 114 | 0.9× |
+| saccade | 14 | 34 | 0.9× |
+| gaze estimation | 57 | 152 | 0.8× |
+| eye tracking | 47 | 135 | 0.8× |
+| gaze tracking | 24 | 62 | 0.8× |
 | saliency prediction | 18 | 53 | 0.7× |
 | pupillometry | 1 | 3 | 0.7× |
-| foveated vision | 3 | 10 | 0.6× |
+| augmented reality | 13 | 60 | 0.5× |
+| virtual reality | 18 | 100 | 0.4× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -32,15 +32,15 @@
 | `psychology/calibration` | 2 | 2 | 100% |
 | `hci/education` | 2 | 2 | 100% |
 | `survey/calibration` | 2 | 2 | 100% |
-| `hardware/fixation-detection` | 1 | 1 | 100% |
-| `ml-ai/transformers` | 214 | 307 | 70% |
-| `psychology/clinical` | 176 | 256 | 69% |
-| `psychology/reading` | 42 | 67 | 63% |
-| `hardware/infrared` | 12 | 19 | 63% |
+| `ml-ai/transformers` | 210 | 307 | 68% |
+| `psychology/clinical` | 162 | 256 | 63% |
 | `psychology/eye-trackers` | 5 | 8 | 62% |
-| `ml-ai/saliency-prediction` | 123 | 208 | 59% |
+| `psychology/reading` | 39 | 67 | 58% |
+| `ml-ai/saliency-prediction` | 114 | 208 | 55% |
 | `hci/infrared` | 15 | 29 | 52% |
-| `ml-ai/foveated-vision` | 31 | 62 | 50% |
-| `vr-ar/et-in-ar` | 6 | 12 | 50% |
+| `applications/eye-trackers` | 15 | 30 | 50% |
+| `ml-ai/foveated-vision` | 30 | 62 | 48% |
+| `hci/eye-trackers` | 19 | 42 | 45% |
+| `applications/infrared` | 7 | 16 | 44% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

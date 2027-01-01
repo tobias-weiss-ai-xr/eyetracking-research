@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
-**Corpus:** 2,082 papers across 9 categories
+**Generated:** 2027-01-01  
+**Corpus:** 2,083 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -18,7 +18,7 @@
 | 5 | Gaze Analysis Algorithms | 185 |
 | 6 | Human-Computer Interaction | 170 |
 | 7 | VR, AR & XR | 79 |
-| 8 | Surveys & Reviews | 15 |
+| 8 | Surveys & Reviews | 16 |
 
 **Time span:** 2005–2026 (median year 2019)
 **Dominant aspects:** Transformer-Based Models (307), Clinical Psychology (256), Saliency Prediction (208)
@@ -29,15 +29,15 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Ml Ai | 690 | 406 | 132 | +208% | 59% | 33.8 |
-| Psychology | 412 | 242 | 90 | +169% | 59% | 20.2 |
-| Hardware | 246 | 112 | 64 | +75% | 46% | 9.3 |
-| Algorithms | 185 | 65 | 54 | +20% | 35% | 5.4 |
-| Hci | 170 | 64 | 62 | +3% | 38% | 5.3 |
-| Applications | 284 | 106 | 114 | -7% | 37% | 8.8 |
-| Vr Ar | 79 | 25 | 27 | -7% | 32% | 2.1 |
+| Ml Ai | 690 | 391 | 136 | +188% | 57% | 32.6 |
+| Psychology | 412 | 223 | 103 | +116% | 54% | 18.6 |
+| Hardware | 246 | 96 | 79 | +22% | 39% | 8.0 |
+| Algorithms | 185 | 62 | 52 | +19% | 34% | 5.2 |
+| Hci | 170 | 60 | 64 | -6% | 35% | 5.0 |
+| Applications | 284 | 101 | 116 | -13% | 36% | 8.4 |
+| Vr Ar | 79 | 22 | 29 | -24% | 28% | 1.8 |
 | Evaluation | 1 | 0 | 0 | — | 0% | 0.0 |
-| Survey | 15 | 2 | 6 | -67% | 13% | 0.2 |
+| Survey | 16 | 2 | 7 | -71% | 12% | 0.2 |
 
 ---
 
@@ -145,13 +145,13 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 15 papers
+**Corpus size:** 16 papers
 
 **Recent papers:**
 
 - [2026-12] Sign Language Translation and Extended Reality for Accessible Communication — https://doi.org/10.20944/preprints202612.0140.v1
 - [2026-01] Geovisualization of climate change in Central Europe : an interactive dashboard in the Esri env — https://resolver.obvsg.at/urn:nbn:at:at-ubs:1-69059
-- [2025-09] Enhancing Online Learning by Integrating Biosensors and Multimodal Learning Analytics for Detec — https://arxiv.org/abs/2509.07742
+- [2025-12] Neuroscience Techniques in Human Resource Management - An Overview — https://doi.org/10.47063/ebtsf.2025.0033
 
 ---
 

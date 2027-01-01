@@ -2961,6 +2961,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ##### 2025
 
+- [2025] **Neuroscience Techniques in Human Resource Management - An Overview** *Economic and Business Trends Shaping the Future* [[paper](https://doi.org/10.47063/ebtsf.2025.0033)]
 - [2025] **Compassion Matters! 2024 ABA Presidential Address** *Journal of Burn Care & Research* [[paper](https://doi.org/10.1093/jbcr/iraf043)]
 - [2025] **Alienation of the role of AI counselling robots in the emotional accompaniment of left-behind adolescents** *Current Opinion in Psychiatry* [[paper](https://doi.org/10.1097/01.yco.0001119092.81330.18)]
 - [2025] **Meeting Abstracts: International Conference on Psychiatry and Neurorestoratology (ICPN) 2024** *Current Opinion in Psychiatry* [[paper](https://doi.org/10.1097/01.yco.0001123740.02763.32)]
@@ -3003,21 +3004,21 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**2082 papers** across **9 categories**.  
+**2083 papers** across **9 categories**.  
 Sources: **arXiv** 1802 (87%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| ml-ai | **690** | 406 | ████████████ |
-| psychology | **412** | 242 | ███████░░░░░ |
-| applications | **284** | 106 | █████░░░░░░░ |
-| hardware | **246** | 112 | ████░░░░░░░░ |
-| algorithms | **185** | 65 | ███░░░░░░░░░ |
-| hci | **170** | 64 | ███░░░░░░░░░ |
-| vr-ar | **79** | 25 | █░░░░░░░░░░░ |
-| survey | **15** | 2 | █░░░░░░░░░░░ |
+| ml-ai | **690** | 391 | ████████████ |
+| psychology | **412** | 223 | ███████░░░░░ |
+| applications | **284** | 101 | █████░░░░░░░ |
+| hardware | **246** | 96 | ████░░░░░░░░ |
+| algorithms | **185** | 62 | ███░░░░░░░░░ |
+| hci | **170** | 60 | ███░░░░░░░░░ |
+| vr-ar | **79** | 22 | █░░░░░░░░░░░ |
+| survey | **16** | 2 | █░░░░░░░░░░░ |
 | evaluation | **1** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -3037,35 +3038,35 @@ Sources: **arXiv** 1802 (87%).
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 88 | █░░░░░░░░░░░ |
 | 2024 | 434 | █████░░░░░░░ |
-| 2025 | 585 | ███████░░░░░ |
+| 2025 | 586 | ███████░░░░░ |
 | 2026 | 957 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Ml Ai | 690 | 33.8/mo | 59% | 266 |
-| Psychology | 412 | 20.2/mo | 59% | 228 |
-| Hardware | 246 | 9.3/mo | 46% | 120 |
-| Algorithms | 185 | 5.4/mo | 35% | 56 |
-| Hci | 170 | 5.3/mo | 38% | 41 |
-| Applications | 284 | 8.8/mo | 37% | 30 |
-| Vr Ar | 79 | 2.1/mo | 32% | 24 |
+| Ml Ai | 690 | 32.6/mo | 57% | 244 |
+| Psychology | 412 | 18.6/mo | 54% | 171 |
+| Hardware | 246 | 8.0/mo | 39% | 60 |
+| Algorithms | 185 | 5.2/mo | 34% | 53 |
+| Hci | 170 | 5.0/mo | 35% | 29 |
+| Applications | 284 | 8.4/mo | 36% | 23 |
+| Vr Ar | 79 | 1.8/mo | 28% | 4 |
 | Evaluation | 1 | 0.0/mo | 0% | 0 |
-| Survey | 15 | 0.2/mo | 13% | -53 |
+| Survey | 16 | 0.2/mo | 12% | -59 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| transformer attention | 20 | 1.51 |
-| scanpath | 19 | 1.14 |
-| oculomotor | 11 | 1.07 |
-| visual attention | 50 | 1.04 |
-| gaze synthesis | 1 | 1.02 |
-| attention mechanism | 173 | 1.0 |
-| fixation | 54 | 0.97 |
-| saccade | 15 | 0.93 |
+| transformer attention | 20 | 1.61 |
+| scanpath | 18 | 1.15 |
+| oculomotor | 11 | 1.14 |
+| gaze synthesis | 1 | 1.09 |
+| visual attention | 48 | 1.06 |
+| attention mechanism | 167 | 1.03 |
+| saccade | 14 | 0.9 |
+| fixation | 46 | 0.88 |
 
 ### Top venues
 
@@ -3092,7 +3093,7 @@ Sources: **arXiv** 1802 (87%).
 | `psychology/visual-perception` | 1 |
 | `psychology/gaming` | 1 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
